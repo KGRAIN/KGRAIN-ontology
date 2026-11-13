@@ -13,6 +13,11 @@ The notions are listed in the order they first appear in the CQs. Source dataset
     * Connected Pattern: Event (MODL)
     * Source Dataset(s): Synthetic sessions
 
+* **SessionID**
+    * Rationale: An identifier for a session taken from the system that ran it, so records in the knowledge graph can be matched back to that system.
+    * Connected Pattern: None (no existing pattern; custom module)
+    * Source Dataset(s): Synthetic sessions
+
 * **InterviewType**
     * Rationale: Technical, Behavioral or HR. It classifies each question, and decides which selection rules a session uses, and holds the weak and strong thresholds for bands.
     * Connected Pattern: Explicit Typing (MODL)
@@ -214,6 +219,11 @@ The notions are listed in the order they first appear in the CQs. Source dataset
     * Connected Pattern: Sequence (MODL)
     * Source Dataset(s):
 
+* **FirstRulePosition / LastRulePosition**
+    * Rationale: The first and last slots in an interview type's rule order, so the order has a clear start and end.
+    * Connected Pattern: Sequence (MODL)
+    * Source Dataset(s):
+
 * **SelectionRule**
     * Rationale: A general rule for picking the next question: opening, easier question, prerequisite check, follow-up, harder question, criterion follow-up, new skill or revisit. These rules are what make the interview adaptive.
     * Connected Pattern: Explicit Typing (MODL)
@@ -238,6 +248,11 @@ The notions are listed in the order they first appear in the CQs. Source dataset
 
 * **CVRaise**
     * Rationale: A fixed amount added to the starting level of a skill the CV mentions.
+    * Connected Pattern: Quantity (MODL)
+    * Source Dataset(s):
+
+* **ScaleSettings**
+    * Rationale: One shared configuration node that holds the CV raise and the two cut points used to turn difficulty scores into levels.
     * Connected Pattern: Quantity (MODL)
     * Source Dataset(s):
 
