@@ -1,0 +1,2133 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/diwakardahal/ontologies/2026/10/untitled-ontology-9/"
+     xml:base="http://www.semanticweb.org/diwakardahal/ontologies/2026/10/untitled-ontology-9/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:esco="http://data.europa.eu/esco/model#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="https://kgrain.github.io/ontology"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://kgrain.github.io/ontology#alignedWith -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#alignedWith">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#asksAboutCriterion -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#asksAboutCriterion">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#asksQuestion -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#asksQuestion">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#attributedTo -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#attributedTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#belongsToField -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#belongsToField">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#forProfession -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#forProfession">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#forSkill -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#forSkill">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasAnswer -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasAnswer">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasBand -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasBand">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasChosenDifficultyLevel -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasChosenDifficultyLevel">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasCorrectnessLabel -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasCorrectnessLabel">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasCriterion -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasCriterion"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasCriterionScore -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasCriterionScore">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasDifficultyLevel -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasDifficultyLevel">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasFollowUp -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasFollowUp">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasInterviewType -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasInterviewType">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasMainSkill -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasMainSkill">
+        <rdfs:subPropertyOf rdf:resource="https://kgrain.github.io/ontology#testsSkill"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasNext -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasNext">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasPrerequisite -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasPrerequisite">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasQuestion -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasQuestion">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasRequiredSkill -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasRequiredSkill">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#hasSkillRequirement"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#requiresSkill"/>
+        </owl:propertyChainAxiom>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasRubricCriterion -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasRubricCriterion"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasRulePosition -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasRulePosition">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasSelectionDecision -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasSelectionDecision"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasSkillEstimate -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasSkillEstimate">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasSkillRequirement -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasSkillRequirement"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasSkillType -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasSkillType"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasSkippedRule -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasSkippedRule"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasStopReason -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasStopReason">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasSubskill -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#hasSubskill">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#includesCriterion -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#includesCriterion">
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#hasRubricCriterion"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#hasCriterion"/>
+        </owl:propertyChainAxiom>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#mentionsSkill -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#mentionsSkill">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#performsAgentRole -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#performsAgentRole"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#providesAgentRole -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#providesAgentRole">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#replaces -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#replaces">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#requiresSkill -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#requiresSkill">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#subEventOf -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#subEventOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#testsSkill -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#testsSkill">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#triggeredByAnswer -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#triggeredByAnswer">
+        <rdfs:subPropertyOf rdf:resource="https://kgrain.github.io/ontology#used"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#triggeredByBand -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#triggeredByBand">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#used -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#used"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#usesCV -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#usesCV">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#usesJobDescription -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#usesJobDescription">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#usesRubric -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#usesRubric">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#usesRule -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#usesRule">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#usesScaleSettings -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#usesScaleSettings">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#wasDerivedFrom -->
+
+    <owl:ObjectProperty rdf:about="https://kgrain.github.io/ontology#wasDerivedFrom">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasAppliedBaseLevel -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasAppliedBaseLevel">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasAppliedCVRaise -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasAppliedCVRaise">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasBankPosition -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasBankPosition">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasBaseLevel -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasBaseLevel">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasCVRaise -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasCVRaise">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasDifficultyScore -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasDifficultyScore">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasExpectedMinutes -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasExpectedMinutes">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasImportanceRating -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasImportanceRating">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasLengthInMinutes -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasLengthInMinutes">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasLowScoreThreshold -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasLowScoreThreshold">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasLowerCutPoint -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasLowerCutPoint">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasPosition -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasPosition">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasScore -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasScore">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasSessionID -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasSessionID">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasStandardError -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasStandardError">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasStartTime -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasStartTime">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasStrongThreshold -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasStrongThreshold">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasTurnNumber -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasTurnNumber">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasUpperCutPoint -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasUpperCutPoint">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasValue -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasValue">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasWeakThreshold -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasWeakThreshold">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#hasWeight -->
+
+    <owl:DatatypeProperty rdf:about="https://kgrain.github.io/ontology#hasWeight">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://data.europa.eu/esco/model#Skill -->
+
+    <owl:Class rdf:about="http://data.europa.eu/esco/model#Skill"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Agent -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#Agent"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Answer -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#Answer">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#attributedTo"/>
+                <owl:someValuesFrom rdf:resource="https://kgrain.github.io/ontology#Agent"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasCriterionScore"/>
+                <owl:someValuesFrom rdf:resource="https://kgrain.github.io/ontology#CriterionScore"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasBand"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Band"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="https://kgrain.github.io/ontology#hasAnswer"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Turn"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasCorrectnessLabel"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#CorrectnessLabel"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasScore"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</xsd:minInclusive>
+                            </rdf:Description>
+                            <rdf:Description>
+                                <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</xsd:maxInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:onDataRange>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Band -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#Band">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#Acceptable"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#Strong"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#Weak"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#CV -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#CV">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#mentionsSkill"/>
+                <owl:allValuesFrom rdf:resource="https://kgrain.github.io/ontology#Skill"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="https://kgrain.github.io/ontology#Session"/>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#CandidateRole -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#CandidateRole">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="https://kgrain.github.io/ontology#performsAgentRole"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Person"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="https://kgrain.github.io/ontology#providesAgentRole"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Session"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#CorrectnessLabel -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#CorrectnessLabel">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#Correct"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#Incorrect"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#PartlyCorrect"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Criterion -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#Criterion"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#CriterionScore -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#CriterionScore">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasCriterion"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Criterion"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="https://kgrain.github.io/ontology#hasCriterionScore"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Answer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasScore"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</xsd:minInclusive>
+                            </rdf:Description>
+                            <rdf:Description>
+                                <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</xsd:maxInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:onDataRange>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#DifficultyLevel -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#DifficultyLevel">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#Easy"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#Hard"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#Medium"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasBaseLevel"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Field -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#Field"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#FirstRulePosition -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#FirstRulePosition">
+        <rdfs:subClassOf rdf:resource="https://kgrain.github.io/ontology#RulePosition"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#usesRule"/>
+                <owl:hasValue rdf:resource="https://kgrain.github.io/ontology#Opening"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="https://kgrain.github.io/ontology#hasNext"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#RulePosition"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#InterviewType -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#InterviewType">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#Behavioral"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#HR"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#Technical"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasRulePosition"/>
+                <owl:allValuesFrom rdf:resource="https://kgrain.github.io/ontology#RulePosition"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasRulePosition"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#FirstRulePosition"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasStrongThreshold"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</xsd:minInclusive>
+                            </rdf:Description>
+                            <rdf:Description>
+                                <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</xsd:maxInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:onDataRange>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasWeakThreshold"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</xsd:minInclusive>
+                            </rdf:Description>
+                            <rdf:Description>
+                                <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</xsd:maxInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:onDataRange>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#JobDescription -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#JobDescription">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasSkillRequirement"/>
+                <owl:someValuesFrom rdf:resource="https://kgrain.github.io/ontology#SkillRequirement"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#forProfession"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Profession"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#LastRulePosition -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#LastRulePosition">
+        <rdfs:subClassOf rdf:resource="https://kgrain.github.io/ontology#RulePosition"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasNext"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#RulePosition"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#OpeningQuestion -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#OpeningQuestion">
+        <rdfs:subClassOf rdf:resource="https://kgrain.github.io/ontology#Question"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasInterviewType"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#InterviewType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#testsSkill"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Skill"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Person -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#Person"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Profession -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#Profession">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#belongsToField"/>
+                <owl:someValuesFrom rdf:resource="https://kgrain.github.io/ontology#Field"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#belongsToField"/>
+                <owl:allValuesFrom rdf:resource="https://kgrain.github.io/ontology#Field"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Question -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#Question">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="https://kgrain.github.io/ontology#hasQuestion"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:someValuesFrom rdf:resource="https://kgrain.github.io/ontology#QuestionBank"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#asksAboutCriterion"/>
+                <owl:allValuesFrom rdf:resource="https://kgrain.github.io/ontology#Criterion"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasFollowUp"/>
+                <owl:allValuesFrom rdf:resource="https://kgrain.github.io/ontology#Question"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasBankPosition"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasExpectedMinutes"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</xsd:minExclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:onDataRange>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#QuestionBank -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#QuestionBank">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasQuestion"/>
+                <owl:allValuesFrom rdf:resource="https://kgrain.github.io/ontology#Question"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Rubric -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#Rubric">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasRubricCriterion"/>
+                <owl:someValuesFrom rdf:resource="https://kgrain.github.io/ontology#RubricCriterion"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasLowScoreThreshold"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</xsd:minInclusive>
+                            </rdf:Description>
+                            <rdf:Description>
+                                <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</xsd:maxInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:onDataRange>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#RubricCriterion -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#RubricCriterion">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasCriterion"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Criterion"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="https://kgrain.github.io/ontology#hasRubricCriterion"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Rubric"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasWeight"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</xsd:minInclusive>
+                            </rdf:Description>
+                            <rdf:Description>
+                                <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</xsd:maxInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:onDataRange>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#RulePosition -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#RulePosition">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasNext"/>
+                <owl:allValuesFrom rdf:resource="https://kgrain.github.io/ontology#RulePosition"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#usesRule"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#SelectionRule"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="https://kgrain.github.io/ontology#hasRulePosition"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#InterviewType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasPosition"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</xsd:minInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:onDataRange>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#ScaleSettings -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#ScaleSettings">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasCVRaise"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</xsd:minInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:onDataRange>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasLowerCutPoint"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasUpperCutPoint"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#SelectionDecision -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#SelectionDecision">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasSkippedRule"/>
+                <owl:allValuesFrom rdf:resource="https://kgrain.github.io/ontology#SelectionRule"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#used"/>
+                <owl:allValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Answer"/>
+                            <rdf:Description rdf:about="https://kgrain.github.io/ontology#SkillEstimate"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#usesRule"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#SelectionRule"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="https://kgrain.github.io/ontology#hasSelectionDecision"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Turn"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#triggeredByAnswer"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Answer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#SelectionRule -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#SelectionRule">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#CriterionFollowUp"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#EasierQuestion"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#FollowUp"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#HarderQuestion"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#NewSkill"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#Opening"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#PrerequisiteCheck"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#Revisit"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#triggeredByBand"/>
+                <owl:allValuesFrom rdf:resource="https://kgrain.github.io/ontology#Band"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Session -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#Session">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#usesCV"/>
+                <owl:allValuesFrom rdf:resource="https://kgrain.github.io/ontology#CV"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasChosenDifficultyLevel"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#DifficultyLevel"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasInterviewType"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#InterviewType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#providesAgentRole"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#CandidateRole"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#usesJobDescription"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#JobDescription"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#usesScaleSettings"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#ScaleSettings"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasStopReason"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#StopReason"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#usesCV"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#CV"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasLengthInMinutes"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasStartTime"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasSessionID"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Skill -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#Skill">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#alignedWith"/>
+                <owl:allValuesFrom rdf:resource="http://data.europa.eu/esco/model#Skill"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#belongsToField"/>
+                <owl:allValuesFrom rdf:resource="https://kgrain.github.io/ontology#Field"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasPrerequisite"/>
+                <owl:allValuesFrom rdf:resource="https://kgrain.github.io/ontology#Skill"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasSubskill"/>
+                <owl:allValuesFrom rdf:resource="https://kgrain.github.io/ontology#Skill"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasSkillType"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#SkillType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#SkillEstimate -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#SkillEstimate">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#replaces"/>
+                <owl:allValuesFrom rdf:resource="https://kgrain.github.io/ontology#SkillEstimate"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#wasDerivedFrom"/>
+                <owl:allValuesFrom rdf:resource="https://kgrain.github.io/ontology#Answer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#forSkill"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Skill"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="https://kgrain.github.io/ontology#hasSkillEstimate"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Session"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasStandardError"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</xsd:minInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:onDataRange>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasValue"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#SkillRequirement -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#SkillRequirement">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#requiresSkill"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Skill"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty>
+                    <rdf:Description>
+                        <owl:inverseOf rdf:resource="https://kgrain.github.io/ontology#hasSkillRequirement"/>
+                    </rdf:Description>
+                </owl:onProperty>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#JobDescription"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasImportanceRating"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</xsd:minInclusive>
+                            </rdf:Description>
+                            <rdf:Description>
+                                <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</xsd:maxInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:onDataRange>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#SkillType -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#SkillType">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#FieldSpecific"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#General"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#StartingEstimate -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#StartingEstimate">
+        <rdfs:subClassOf rdf:resource="https://kgrain.github.io/ontology#SkillEstimate"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#replaces"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#SkillEstimate"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#wasDerivedFrom"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Answer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasAppliedBaseLevel"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasAppliedCVRaise"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0</xsd:minInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:onDataRange>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#StopReason -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#StopReason">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#NoAvailableQuestion"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#NoRuleCanPick"/>
+                    <rdf:Description rdf:about="https://kgrain.github.io/ontology#TimeUp"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Turn -->
+
+    <owl:Class rdf:about="https://kgrain.github.io/ontology#Turn">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasNext"/>
+                <owl:allValuesFrom rdf:resource="https://kgrain.github.io/ontology#Turn"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#asksQuestion"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Question"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasSelectionDecision"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#SelectionDecision"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#subEventOf"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Session"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasAnswer"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Answer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasTurnNumber"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</xsd:minInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:onDataRange>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Acceptable -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#Acceptable">
+        <rdf:type rdf:resource="https://kgrain.github.io/ontology#Band"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Behavioral -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#Behavioral"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Correct -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#Correct">
+        <rdf:type rdf:resource="https://kgrain.github.io/ontology#CorrectnessLabel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#CriterionFollowUp -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#CriterionFollowUp"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#EasierQuestion -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#EasierQuestion"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Easy -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#Easy"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#FieldSpecific -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#FieldSpecific">
+        <rdf:type rdf:resource="https://kgrain.github.io/ontology#SkillType"/>
+        <owl:differentFrom rdf:resource="https://kgrain.github.io/ontology#General"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#FollowUp -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#FollowUp"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#General -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#General">
+        <rdf:type rdf:resource="https://kgrain.github.io/ontology#SkillType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#HR -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#HR"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Hard -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#Hard"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#HarderQuestion -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#HarderQuestion"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Incorrect -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#Incorrect">
+        <rdf:type rdf:resource="https://kgrain.github.io/ontology#CorrectnessLabel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Medium -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#Medium"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#NewSkill -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#NewSkill"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#NoAvailableQuestion -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#NoAvailableQuestion"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#NoRuleCanPick -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#NoRuleCanPick"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Opening -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#Opening"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#PartlyCorrect -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#PartlyCorrect">
+        <rdf:type rdf:resource="https://kgrain.github.io/ontology#CorrectnessLabel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#PrerequisiteCheck -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#PrerequisiteCheck"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Revisit -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#Revisit"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Strong -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#Strong">
+        <rdf:type rdf:resource="https://kgrain.github.io/ontology#Band"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Technical -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#Technical"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#TimeUp -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#TimeUp"/>
+    
+
+
+    <!-- https://kgrain.github.io/ontology#Weak -->
+
+    <owl:NamedIndividual rdf:about="https://kgrain.github.io/ontology#Weak">
+        <rdf:type rdf:resource="https://kgrain.github.io/ontology#Band"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Question"/>
+            <owl:Class>
+                <owl:complementOf rdf:resource="https://kgrain.github.io/ontology#OpeningQuestion"/>
+            </owl:Class>
+        </owl:intersectionOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#testsSkill"/>
+                <owl:someValuesFrom rdf:resource="https://kgrain.github.io/ontology#Skill"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Question"/>
+            <owl:Class>
+                <owl:complementOf rdf:resource="https://kgrain.github.io/ontology#OpeningQuestion"/>
+            </owl:Class>
+        </owl:intersectionOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasDifficultyLevel"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#DifficultyLevel"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Question"/>
+            <owl:Class>
+                <owl:complementOf rdf:resource="https://kgrain.github.io/ontology#OpeningQuestion"/>
+            </owl:Class>
+        </owl:intersectionOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasInterviewType"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#InterviewType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Question"/>
+            <owl:Class>
+                <owl:complementOf rdf:resource="https://kgrain.github.io/ontology#OpeningQuestion"/>
+            </owl:Class>
+        </owl:intersectionOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasMainSkill"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Skill"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Question"/>
+            <owl:Class>
+                <owl:complementOf rdf:resource="https://kgrain.github.io/ontology#OpeningQuestion"/>
+            </owl:Class>
+        </owl:intersectionOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#usesRubric"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Rubric"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Question"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasInterviewType"/>
+                <owl:hasValue rdf:resource="https://kgrain.github.io/ontology#Technical"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasDifficultyScore"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#RulePosition"/>
+            <owl:Class>
+                <owl:complementOf rdf:resource="https://kgrain.github.io/ontology#LastRulePosition"/>
+            </owl:Class>
+        </owl:intersectionOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasNext"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#RulePosition"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Skill"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#hasSkillType"/>
+                <owl:hasValue rdf:resource="https://kgrain.github.io/ontology#FieldSpecific"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#belongsToField"/>
+                <owl:someValuesFrom rdf:resource="https://kgrain.github.io/ontology#Field"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#SkillEstimate"/>
+            <owl:Class>
+                <owl:complementOf rdf:resource="https://kgrain.github.io/ontology#StartingEstimate"/>
+            </owl:Class>
+        </owl:intersectionOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#replaces"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#SkillEstimate"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#SkillEstimate"/>
+            <owl:Class>
+                <owl:complementOf rdf:resource="https://kgrain.github.io/ontology#StartingEstimate"/>
+            </owl:Class>
+        </owl:intersectionOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://kgrain.github.io/ontology#wasDerivedFrom"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="https://kgrain.github.io/ontology#Answer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Answer"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Band"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#CV"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#CandidateRole"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#CorrectnessLabel"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Criterion"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#CriterionScore"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#DifficultyLevel"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Field"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#InterviewType"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#JobDescription"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Person"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Profession"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Question"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#QuestionBank"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Rubric"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#RubricCriterion"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#RulePosition"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#ScaleSettings"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#SelectionDecision"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#SelectionRule"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Session"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Skill"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#SkillEstimate"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#SkillRequirement"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#SkillType"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#StopReason"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Turn"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#CV"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#CandidateRole"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#DifficultyLevel"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#InterviewType"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#JobDescription"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#ScaleSettings"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Session"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Skill"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#StopReason"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#CV"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#CandidateRole"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Field"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#JobDescription"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Person"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Profession"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#ScaleSettings"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Session"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Skill"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#SkillRequirement"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#CV"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#CandidateRole"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#JobDescription"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#ScaleSettings"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Session"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Skill"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Acceptable"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Strong"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Weak"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Behavioral"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#HR"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Technical"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Correct"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Incorrect"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#PartlyCorrect"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#CriterionFollowUp"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#EasierQuestion"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#FollowUp"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#HarderQuestion"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#NewSkill"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Opening"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#PrerequisiteCheck"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Revisit"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Easy"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Hard"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#Medium"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#NoAvailableQuestion"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#NoRuleCanPick"/>
+            <rdf:Description rdf:about="https://kgrain.github.io/ontology#TimeUp"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

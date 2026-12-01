@@ -1,0 +1,1384 @@
+@prefix : <https://kgrain.github.io/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix esco: <http://data.europa.eu/esco/model#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <https://kgrain.github.io/ontology#> .
+
+<https://kgrain.github.io/ontology> rdf:type owl:Ontology .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  https://kgrain.github.io/ontology#alignedWith
+:alignedWith rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#asksAboutCriterion
+:asksAboutCriterion rdf:type owl:ObjectProperty ;
+                    rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#asksQuestion
+:asksQuestion rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#attributedTo
+:attributedTo rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#belongsToField
+:belongsToField rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#forProfession
+:forProfession rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#forSkill
+:forSkill rdf:type owl:ObjectProperty ;
+          rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasAnswer
+:hasAnswer rdf:type owl:ObjectProperty ;
+           rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasBand
+:hasBand rdf:type owl:ObjectProperty ;
+         rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasChosenDifficultyLevel
+:hasChosenDifficultyLevel rdf:type owl:ObjectProperty ;
+                          rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasCorrectnessLabel
+:hasCorrectnessLabel rdf:type owl:ObjectProperty ;
+                     rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasCriterion
+:hasCriterion rdf:type owl:ObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasCriterionScore
+:hasCriterionScore rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasDifficultyLevel
+:hasDifficultyLevel rdf:type owl:ObjectProperty ;
+                    rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasFollowUp
+:hasFollowUp rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf owl:topObjectProperty ;
+             rdf:type owl:IrreflexiveProperty .
+
+
+###  https://kgrain.github.io/ontology#hasInterviewType
+:hasInterviewType rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasMainSkill
+:hasMainSkill rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf :testsSkill .
+
+
+###  https://kgrain.github.io/ontology#hasNext
+:hasNext rdf:type owl:ObjectProperty ;
+         rdfs:subPropertyOf owl:topObjectProperty ;
+         rdf:type owl:FunctionalProperty ,
+                  owl:InverseFunctionalProperty ,
+                  owl:AsymmetricProperty ,
+                  owl:IrreflexiveProperty .
+
+
+###  https://kgrain.github.io/ontology#hasPrerequisite
+:hasPrerequisite rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf owl:topObjectProperty ;
+                 rdf:type owl:AsymmetricProperty ,
+                          owl:IrreflexiveProperty .
+
+
+###  https://kgrain.github.io/ontology#hasQuestion
+:hasQuestion rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasRequiredSkill
+:hasRequiredSkill rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf owl:topObjectProperty ;
+                  owl:propertyChainAxiom ( :hasSkillRequirement
+                                           :requiresSkill
+                                         ) .
+
+
+###  https://kgrain.github.io/ontology#hasRubricCriterion
+:hasRubricCriterion rdf:type owl:ObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasRulePosition
+:hasRulePosition rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasSelectionDecision
+:hasSelectionDecision rdf:type owl:ObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasSkillEstimate
+:hasSkillEstimate rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasSkillRequirement
+:hasSkillRequirement rdf:type owl:ObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasSkillType
+:hasSkillType rdf:type owl:ObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasSkippedRule
+:hasSkippedRule rdf:type owl:ObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasStopReason
+:hasStopReason rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#hasSubskill
+:hasSubskill rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf owl:topObjectProperty ;
+             rdf:type owl:TransitiveProperty .
+
+
+###  https://kgrain.github.io/ontology#includesCriterion
+:includesCriterion rdf:type owl:ObjectProperty ;
+                   owl:propertyChainAxiom ( :hasRubricCriterion
+                                            :hasCriterion
+                                          ) .
+
+
+###  https://kgrain.github.io/ontology#mentionsSkill
+:mentionsSkill rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#performsAgentRole
+:performsAgentRole rdf:type owl:ObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#providesAgentRole
+:providesAgentRole rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#replaces
+:replaces rdf:type owl:ObjectProperty ;
+          rdfs:subPropertyOf owl:topObjectProperty ;
+          rdf:type owl:FunctionalProperty ,
+                   owl:InverseFunctionalProperty ,
+                   owl:AsymmetricProperty ,
+                   owl:IrreflexiveProperty .
+
+
+###  https://kgrain.github.io/ontology#requiresSkill
+:requiresSkill rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#subEventOf
+:subEventOf rdf:type owl:ObjectProperty ;
+            rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#testsSkill
+:testsSkill rdf:type owl:ObjectProperty ;
+            rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#triggeredByAnswer
+:triggeredByAnswer rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf :used .
+
+
+###  https://kgrain.github.io/ontology#triggeredByBand
+:triggeredByBand rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#used
+:used rdf:type owl:ObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#usesCV
+:usesCV rdf:type owl:ObjectProperty ;
+        rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#usesJobDescription
+:usesJobDescription rdf:type owl:ObjectProperty ;
+                    rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#usesRubric
+:usesRubric rdf:type owl:ObjectProperty ;
+            rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#usesRule
+:usesRule rdf:type owl:ObjectProperty ;
+          rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#usesScaleSettings
+:usesScaleSettings rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://kgrain.github.io/ontology#wasDerivedFrom
+:wasDerivedFrom rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf owl:topObjectProperty .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  https://kgrain.github.io/ontology#hasAppliedBaseLevel
+:hasAppliedBaseLevel rdf:type owl:DatatypeProperty ;
+                     rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasAppliedCVRaise
+:hasAppliedCVRaise rdf:type owl:DatatypeProperty ;
+                   rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasBankPosition
+:hasBankPosition rdf:type owl:DatatypeProperty ;
+                 rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasBaseLevel
+:hasBaseLevel rdf:type owl:DatatypeProperty ;
+              rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasCVRaise
+:hasCVRaise rdf:type owl:DatatypeProperty ;
+            rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasDifficultyScore
+:hasDifficultyScore rdf:type owl:DatatypeProperty ;
+                    rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasExpectedMinutes
+:hasExpectedMinutes rdf:type owl:DatatypeProperty ;
+                    rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasImportanceRating
+:hasImportanceRating rdf:type owl:DatatypeProperty ;
+                     rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasLengthInMinutes
+:hasLengthInMinutes rdf:type owl:DatatypeProperty ;
+                    rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasLowScoreThreshold
+:hasLowScoreThreshold rdf:type owl:DatatypeProperty ;
+                      rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasLowerCutPoint
+:hasLowerCutPoint rdf:type owl:DatatypeProperty ;
+                  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasPosition
+:hasPosition rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasScore
+:hasScore rdf:type owl:DatatypeProperty ;
+          rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasSessionID
+:hasSessionID rdf:type owl:DatatypeProperty ;
+              rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasStandardError
+:hasStandardError rdf:type owl:DatatypeProperty ;
+                  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasStartTime
+:hasStartTime rdf:type owl:DatatypeProperty ;
+              rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasStrongThreshold
+:hasStrongThreshold rdf:type owl:DatatypeProperty ;
+                    rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasTurnNumber
+:hasTurnNumber rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasUpperCutPoint
+:hasUpperCutPoint rdf:type owl:DatatypeProperty ;
+                  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasValue
+:hasValue rdf:type owl:DatatypeProperty ;
+          rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasWeakThreshold
+:hasWeakThreshold rdf:type owl:DatatypeProperty ;
+                  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://kgrain.github.io/ontology#hasWeight
+:hasWeight rdf:type owl:DatatypeProperty ;
+           rdfs:subPropertyOf owl:topDataProperty .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://data.europa.eu/esco/model#Skill
+esco:Skill rdf:type owl:Class .
+
+
+###  https://kgrain.github.io/ontology#Agent
+:Agent rdf:type owl:Class .
+
+
+###  https://kgrain.github.io/ontology#Answer
+:Answer rdf:type owl:Class ;
+        rdfs:subClassOf [ rdf:type owl:Restriction ;
+                          owl:onProperty :attributedTo ;
+                          owl:someValuesFrom :Agent
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasCriterionScore ;
+                          owl:someValuesFrom :CriterionScore
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasBand ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onClass :Band
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty [ owl:inverseOf :hasAnswer
+                                         ] ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onClass :Turn
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasCorrectnessLabel ;
+                          owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onClass :CorrectnessLabel
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasScore ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:decimal
+                        ] .
+
+
+###  https://kgrain.github.io/ontology#Band
+:Band rdf:type owl:Class ;
+      owl:equivalentClass [ rdf:type owl:Class ;
+                            owl:oneOf ( :Acceptable
+                                        :Strong
+                                        :Weak
+                                      )
+                          ] .
+
+
+###  https://kgrain.github.io/ontology#CV
+:CV rdf:type owl:Class ;
+    rdfs:subClassOf [ rdf:type owl:Restriction ;
+                      owl:onProperty :mentionsSkill ;
+                      owl:allValuesFrom :Skill
+                    ] .
+
+
+###  https://kgrain.github.io/ontology#CandidateRole
+:CandidateRole rdf:type owl:Class ;
+               rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                 owl:onProperty [ owl:inverseOf :performsAgentRole
+                                                ] ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onClass :Person
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty [ owl:inverseOf :providesAgentRole
+                                                ] ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onClass :Session
+                               ] .
+
+
+###  https://kgrain.github.io/ontology#CorrectnessLabel
+:CorrectnessLabel rdf:type owl:Class ;
+                  owl:equivalentClass [ rdf:type owl:Class ;
+                                        owl:oneOf ( :Correct
+                                                    :Incorrect
+                                                    :PartlyCorrect
+                                                  )
+                                      ] .
+
+
+###  https://kgrain.github.io/ontology#Criterion
+:Criterion rdf:type owl:Class .
+
+
+###  https://kgrain.github.io/ontology#CriterionScore
+:CriterionScore rdf:type owl:Class ;
+                rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                  owl:onProperty :hasCriterion ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onClass :Criterion
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty [ owl:inverseOf :hasCriterionScore
+                                                 ] ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onClass :Answer
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :hasScore ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onDataRange xsd:decimal
+                                ] .
+
+
+###  https://kgrain.github.io/ontology#DifficultyLevel
+:DifficultyLevel rdf:type owl:Class ;
+                 owl:equivalentClass [ rdf:type owl:Class ;
+                                       owl:oneOf ( :Easy
+                                                   :Hard
+                                                   :Medium
+                                                 )
+                                     ] ;
+                 rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                   owl:onProperty :hasBaseLevel ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:decimal
+                                 ] .
+
+
+###  https://kgrain.github.io/ontology#Field
+:Field rdf:type owl:Class .
+
+
+###  https://kgrain.github.io/ontology#FirstRulePosition
+:FirstRulePosition rdf:type owl:Class ;
+                   rdfs:subClassOf :RulePosition ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :usesRule ;
+                                     owl:hasValue :Opening
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty [ owl:inverseOf :hasNext
+                                                    ] ;
+                                     owl:maxQualifiedCardinality "0"^^xsd:nonNegativeInteger ;
+                                     owl:onClass :RulePosition
+                                   ] .
+
+
+###  https://kgrain.github.io/ontology#InterviewType
+:InterviewType rdf:type owl:Class ;
+               owl:equivalentClass [ rdf:type owl:Class ;
+                                     owl:oneOf ( :Behavioral
+                                                 :HR
+                                                 :Technical
+                                               )
+                                   ] ;
+               rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasRulePosition ;
+                                 owl:allValuesFrom :RulePosition
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasRulePosition ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onClass :FirstRulePosition
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasStrongThreshold ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:decimal
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasWeakThreshold ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:decimal
+                               ] .
+
+
+###  https://kgrain.github.io/ontology#JobDescription
+:JobDescription rdf:type owl:Class ;
+                rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                  owl:onProperty :hasSkillRequirement ;
+                                  owl:someValuesFrom :SkillRequirement
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty :forProfession ;
+                                  owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                  owl:onClass :Profession
+                                ] .
+
+
+###  https://kgrain.github.io/ontology#LastRulePosition
+:LastRulePosition rdf:type owl:Class ;
+                  rdfs:subClassOf :RulePosition ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :hasNext ;
+                                    owl:maxQualifiedCardinality "0"^^xsd:nonNegativeInteger ;
+                                    owl:onClass :RulePosition
+                                  ] .
+
+
+###  https://kgrain.github.io/ontology#OpeningQuestion
+:OpeningQuestion rdf:type owl:Class ;
+                 rdfs:subClassOf :Question ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :hasInterviewType ;
+                                   owl:maxQualifiedCardinality "0"^^xsd:nonNegativeInteger ;
+                                   owl:onClass :InterviewType
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :testsSkill ;
+                                   owl:maxQualifiedCardinality "0"^^xsd:nonNegativeInteger ;
+                                   owl:onClass :Skill
+                                 ] .
+
+
+###  https://kgrain.github.io/ontology#Person
+:Person rdf:type owl:Class .
+
+
+###  https://kgrain.github.io/ontology#Profession
+:Profession rdf:type owl:Class ;
+            rdfs:subClassOf [ rdf:type owl:Restriction ;
+                              owl:onProperty :belongsToField ;
+                              owl:someValuesFrom :Field
+                            ] ,
+                            [ rdf:type owl:Restriction ;
+                              owl:onProperty :belongsToField ;
+                              owl:allValuesFrom :Field
+                            ] .
+
+
+###  https://kgrain.github.io/ontology#Question
+:Question rdf:type owl:Class ;
+          rdfs:subClassOf [ rdf:type owl:Restriction ;
+                            owl:onProperty [ owl:inverseOf :hasQuestion
+                                           ] ;
+                            owl:someValuesFrom :QuestionBank
+                          ] ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :asksAboutCriterion ;
+                            owl:allValuesFrom :Criterion
+                          ] ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :hasFollowUp ;
+                            owl:allValuesFrom :Question
+                          ] ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :hasBankPosition ;
+                            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                            owl:onDataRange xsd:integer
+                          ] ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :hasExpectedMinutes ;
+                            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                            owl:onDataRange xsd:decimal
+                          ] .
+
+
+###  https://kgrain.github.io/ontology#QuestionBank
+:QuestionBank rdf:type owl:Class ;
+              rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                owl:onProperty :hasQuestion ;
+                                owl:allValuesFrom :Question
+                              ] .
+
+
+###  https://kgrain.github.io/ontology#Rubric
+:Rubric rdf:type owl:Class ;
+        rdfs:subClassOf [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasRubricCriterion ;
+                          owl:someValuesFrom :RubricCriterion
+                        ] ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasLowScoreThreshold ;
+                          owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                          owl:onDataRange xsd:decimal
+                        ] .
+
+
+###  https://kgrain.github.io/ontology#RubricCriterion
+:RubricCriterion rdf:type owl:Class ;
+                 rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                   owl:onProperty :hasCriterion ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onClass :Criterion
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty [ owl:inverseOf :hasRubricCriterion
+                                                  ] ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onClass :Rubric
+                                 ] ,
+                                 [ rdf:type owl:Restriction ;
+                                   owl:onProperty :hasWeight ;
+                                   owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                   owl:onDataRange xsd:decimal
+                                 ] .
+
+
+###  https://kgrain.github.io/ontology#RulePosition
+:RulePosition rdf:type owl:Class ;
+              rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                owl:onProperty :hasNext ;
+                                owl:allValuesFrom :RulePosition
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :usesRule ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onClass :SelectionRule
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty [ owl:inverseOf :hasRulePosition
+                                               ] ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onClass :InterviewType
+                              ] ,
+                              [ rdf:type owl:Restriction ;
+                                owl:onProperty :hasPosition ;
+                                owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                owl:onDataRange [ rdf:type rdfs:Datatype ;
+                                                  owl:onDatatype xsd:integer ;
+                                                  owl:withRestrictions ( [ xsd:minInclusive 1
+                                                                         ]
+                                                                       )
+                                                ]
+                              ] .
+
+
+###  https://kgrain.github.io/ontology#ScaleSettings
+:ScaleSettings rdf:type owl:Class ;
+               rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasCVRaise ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange [ rdf:type rdfs:Datatype ;
+                                                   owl:onDatatype xsd:decimal ;
+                                                   owl:withRestrictions ( [ xsd:minInclusive 0
+                                                                          ]
+                                                                        )
+                                                 ]
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasLowerCutPoint ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:decimal
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasUpperCutPoint ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:decimal
+                               ] .
+
+
+###  https://kgrain.github.io/ontology#SelectionDecision
+:SelectionDecision rdf:type owl:Class ;
+                   rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                     owl:onProperty :hasSkippedRule ;
+                                     owl:allValuesFrom :SelectionRule
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :used ;
+                                     owl:allValuesFrom [ rdf:type owl:Class ;
+                                                         owl:unionOf ( :Answer
+                                                                       :SkillEstimate
+                                                                     )
+                                                       ]
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :usesRule ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onClass :SelectionRule
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty [ owl:inverseOf :hasSelectionDecision
+                                                    ] ;
+                                     owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onClass :Turn
+                                   ] ,
+                                   [ rdf:type owl:Restriction ;
+                                     owl:onProperty :triggeredByAnswer ;
+                                     owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                     owl:onClass :Answer
+                                   ] .
+
+
+###  https://kgrain.github.io/ontology#SelectionRule
+:SelectionRule rdf:type owl:Class ;
+               owl:equivalentClass [ rdf:type owl:Class ;
+                                     owl:oneOf ( :CriterionFollowUp
+                                                 :EasierQuestion
+                                                 :FollowUp
+                                                 :HarderQuestion
+                                                 :NewSkill
+                                                 :Opening
+                                                 :PrerequisiteCheck
+                                                 :Revisit
+                                               )
+                                   ] ;
+               rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                 owl:onProperty :triggeredByBand ;
+                                 owl:allValuesFrom :Band
+                               ] .
+
+
+###  https://kgrain.github.io/ontology#Session
+:Session rdf:type owl:Class ;
+         rdfs:subClassOf [ rdf:type owl:Restriction ;
+                           owl:onProperty :usesCV ;
+                           owl:allValuesFrom :CV
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasChosenDifficultyLevel ;
+                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                           owl:onClass :DifficultyLevel
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasInterviewType ;
+                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                           owl:onClass :InterviewType
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :providesAgentRole ;
+                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                           owl:onClass :CandidateRole
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :usesJobDescription ;
+                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                           owl:onClass :JobDescription
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :usesScaleSettings ;
+                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                           owl:onClass :ScaleSettings
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasStopReason ;
+                           owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                           owl:onClass :StopReason
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :usesCV ;
+                           owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                           owl:onClass :CV
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasLengthInMinutes ;
+                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                           owl:onDataRange xsd:integer
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasStartTime ;
+                           owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                           owl:onDataRange xsd:dateTime
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasSessionID ;
+                           owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                           owl:onDataRange xsd:string
+                         ] .
+
+
+###  https://kgrain.github.io/ontology#Skill
+:Skill rdf:type owl:Class ;
+       rdfs:subClassOf [ rdf:type owl:Restriction ;
+                         owl:onProperty :alignedWith ;
+                         owl:allValuesFrom esco:Skill
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :belongsToField ;
+                         owl:allValuesFrom :Field
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :hasPrerequisite ;
+                         owl:allValuesFrom :Skill
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :hasSubskill ;
+                         owl:allValuesFrom :Skill
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :hasSkillType ;
+                         owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                         owl:onClass :SkillType
+                       ] .
+
+
+###  https://kgrain.github.io/ontology#SkillEstimate
+:SkillEstimate rdf:type owl:Class ;
+               rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                 owl:onProperty :replaces ;
+                                 owl:allValuesFrom :SkillEstimate
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :wasDerivedFrom ;
+                                 owl:allValuesFrom :Answer
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :forSkill ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onClass :Skill
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty [ owl:inverseOf :hasSkillEstimate
+                                                ] ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onClass :Session
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasStandardError ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:decimal
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasValue ;
+                                 owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onDataRange xsd:decimal
+                               ] .
+
+
+###  https://kgrain.github.io/ontology#SkillRequirement
+:SkillRequirement rdf:type owl:Class ;
+                  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                    owl:onProperty :requiresSkill ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onClass :Skill
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty [ owl:inverseOf :hasSkillRequirement
+                                                   ] ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onClass :JobDescription
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :hasImportanceRating ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange [ rdf:type rdfs:Datatype ;
+                                                      owl:onDatatype xsd:integer ;
+                                                      owl:withRestrictions ( [ xsd:minInclusive 1
+                                                                             ]
+                                                                             [ xsd:maxInclusive 5
+                                                                             ]
+                                                                           )
+                                                    ]
+                                  ] .
+
+
+###  https://kgrain.github.io/ontology#SkillType
+:SkillType rdf:type owl:Class ;
+           owl:equivalentClass [ rdf:type owl:Class ;
+                                 owl:oneOf ( :FieldSpecific
+                                             :General
+                                           )
+                               ] .
+
+
+###  https://kgrain.github.io/ontology#StartingEstimate
+:StartingEstimate rdf:type owl:Class ;
+                  rdfs:subClassOf :SkillEstimate ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :replaces ;
+                                    owl:maxQualifiedCardinality "0"^^xsd:nonNegativeInteger ;
+                                    owl:onClass :SkillEstimate
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :wasDerivedFrom ;
+                                    owl:maxQualifiedCardinality "0"^^xsd:nonNegativeInteger ;
+                                    owl:onClass :Answer
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :hasAppliedBaseLevel ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange xsd:decimal
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :hasAppliedCVRaise ;
+                                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                    owl:onDataRange [ rdf:type rdfs:Datatype ;
+                                                      owl:onDatatype xsd:decimal ;
+                                                      owl:withRestrictions ( [ xsd:minInclusive 0
+                                                                             ]
+                                                                           )
+                                                    ]
+                                  ] .
+
+
+###  https://kgrain.github.io/ontology#StopReason
+:StopReason rdf:type owl:Class ;
+            owl:equivalentClass [ rdf:type owl:Class ;
+                                  owl:oneOf ( :NoAvailableQuestion
+                                              :NoRuleCanPick
+                                              :TimeUp
+                                            )
+                                ] .
+
+
+###  https://kgrain.github.io/ontology#Turn
+:Turn rdf:type owl:Class ;
+      rdfs:subClassOf [ rdf:type owl:Restriction ;
+                        owl:onProperty :hasNext ;
+                        owl:allValuesFrom :Turn
+                      ] ,
+                      [ rdf:type owl:Restriction ;
+                        owl:onProperty :asksQuestion ;
+                        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                        owl:onClass :Question
+                      ] ,
+                      [ rdf:type owl:Restriction ;
+                        owl:onProperty :hasSelectionDecision ;
+                        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                        owl:onClass :SelectionDecision
+                      ] ,
+                      [ rdf:type owl:Restriction ;
+                        owl:onProperty :subEventOf ;
+                        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                        owl:onClass :Session
+                      ] ,
+                      [ rdf:type owl:Restriction ;
+                        owl:onProperty :hasAnswer ;
+                        owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                        owl:onClass :Answer
+                      ] ,
+                      [ rdf:type owl:Restriction ;
+                        owl:onProperty :hasTurnNumber ;
+                        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                        owl:onDataRange xsd:integer
+                      ] .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  https://kgrain.github.io/ontology#Acceptable
+:Acceptable rdf:type owl:NamedIndividual ,
+                     :Band .
+
+
+###  https://kgrain.github.io/ontology#Behavioral
+:Behavioral rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#Correct
+:Correct rdf:type owl:NamedIndividual ,
+                  :CorrectnessLabel .
+
+
+###  https://kgrain.github.io/ontology#CriterionFollowUp
+:CriterionFollowUp rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#EasierQuestion
+:EasierQuestion rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#Easy
+:Easy rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#FieldSpecific
+:FieldSpecific rdf:type owl:NamedIndividual ,
+                        :SkillType ;
+               owl:differentFrom :General .
+
+
+###  https://kgrain.github.io/ontology#FollowUp
+:FollowUp rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#General
+:General rdf:type owl:NamedIndividual ,
+                  :SkillType .
+
+
+###  https://kgrain.github.io/ontology#HR
+:HR rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#Hard
+:Hard rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#HarderQuestion
+:HarderQuestion rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#Incorrect
+:Incorrect rdf:type owl:NamedIndividual ,
+                    :CorrectnessLabel .
+
+
+###  https://kgrain.github.io/ontology#Medium
+:Medium rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#NewSkill
+:NewSkill rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#NoAvailableQuestion
+:NoAvailableQuestion rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#NoRuleCanPick
+:NoRuleCanPick rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#Opening
+:Opening rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#PartlyCorrect
+:PartlyCorrect rdf:type owl:NamedIndividual ,
+                        :CorrectnessLabel .
+
+
+###  https://kgrain.github.io/ontology#PrerequisiteCheck
+:PrerequisiteCheck rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#Revisit
+:Revisit rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#Strong
+:Strong rdf:type owl:NamedIndividual ,
+                 :Band .
+
+
+###  https://kgrain.github.io/ontology#Technical
+:Technical rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#TimeUp
+:TimeUp rdf:type owl:NamedIndividual .
+
+
+###  https://kgrain.github.io/ontology#Weak
+:Weak rdf:type owl:NamedIndividual ,
+               :Band .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ owl:intersectionOf ( :Question
+                       [ rdf:type owl:Class ;
+                         owl:complementOf :OpeningQuestion
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                    owl:onProperty :testsSkill ;
+                    owl:someValuesFrom :Skill
+                  ]
+] .
+
+
+[ owl:intersectionOf ( :Question
+                       [ rdf:type owl:Class ;
+                         owl:complementOf :OpeningQuestion
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                    owl:onProperty :hasDifficultyLevel ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :DifficultyLevel
+                  ]
+] .
+
+
+[ owl:intersectionOf ( :Question
+                       [ rdf:type owl:Class ;
+                         owl:complementOf :OpeningQuestion
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                    owl:onProperty :hasInterviewType ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :InterviewType
+                  ]
+] .
+
+
+[ owl:intersectionOf ( :Question
+                       [ rdf:type owl:Class ;
+                         owl:complementOf :OpeningQuestion
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                    owl:onProperty :hasMainSkill ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :Skill
+                  ]
+] .
+
+
+[ owl:intersectionOf ( :Question
+                       [ rdf:type owl:Class ;
+                         owl:complementOf :OpeningQuestion
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                    owl:onProperty :usesRubric ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :Rubric
+                  ]
+] .
+
+
+[ owl:intersectionOf ( :Question
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :hasInterviewType ;
+                         owl:hasValue :Technical
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                    owl:onProperty :hasDifficultyScore ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onDataRange xsd:decimal
+                  ]
+] .
+
+
+[ owl:intersectionOf ( :RulePosition
+                       [ rdf:type owl:Class ;
+                         owl:complementOf :LastRulePosition
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                    owl:onProperty :hasNext ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :RulePosition
+                  ]
+] .
+
+
+[ owl:intersectionOf ( :Skill
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :hasSkillType ;
+                         owl:hasValue :FieldSpecific
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                    owl:onProperty :belongsToField ;
+                    owl:someValuesFrom :Field
+                  ]
+] .
+
+
+[ owl:intersectionOf ( :SkillEstimate
+                       [ rdf:type owl:Class ;
+                         owl:complementOf :StartingEstimate
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                    owl:onProperty :replaces ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :SkillEstimate
+                  ]
+] .
+
+
+[ owl:intersectionOf ( :SkillEstimate
+                       [ rdf:type owl:Class ;
+                         owl:complementOf :StartingEstimate
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                    owl:onProperty :wasDerivedFrom ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                    owl:onClass :Answer
+                  ]
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :Answer
+                :Band
+                :CV
+                :CandidateRole
+                :CorrectnessLabel
+                :Criterion
+                :CriterionScore
+                :DifficultyLevel
+                :Field
+                :InterviewType
+                :JobDescription
+                :Person
+                :Profession
+                :Question
+                :QuestionBank
+                :Rubric
+                :RubricCriterion
+                :RulePosition
+                :ScaleSettings
+                :SelectionDecision
+                :SelectionRule
+                :Session
+                :Skill
+                :SkillEstimate
+                :SkillRequirement
+                :SkillType
+                :StopReason
+                :Turn
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :CV
+                :CandidateRole
+                :DifficultyLevel
+                :InterviewType
+                :JobDescription
+                :ScaleSettings
+                :Session
+                :Skill
+                :StopReason
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :CV
+                :CandidateRole
+                :Field
+                :JobDescription
+                :Person
+                :Profession
+                :ScaleSettings
+                :Session
+                :Skill
+                :SkillRequirement
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :CV
+                :CandidateRole
+                :JobDescription
+                :ScaleSettings
+                :Session
+                :Skill
+              )
+] .
+
+
+[ rdf:type owl:AllDifferent ;
+  owl:distinctMembers ( :Acceptable
+                        :Strong
+                        :Weak
+                      )
+] .
+
+
+[ rdf:type owl:AllDifferent ;
+  owl:distinctMembers ( :Behavioral
+                        :HR
+                        :Technical
+                      )
+] .
+
+
+[ rdf:type owl:AllDifferent ;
+  owl:distinctMembers ( :Correct
+                        :Incorrect
+                        :PartlyCorrect
+                      )
+] .
+
+
+[ rdf:type owl:AllDifferent ;
+  owl:distinctMembers ( :CriterionFollowUp
+                        :EasierQuestion
+                        :FollowUp
+                        :HarderQuestion
+                        :NewSkill
+                        :Opening
+                        :PrerequisiteCheck
+                        :Revisit
+                      )
+] .
+
+
+[ rdf:type owl:AllDifferent ;
+  owl:distinctMembers ( :Easy
+                        :Hard
+                        :Medium
+                      )
+] .
+
+
+[ rdf:type owl:AllDifferent ;
+  owl:distinctMembers ( :NoAvailableQuestion
+                        :NoRuleCanPick
+                        :TimeUp
+                      )
+] .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
