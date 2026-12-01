@@ -1,0 +1,2641 @@
+@prefix kg-res: <https://kgrain.github.io/resource/> .
+@prefix kgrain: <https://kgrain.github.io/ontology#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+kg-res:Person_030286bd a kgrain:Person ;
+    kgrain:performsAgentRole kg-res:CandidateRole_11cc2383,
+        kg-res:CandidateRole_1880cf16,
+        kg-res:CandidateRole_2a808a8d,
+        kg-res:CandidateRole_3f6aa998,
+        kg-res:CandidateRole_6a1475df,
+        kg-res:CandidateRole_6a5ff9b0,
+        kg-res:CandidateRole_ab24ff9f,
+        kg-res:CandidateRole_f05834e1 .
+
+kg-res:Person_ff86300a a kgrain:Person ;
+    kgrain:performsAgentRole kg-res:CandidateRole_7b728d13,
+        kg-res:CandidateRole_ed3e17a8 .
+
+kg-res:Profession_DataScientist a kgrain:Profession ;
+    kgrain:belongsToField kg-res:Field_Computing .
+
+kg-res:Profession_Nurse a kgrain:Profession ;
+    kgrain:belongsToField kg-res:Field_Healthcare .
+
+kg-res:QuestionBank_Behavioral a kgrain:QuestionBank ;
+    kgrain:hasQuestion kg-res:Question_160e9e3e,
+        kg-res:Question_2859c1a3,
+        kg-res:Question_346e25a8,
+        kg-res:Question_3bf10191,
+        kg-res:Question_6aacb93e,
+        kg-res:Question_79b8808f,
+        kg-res:Question_8c6bee27,
+        kg-res:Question_8d027d83,
+        kg-res:Question_a9ec066c,
+        kg-res:Question_bcd38c50,
+        kg-res:Question_c04dd640,
+        kg-res:Question_c3feedd1,
+        kg-res:Question_d265c978,
+        kg-res:Question_e93f1279,
+        kg-res:Question_f241923b .
+
+kg-res:QuestionBank_HR a kgrain:QuestionBank ;
+    kgrain:hasQuestion kg-res:Question_1b0b5827,
+        kg-res:Question_4b056b4a,
+        kg-res:Question_ada6f6d8,
+        kg-res:Question_bf903e66,
+        kg-res:Question_eddaf56f .
+
+kg-res:QuestionBank_Technical a kgrain:QuestionBank ;
+    kgrain:hasQuestion kg-res:Question_076b932c,
+        kg-res:Question_17217603,
+        kg-res:Question_1c99abb9,
+        kg-res:Question_1effedb8,
+        kg-res:Question_1f3f5d53,
+        kg-res:Question_2b917b09,
+        kg-res:Question_3e25f369,
+        kg-res:Question_49482445,
+        kg-res:Question_4c4cd052,
+        kg-res:Question_547fa1fd,
+        kg-res:Question_57f82b56,
+        kg-res:Question_5e428d9c,
+        kg-res:Question_690f82c7,
+        kg-res:Question_6a5307f9,
+        kg-res:Question_790959a0,
+        kg-res:Question_851e5cf7,
+        kg-res:Question_85ef1a33,
+        kg-res:Question_93d58d60,
+        kg-res:Question_9781f0e7,
+        kg-res:Question_9e4adf45,
+        kg-res:Question_b2beee89,
+        kg-res:Question_b6bbf869,
+        kg-res:Question_d60a275d,
+        kg-res:Question_d62c028d,
+        kg-res:Question_e36711cd,
+        kg-res:Question_e3a54555,
+        kg-res:Question_e4e30ffc,
+        kg-res:Question_e732fe87,
+        kg-res:Question_fc05f898 .
+
+kg-res:Turn_11cc2383_1 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_d62c028d ;
+    kgrain:hasAnswer kg-res:Answer_815c6d80 ;
+    kgrain:hasNext kg-res:Turn_11cc2383_2 ;
+    kgrain:hasTurnNumber 1 ;
+    kgrain:subEventOf kg-res:Session_11cc2383 .
+
+kg-res:Turn_1880cf16_1 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_bcd38c50 ;
+    kgrain:hasAnswer kg-res:Answer_1f0428c1 ;
+    kgrain:hasNext kg-res:Turn_1880cf16_2 ;
+    kgrain:hasTurnNumber 1 ;
+    kgrain:subEventOf kg-res:Session_1880cf16 .
+
+kg-res:Turn_2a808a8d_1 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_2b917b09 ;
+    kgrain:hasAnswer kg-res:Answer_b9ad6468 ;
+    kgrain:hasNext kg-res:Turn_2a808a8d_2 ;
+    kgrain:hasTurnNumber 1 ;
+    kgrain:subEventOf kg-res:Session_2a808a8d .
+
+kg-res:Turn_3f6aa998_1 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_a9ec066c ;
+    kgrain:hasAnswer kg-res:Answer_620a5986 ;
+    kgrain:hasNext kg-res:Turn_3f6aa998_2 ;
+    kgrain:hasTurnNumber 1 ;
+    kgrain:subEventOf kg-res:Session_3f6aa998 .
+
+kg-res:Turn_6a1475df_1 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_eddaf56f ;
+    kgrain:hasAnswer kg-res:Answer_88faadff ;
+    kgrain:hasNext kg-res:Turn_6a1475df_2 ;
+    kgrain:hasTurnNumber 1 ;
+    kgrain:subEventOf kg-res:Session_6a1475df .
+
+kg-res:Turn_6a5ff9b0_1 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_6a5307f9 ;
+    kgrain:hasAnswer kg-res:Answer_87fc7628 ;
+    kgrain:hasNext kg-res:Turn_6a5ff9b0_2 ;
+    kgrain:hasTurnNumber 1 ;
+    kgrain:subEventOf kg-res:Session_6a5ff9b0 .
+
+kg-res:Turn_7b728d13_1 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_79b8808f ;
+    kgrain:hasAnswer kg-res:Answer_b6c19048 ;
+    kgrain:hasNext kg-res:Turn_7b728d13_2 ;
+    kgrain:hasTurnNumber 1 ;
+    kgrain:subEventOf kg-res:Session_7b728d13 .
+
+kg-res:Turn_ab24ff9f_1 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_5e428d9c ;
+    kgrain:hasAnswer kg-res:Answer_4fd861e9 ;
+    kgrain:hasNext kg-res:Turn_ab24ff9f_2 ;
+    kgrain:hasTurnNumber 1 ;
+    kgrain:subEventOf kg-res:Session_ab24ff9f .
+
+kg-res:Turn_ed3e17a8_1 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_b6bbf869 ;
+    kgrain:hasAnswer kg-res:Answer_ae5e92d8 ;
+    kgrain:hasNext kg-res:Turn_ed3e17a8_2 ;
+    kgrain:hasTurnNumber 1 ;
+    kgrain:subEventOf kg-res:Session_ed3e17a8 .
+
+kg-res:Turn_f05834e1_1 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_076b932c ;
+    kgrain:hasAnswer kg-res:Answer_05f069cd ;
+    kgrain:hasNext kg-res:Turn_f05834e1_2 ;
+    kgrain:hasTurnNumber 1 ;
+    kgrain:subEventOf kg-res:Session_f05834e1 .
+
+kg-res:Answer_02b74154 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_ab24ff9f ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_02b74154_approach_reasoning,
+        kg-res:CriterionScore_02b74154_communication,
+        kg-res:CriterionScore_02b74154_edge_case_awareness,
+        kg-res:CriterionScore_02b74154_problem_understanding,
+        kg-res:CriterionScore_02b74154_technical_correctness ;
+    kgrain:hasScore 0.83 .
+
+kg-res:Answer_05f069cd a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_f05834e1 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_05f069cd_approach_reasoning,
+        kg-res:CriterionScore_05f069cd_communication,
+        kg-res:CriterionScore_05f069cd_edge_case_awareness,
+        kg-res:CriterionScore_05f069cd_problem_understanding,
+        kg-res:CriterionScore_05f069cd_technical_correctness ;
+    kgrain:hasScore 0.79 .
+
+kg-res:Answer_092be31a a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_6a1475df ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_092be31a_authenticity,
+        kg-res:CriterionScore_092be31a_clarity,
+        kg-res:CriterionScore_092be31a_professionalism,
+        kg-res:CriterionScore_092be31a_role_relevance ;
+    kgrain:hasScore 0.762 .
+
+kg-res:Answer_1f0428c1 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_1880cf16 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_1f0428c1_action,
+        kg-res:CriterionScore_1f0428c1_communication,
+        kg-res:CriterionScore_1f0428c1_result,
+        kg-res:CriterionScore_1f0428c1_situation ;
+    kgrain:hasScore 0.738 .
+
+kg-res:Answer_20c3c038 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_11cc2383 ;
+    kgrain:hasBand kgrain:Weak ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_20c3c038_approach_reasoning,
+        kg-res:CriterionScore_20c3c038_communication,
+        kg-res:CriterionScore_20c3c038_edge_case_awareness,
+        kg-res:CriterionScore_20c3c038_problem_understanding,
+        kg-res:CriterionScore_20c3c038_technical_correctness ;
+    kgrain:hasScore 0.38 .
+
+kg-res:Answer_228acf71 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_1880cf16 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_228acf71_action,
+        kg-res:CriterionScore_228acf71_communication,
+        kg-res:CriterionScore_228acf71_result,
+        kg-res:CriterionScore_228acf71_situation ;
+    kgrain:hasScore 0.75 .
+
+kg-res:Answer_26de3d02 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_f05834e1 ;
+    kgrain:hasBand kgrain:Acceptable ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_26de3d02_approach_reasoning,
+        kg-res:CriterionScore_26de3d02_communication,
+        kg-res:CriterionScore_26de3d02_edge_case_awareness,
+        kg-res:CriterionScore_26de3d02_problem_understanding,
+        kg-res:CriterionScore_26de3d02_technical_correctness ;
+    kgrain:hasScore 0.44 .
+
+kg-res:Answer_2ae1f402 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_11cc2383 ;
+    kgrain:hasBand kgrain:Weak ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_2ae1f402_approach_reasoning,
+        kg-res:CriterionScore_2ae1f402_communication,
+        kg-res:CriterionScore_2ae1f402_edge_case_awareness,
+        kg-res:CriterionScore_2ae1f402_problem_understanding,
+        kg-res:CriterionScore_2ae1f402_technical_correctness ;
+    kgrain:hasScore 0.38 .
+
+kg-res:Answer_2e36f246 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_2a808a8d ;
+    kgrain:hasBand kgrain:Acceptable ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_2e36f246_approach_reasoning,
+        kg-res:CriterionScore_2e36f246_communication,
+        kg-res:CriterionScore_2e36f246_edge_case_awareness,
+        kg-res:CriterionScore_2e36f246_problem_understanding,
+        kg-res:CriterionScore_2e36f246_technical_correctness ;
+    kgrain:hasScore 0.66 .
+
+kg-res:Answer_3af50b3c a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_6a5ff9b0 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_3af50b3c_approach_reasoning,
+        kg-res:CriterionScore_3af50b3c_communication,
+        kg-res:CriterionScore_3af50b3c_edge_case_awareness,
+        kg-res:CriterionScore_3af50b3c_problem_understanding,
+        kg-res:CriterionScore_3af50b3c_technical_correctness ;
+    kgrain:hasScore 0.81 .
+
+kg-res:Answer_4a460560 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_ab24ff9f ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_4a460560_approach_reasoning,
+        kg-res:CriterionScore_4a460560_communication,
+        kg-res:CriterionScore_4a460560_edge_case_awareness,
+        kg-res:CriterionScore_4a460560_problem_understanding,
+        kg-res:CriterionScore_4a460560_technical_correctness ;
+    kgrain:hasScore 0.79 .
+
+kg-res:Answer_4be60963 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_11cc2383 ;
+    kgrain:hasBand kgrain:Acceptable ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_4be60963_approach_reasoning,
+        kg-res:CriterionScore_4be60963_communication,
+        kg-res:CriterionScore_4be60963_edge_case_awareness,
+        kg-res:CriterionScore_4be60963_problem_understanding,
+        kg-res:CriterionScore_4be60963_technical_correctness ;
+    kgrain:hasScore 0.48 .
+
+kg-res:Answer_4fd861e9 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_ab24ff9f ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_4fd861e9_approach_reasoning,
+        kg-res:CriterionScore_4fd861e9_communication,
+        kg-res:CriterionScore_4fd861e9_edge_case_awareness,
+        kg-res:CriterionScore_4fd861e9_problem_understanding,
+        kg-res:CriterionScore_4fd861e9_technical_correctness ;
+    kgrain:hasScore 0.7 .
+
+kg-res:Answer_575127a4 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_f05834e1 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_575127a4_approach_reasoning,
+        kg-res:CriterionScore_575127a4_communication,
+        kg-res:CriterionScore_575127a4_edge_case_awareness,
+        kg-res:CriterionScore_575127a4_problem_understanding,
+        kg-res:CriterionScore_575127a4_technical_correctness ;
+    kgrain:hasScore 0.79 .
+
+kg-res:Answer_5a237b18 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_1880cf16 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_5a237b18_action,
+        kg-res:CriterionScore_5a237b18_communication,
+        kg-res:CriterionScore_5a237b18_result,
+        kg-res:CriterionScore_5a237b18_situation ;
+    kgrain:hasScore 0.725 .
+
+kg-res:Answer_5aee818e a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_3f6aa998 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_5aee818e_action,
+        kg-res:CriterionScore_5aee818e_communication,
+        kg-res:CriterionScore_5aee818e_result,
+        kg-res:CriterionScore_5aee818e_situation ;
+    kgrain:hasScore 0.778 .
+
+kg-res:Answer_5c8eb88b a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_2a808a8d ;
+    kgrain:hasBand kgrain:Acceptable ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_5c8eb88b_approach_reasoning,
+        kg-res:CriterionScore_5c8eb88b_communication,
+        kg-res:CriterionScore_5c8eb88b_edge_case_awareness,
+        kg-res:CriterionScore_5c8eb88b_problem_understanding,
+        kg-res:CriterionScore_5c8eb88b_technical_correctness ;
+    kgrain:hasScore 0.62 .
+
+kg-res:Answer_620a5986 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_3f6aa998 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_620a5986_action,
+        kg-res:CriterionScore_620a5986_communication,
+        kg-res:CriterionScore_620a5986_result,
+        kg-res:CriterionScore_620a5986_situation ;
+    kgrain:hasScore 0.775 .
+
+kg-res:Answer_62e2862e a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_11cc2383 ;
+    kgrain:hasBand kgrain:Acceptable ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_62e2862e_approach_reasoning,
+        kg-res:CriterionScore_62e2862e_communication,
+        kg-res:CriterionScore_62e2862e_edge_case_awareness,
+        kg-res:CriterionScore_62e2862e_problem_understanding,
+        kg-res:CriterionScore_62e2862e_technical_correctness ;
+    kgrain:hasScore 0.42 .
+
+kg-res:Answer_6b91189d a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_3f6aa998 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_6b91189d_action,
+        kg-res:CriterionScore_6b91189d_communication,
+        kg-res:CriterionScore_6b91189d_result,
+        kg-res:CriterionScore_6b91189d_situation ;
+    kgrain:hasScore 0.8 .
+
+kg-res:Answer_6d7cf898 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_7b728d13 ;
+    kgrain:hasBand kgrain:Weak ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_6d7cf898_action,
+        kg-res:CriterionScore_6d7cf898_communication,
+        kg-res:CriterionScore_6d7cf898_result,
+        kg-res:CriterionScore_6d7cf898_situation ;
+    kgrain:hasScore 0.325 .
+
+kg-res:Answer_7813d58c a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_6a1475df ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_7813d58c_authenticity,
+        kg-res:CriterionScore_7813d58c_clarity,
+        kg-res:CriterionScore_7813d58c_professionalism,
+        kg-res:CriterionScore_7813d58c_role_relevance ;
+    kgrain:hasScore 0.788 .
+
+kg-res:Answer_804595c4 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_7b728d13 ;
+    kgrain:hasBand kgrain:Acceptable ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_804595c4_action,
+        kg-res:CriterionScore_804595c4_communication,
+        kg-res:CriterionScore_804595c4_result,
+        kg-res:CriterionScore_804595c4_situation ;
+    kgrain:hasScore 0.475 .
+
+kg-res:Answer_80ba25f2 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_ab24ff9f ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_80ba25f2_approach_reasoning,
+        kg-res:CriterionScore_80ba25f2_communication,
+        kg-res:CriterionScore_80ba25f2_edge_case_awareness,
+        kg-res:CriterionScore_80ba25f2_problem_understanding,
+        kg-res:CriterionScore_80ba25f2_technical_correctness ;
+    kgrain:hasScore 0.81 .
+
+kg-res:Answer_815c6d80 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_11cc2383 ;
+    kgrain:hasBand kgrain:Acceptable ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_815c6d80_approach_reasoning,
+        kg-res:CriterionScore_815c6d80_communication,
+        kg-res:CriterionScore_815c6d80_edge_case_awareness,
+        kg-res:CriterionScore_815c6d80_problem_understanding,
+        kg-res:CriterionScore_815c6d80_technical_correctness ;
+    kgrain:hasScore 0.41 .
+
+kg-res:Answer_817105c4 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_3f6aa998 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_817105c4_action,
+        kg-res:CriterionScore_817105c4_communication,
+        kg-res:CriterionScore_817105c4_result,
+        kg-res:CriterionScore_817105c4_situation ;
+    kgrain:hasScore 0.738 .
+
+kg-res:Answer_87fc7628 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_6a5ff9b0 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_87fc7628_approach_reasoning,
+        kg-res:CriterionScore_87fc7628_communication,
+        kg-res:CriterionScore_87fc7628_edge_case_awareness,
+        kg-res:CriterionScore_87fc7628_problem_understanding,
+        kg-res:CriterionScore_87fc7628_technical_correctness ;
+    kgrain:hasScore 0.76 .
+
+kg-res:Answer_88faadff a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_6a1475df ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_88faadff_authenticity,
+        kg-res:CriterionScore_88faadff_clarity,
+        kg-res:CriterionScore_88faadff_professionalism,
+        kg-res:CriterionScore_88faadff_role_relevance ;
+    kgrain:hasScore 0.812 .
+
+kg-res:Answer_89a960a6 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_ed3e17a8 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_89a960a6_approach_reasoning,
+        kg-res:CriterionScore_89a960a6_communication,
+        kg-res:CriterionScore_89a960a6_edge_case_awareness,
+        kg-res:CriterionScore_89a960a6_problem_understanding,
+        kg-res:CriterionScore_89a960a6_technical_correctness ;
+    kgrain:hasScore 0.706 .
+
+kg-res:Answer_8a2b64f5 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_ed3e17a8 ;
+    kgrain:hasBand kgrain:Weak ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_8a2b64f5_approach_reasoning,
+        kg-res:CriterionScore_8a2b64f5_communication,
+        kg-res:CriterionScore_8a2b64f5_edge_case_awareness,
+        kg-res:CriterionScore_8a2b64f5_problem_understanding,
+        kg-res:CriterionScore_8a2b64f5_technical_correctness ;
+    kgrain:hasScore 0.11 .
+
+kg-res:Answer_917eb8c9 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_ed3e17a8 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_917eb8c9_approach_reasoning,
+        kg-res:CriterionScore_917eb8c9_communication,
+        kg-res:CriterionScore_917eb8c9_edge_case_awareness,
+        kg-res:CriterionScore_917eb8c9_problem_understanding,
+        kg-res:CriterionScore_917eb8c9_technical_correctness ;
+    kgrain:hasScore 0.73 .
+
+kg-res:Answer_9297f6a7 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_f05834e1 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_9297f6a7_approach_reasoning,
+        kg-res:CriterionScore_9297f6a7_communication,
+        kg-res:CriterionScore_9297f6a7_edge_case_awareness,
+        kg-res:CriterionScore_9297f6a7_problem_understanding,
+        kg-res:CriterionScore_9297f6a7_technical_correctness ;
+    kgrain:hasScore 0.83 .
+
+kg-res:Answer_979fe7a9 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_3f6aa998 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_979fe7a9_action,
+        kg-res:CriterionScore_979fe7a9_communication,
+        kg-res:CriterionScore_979fe7a9_result,
+        kg-res:CriterionScore_979fe7a9_situation ;
+    kgrain:hasScore 0.805 .
+
+kg-res:Answer_97ad0aeb a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_2a808a8d ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_97ad0aeb_approach_reasoning,
+        kg-res:CriterionScore_97ad0aeb_communication,
+        kg-res:CriterionScore_97ad0aeb_edge_case_awareness,
+        kg-res:CriterionScore_97ad0aeb_problem_understanding,
+        kg-res:CriterionScore_97ad0aeb_technical_correctness ;
+    kgrain:hasScore 0.76 .
+
+kg-res:Answer_98056e5b a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_2a808a8d ;
+    kgrain:hasBand kgrain:Weak ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_98056e5b_approach_reasoning,
+        kg-res:CriterionScore_98056e5b_communication,
+        kg-res:CriterionScore_98056e5b_edge_case_awareness,
+        kg-res:CriterionScore_98056e5b_problem_understanding,
+        kg-res:CriterionScore_98056e5b_technical_correctness ;
+    kgrain:hasScore 0.07 .
+
+kg-res:Answer_98612584 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_1880cf16 ;
+    kgrain:hasBand kgrain:Acceptable ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_98612584_action,
+        kg-res:CriterionScore_98612584_communication,
+        kg-res:CriterionScore_98612584_result,
+        kg-res:CriterionScore_98612584_situation ;
+    kgrain:hasScore 0.5 .
+
+kg-res:Answer_9c8afaf5 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_7b728d13 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_9c8afaf5_action,
+        kg-res:CriterionScore_9c8afaf5_communication,
+        kg-res:CriterionScore_9c8afaf5_result,
+        kg-res:CriterionScore_9c8afaf5_situation ;
+    kgrain:hasScore 0.888 .
+
+kg-res:Answer_adb79573 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_1880cf16 ;
+    kgrain:hasBand kgrain:Acceptable ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_adb79573_action,
+        kg-res:CriterionScore_adb79573_communication,
+        kg-res:CriterionScore_adb79573_result,
+        kg-res:CriterionScore_adb79573_situation ;
+    kgrain:hasScore 0.588 .
+
+kg-res:Answer_ae5e92d8 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_ed3e17a8 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_ae5e92d8_approach_reasoning,
+        kg-res:CriterionScore_ae5e92d8_communication,
+        kg-res:CriterionScore_ae5e92d8_edge_case_awareness,
+        kg-res:CriterionScore_ae5e92d8_problem_understanding,
+        kg-res:CriterionScore_ae5e92d8_technical_correctness ;
+    kgrain:hasScore 0.75 .
+
+kg-res:Answer_b6c19048 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_7b728d13 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_b6c19048_action,
+        kg-res:CriterionScore_b6c19048_communication,
+        kg-res:CriterionScore_b6c19048_result,
+        kg-res:CriterionScore_b6c19048_situation ;
+    kgrain:hasScore 0.825 .
+
+kg-res:Answer_b8a6d63f a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_6a5ff9b0 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_b8a6d63f_approach_reasoning,
+        kg-res:CriterionScore_b8a6d63f_communication,
+        kg-res:CriterionScore_b8a6d63f_edge_case_awareness,
+        kg-res:CriterionScore_b8a6d63f_problem_understanding,
+        kg-res:CriterionScore_b8a6d63f_technical_correctness ;
+    kgrain:hasScore 0.884 .
+
+kg-res:Answer_b9ad6468 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_2a808a8d ;
+    kgrain:hasBand kgrain:Weak ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_b9ad6468_approach_reasoning,
+        kg-res:CriterionScore_b9ad6468_communication,
+        kg-res:CriterionScore_b9ad6468_edge_case_awareness,
+        kg-res:CriterionScore_b9ad6468_problem_understanding,
+        kg-res:CriterionScore_b9ad6468_technical_correctness ;
+    kgrain:hasScore 0.05 .
+
+kg-res:Answer_cd89fac6 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_6a5ff9b0 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_cd89fac6_approach_reasoning,
+        kg-res:CriterionScore_cd89fac6_communication,
+        kg-res:CriterionScore_cd89fac6_edge_case_awareness,
+        kg-res:CriterionScore_cd89fac6_problem_understanding,
+        kg-res:CriterionScore_cd89fac6_technical_correctness ;
+    kgrain:hasScore 0.81 .
+
+kg-res:Answer_d17191f5 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_6a1475df ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_d17191f5_authenticity,
+        kg-res:CriterionScore_d17191f5_clarity,
+        kg-res:CriterionScore_d17191f5_professionalism,
+        kg-res:CriterionScore_d17191f5_role_relevance ;
+    kgrain:hasScore 0.762 .
+
+kg-res:Answer_d198164d a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_6a1475df ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_d198164d_authenticity,
+        kg-res:CriterionScore_d198164d_clarity,
+        kg-res:CriterionScore_d198164d_professionalism,
+        kg-res:CriterionScore_d198164d_role_relevance ;
+    kgrain:hasScore 0.812 .
+
+kg-res:Answer_e2a17a9f a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_f05834e1 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_e2a17a9f_approach_reasoning,
+        kg-res:CriterionScore_e2a17a9f_communication,
+        kg-res:CriterionScore_e2a17a9f_edge_case_awareness,
+        kg-res:CriterionScore_e2a17a9f_problem_understanding,
+        kg-res:CriterionScore_e2a17a9f_technical_correctness ;
+    kgrain:hasScore 0.81 .
+
+kg-res:Answer_e2d76307 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_6a5ff9b0 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_e2d76307_approach_reasoning,
+        kg-res:CriterionScore_e2d76307_communication,
+        kg-res:CriterionScore_e2d76307_edge_case_awareness,
+        kg-res:CriterionScore_e2d76307_problem_understanding,
+        kg-res:CriterionScore_e2d76307_technical_correctness ;
+    kgrain:hasScore 0.7 .
+
+kg-res:Answer_f189b4b7 a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_7b728d13 ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_f189b4b7_action,
+        kg-res:CriterionScore_f189b4b7_communication,
+        kg-res:CriterionScore_f189b4b7_result,
+        kg-res:CriterionScore_f189b4b7_situation ;
+    kgrain:hasScore 0.725 .
+
+kg-res:Answer_f2f21a2e a kgrain:Answer ;
+    kgrain:attributedTo kg-res:CandidateRole_ab24ff9f ;
+    kgrain:hasBand kgrain:Strong ;
+    kgrain:hasCriterionScore kg-res:CriterionScore_f2f21a2e_approach_reasoning,
+        kg-res:CriterionScore_f2f21a2e_communication,
+        kg-res:CriterionScore_f2f21a2e_edge_case_awareness,
+        kg-res:CriterionScore_f2f21a2e_problem_understanding,
+        kg-res:CriterionScore_f2f21a2e_technical_correctness ;
+    kgrain:hasScore 0.736 .
+
+kg-res:CV_307d998d a kgrain:CV .
+
+kg-res:CV_3c5638b8 a kgrain:CV .
+
+kg-res:CV_4073b881 a kgrain:CV .
+
+kg-res:CV_67fcd7fd a kgrain:CV .
+
+kg-res:CV_bda9e3c2 a kgrain:CV .
+
+kg-res:CV_bf622eb0 a kgrain:CV .
+
+kg-res:CV_cee4446f a kgrain:CV .
+
+kg-res:CriterionScore_02b74154_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_02b74154_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_02b74154_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_02b74154_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_02b74154_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_05f069cd_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_05f069cd_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_05f069cd_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_05f069cd_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_05f069cd_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_092be31a_authenticity a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_authenticity ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_092be31a_clarity a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_clarity ;
+    kgrain:hasScore 0.65 .
+
+kg-res:CriterionScore_092be31a_professionalism a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_professionalism ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_092be31a_role_relevance a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_role_relevance ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_1f0428c1_action a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_action ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_1f0428c1_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.65 .
+
+kg-res:CriterionScore_1f0428c1_result a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_result ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_1f0428c1_situation a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_situation ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_20c3c038_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.35 .
+
+kg-res:CriterionScore_20c3c038_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.55 .
+
+kg-res:CriterionScore_20c3c038_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.3 .
+
+kg-res:CriterionScore_20c3c038_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.4 .
+
+kg-res:CriterionScore_20c3c038_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.3 .
+
+kg-res:CriterionScore_228acf71_action a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_action ;
+    kgrain:hasScore 0.65 .
+
+kg-res:CriterionScore_228acf71_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_228acf71_result a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_result ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_228acf71_situation a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_situation ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_26de3d02_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.45 .
+
+kg-res:CriterionScore_26de3d02_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.45 .
+
+kg-res:CriterionScore_26de3d02_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.35 .
+
+kg-res:CriterionScore_26de3d02_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.55 .
+
+kg-res:CriterionScore_26de3d02_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.4 .
+
+kg-res:CriterionScore_2ae1f402_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.4 .
+
+kg-res:CriterionScore_2ae1f402_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.55 .
+
+kg-res:CriterionScore_2ae1f402_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.2 .
+
+kg-res:CriterionScore_2ae1f402_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.45 .
+
+kg-res:CriterionScore_2ae1f402_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.3 .
+
+kg-res:CriterionScore_2e36f246_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.65 .
+
+kg-res:CriterionScore_2e36f246_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_2e36f246_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.4 .
+
+kg-res:CriterionScore_2e36f246_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_2e36f246_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_3af50b3c_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_3af50b3c_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_3af50b3c_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_3af50b3c_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_3af50b3c_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_4a460560_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_4a460560_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_4a460560_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_4a460560_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_4a460560_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_4be60963_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.45 .
+
+kg-res:CriterionScore_4be60963_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.6 .
+
+kg-res:CriterionScore_4be60963_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.3 .
+
+kg-res:CriterionScore_4be60963_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.55 .
+
+kg-res:CriterionScore_4be60963_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.5 .
+
+kg-res:CriterionScore_4fd861e9_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_4fd861e9_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.65 .
+
+kg-res:CriterionScore_4fd861e9_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.55 .
+
+kg-res:CriterionScore_4fd861e9_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_4fd861e9_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_575127a4_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_575127a4_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_575127a4_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_575127a4_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_575127a4_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_5a237b18_action a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_action ;
+    kgrain:hasScore 0.65 .
+
+kg-res:CriterionScore_5a237b18_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_5a237b18_result a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_result ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_5a237b18_situation a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_situation ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_5aee818e_action a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_action ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_5aee818e_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.68 .
+
+kg-res:CriterionScore_5aee818e_result a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_result ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_5aee818e_situation a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_situation ;
+    kgrain:hasScore 0.78 .
+
+kg-res:CriterionScore_5c8eb88b_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.6 .
+
+kg-res:CriterionScore_5c8eb88b_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.65 .
+
+kg-res:CriterionScore_5c8eb88b_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.5 .
+
+kg-res:CriterionScore_5c8eb88b_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_5c8eb88b_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.65 .
+
+kg-res:CriterionScore_620a5986_action a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_action ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_620a5986_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_620a5986_result a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_result ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_620a5986_situation a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_situation ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_62e2862e_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.45 .
+
+kg-res:CriterionScore_62e2862e_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.6 .
+
+kg-res:CriterionScore_62e2862e_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.2 .
+
+kg-res:CriterionScore_62e2862e_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.55 .
+
+kg-res:CriterionScore_62e2862e_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.3 .
+
+kg-res:CriterionScore_6b91189d_action a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_action ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_6b91189d_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.65 .
+
+kg-res:CriterionScore_6b91189d_result a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_result ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_6b91189d_situation a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_situation ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_6d7cf898_action a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_action ;
+    kgrain:hasScore 0.3 .
+
+kg-res:CriterionScore_6d7cf898_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.35 .
+
+kg-res:CriterionScore_6d7cf898_result a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_result ;
+    kgrain:hasScore 0.1 .
+
+kg-res:CriterionScore_6d7cf898_situation a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_situation ;
+    kgrain:hasScore 0.55 .
+
+kg-res:CriterionScore_7813d58c_authenticity a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_authenticity ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_7813d58c_clarity a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_clarity ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_7813d58c_professionalism a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_professionalism ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_7813d58c_role_relevance a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_role_relevance ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_804595c4_action a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_action ;
+    kgrain:hasScore 0.55 .
+
+kg-res:CriterionScore_804595c4_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.4 .
+
+kg-res:CriterionScore_804595c4_result a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_result ;
+    kgrain:hasScore 0.3 .
+
+kg-res:CriterionScore_804595c4_situation a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_situation ;
+    kgrain:hasScore 0.65 .
+
+kg-res:CriterionScore_80ba25f2_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_80ba25f2_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_80ba25f2_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_80ba25f2_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_80ba25f2_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_815c6d80_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.4 .
+
+kg-res:CriterionScore_815c6d80_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.55 .
+
+kg-res:CriterionScore_815c6d80_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.3 .
+
+kg-res:CriterionScore_815c6d80_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.45 .
+
+kg-res:CriterionScore_815c6d80_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.35 .
+
+kg-res:CriterionScore_817105c4_action a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_action ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_817105c4_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.6 .
+
+kg-res:CriterionScore_817105c4_result a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_result ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_817105c4_situation a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_situation ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_87fc7628_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_87fc7628_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_87fc7628_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.6 .
+
+kg-res:CriterionScore_87fc7628_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_87fc7628_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_88faadff_authenticity a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_authenticity ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_88faadff_clarity a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_clarity ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_88faadff_professionalism a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_professionalism ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_88faadff_role_relevance a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_role_relevance ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_89a960a6_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_89a960a6_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_89a960a6_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.4 .
+
+kg-res:CriterionScore_89a960a6_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_89a960a6_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.78 .
+
+kg-res:CriterionScore_8a2b64f5_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.1 .
+
+kg-res:CriterionScore_8a2b64f5_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.15 .
+
+kg-res:CriterionScore_8a2b64f5_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.1 .
+
+kg-res:CriterionScore_8a2b64f5_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.12 .
+
+kg-res:CriterionScore_8a2b64f5_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.08 .
+
+kg-res:CriterionScore_917eb8c9_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_917eb8c9_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_917eb8c9_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.55 .
+
+kg-res:CriterionScore_917eb8c9_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_917eb8c9_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_9297f6a7_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_9297f6a7_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_9297f6a7_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_9297f6a7_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_9297f6a7_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_979fe7a9_action a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_action ;
+    kgrain:hasScore 0.84 .
+
+kg-res:CriterionScore_979fe7a9_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.68 .
+
+kg-res:CriterionScore_979fe7a9_result a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_result ;
+    kgrain:hasScore 0.88 .
+
+kg-res:CriterionScore_979fe7a9_situation a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_situation ;
+    kgrain:hasScore 0.82 .
+
+kg-res:CriterionScore_97ad0aeb_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_97ad0aeb_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_97ad0aeb_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.4 .
+
+kg-res:CriterionScore_97ad0aeb_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_97ad0aeb_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_98056e5b_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.05 .
+
+kg-res:CriterionScore_98056e5b_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.1 .
+
+kg-res:CriterionScore_98056e5b_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.05 .
+
+kg-res:CriterionScore_98056e5b_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.1 .
+
+kg-res:CriterionScore_98056e5b_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.05 .
+
+kg-res:CriterionScore_98612584_action a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_action ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_98612584_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.55 .
+
+kg-res:CriterionScore_98612584_result a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_result ;
+    kgrain:hasScore 0.3 .
+
+kg-res:CriterionScore_98612584_situation a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_situation ;
+    kgrain:hasScore 0.45 .
+
+kg-res:CriterionScore_9c8afaf5_action a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_action ;
+    kgrain:hasScore 0.92 .
+
+kg-res:CriterionScore_9c8afaf5_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.88 .
+
+kg-res:CriterionScore_9c8afaf5_result a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_result ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_9c8afaf5_situation a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_situation ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_adb79573_action a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_action ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_adb79573_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.55 .
+
+kg-res:CriterionScore_adb79573_result a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_result ;
+    kgrain:hasScore 0.45 .
+
+kg-res:CriterionScore_adb79573_situation a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_situation ;
+    kgrain:hasScore 0.65 .
+
+kg-res:CriterionScore_ae5e92d8_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_ae5e92d8_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_ae5e92d8_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.65 .
+
+kg-res:CriterionScore_ae5e92d8_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_ae5e92d8_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_b6c19048_action a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_action ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_b6c19048_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_b6c19048_result a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_result ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_b6c19048_situation a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_situation ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_b8a6d63f_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.88 .
+
+kg-res:CriterionScore_b8a6d63f_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.87 .
+
+kg-res:CriterionScore_b8a6d63f_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_b8a6d63f_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.92 .
+
+kg-res:CriterionScore_b8a6d63f_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_b9ad6468_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.05 .
+
+kg-res:CriterionScore_b9ad6468_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.05 .
+
+kg-res:CriterionScore_b9ad6468_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.05 .
+
+kg-res:CriterionScore_b9ad6468_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.05 .
+
+kg-res:CriterionScore_b9ad6468_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.05 .
+
+kg-res:CriterionScore_cd89fac6_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_cd89fac6_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_cd89fac6_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_cd89fac6_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_cd89fac6_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_d17191f5_authenticity a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_authenticity ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_d17191f5_clarity a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_clarity ;
+    kgrain:hasScore 0.65 .
+
+kg-res:CriterionScore_d17191f5_professionalism a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_professionalism ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_d17191f5_role_relevance a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_role_relevance ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_d198164d_authenticity a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_authenticity ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_d198164d_clarity a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_clarity ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_d198164d_professionalism a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_professionalism ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_d198164d_role_relevance a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_role_relevance ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_e2a17a9f_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_e2a17a9f_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_e2a17a9f_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_e2a17a9f_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.9 .
+
+kg-res:CriterionScore_e2a17a9f_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_e2d76307_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_e2d76307_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_e2d76307_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.45 .
+
+kg-res:CriterionScore_e2d76307_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_e2d76307_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_f189b4b7_action a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_action ;
+    kgrain:hasScore 0.75 .
+
+kg-res:CriterionScore_f189b4b7_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.7 .
+
+kg-res:CriterionScore_f189b4b7_result a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_result ;
+    kgrain:hasScore 0.65 .
+
+kg-res:CriterionScore_f189b4b7_situation a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_situation ;
+    kgrain:hasScore 0.8 .
+
+kg-res:CriterionScore_f2f21a2e_approach_reasoning a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasScore 0.78 .
+
+kg-res:CriterionScore_f2f21a2e_communication a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasScore 0.6 .
+
+kg-res:CriterionScore_f2f21a2e_edge_case_awareness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasScore 0.65 .
+
+kg-res:CriterionScore_f2f21a2e_problem_understanding a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasScore 0.85 .
+
+kg-res:CriterionScore_f2f21a2e_technical_correctness a kgrain:CriterionScore ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasScore 0.8 .
+
+kg-res:Field_Healthcare a kgrain:Field .
+
+kg-res:JobDescription_0e14fb15 a kgrain:JobDescription ;
+    rdfs:label "Cloud DevOps Engineer (Barton Creek Managed IT Services)" ;
+    kgrain:forProfession kg-res:Profession_DevOpsEngineer .
+
+kg-res:JobDescription_52e3505f a kgrain:JobDescription ;
+    rdfs:label "Data Engineer (Lakefront Commerce Analytics)" ;
+    kgrain:forProfession kg-res:Profession_DataEngineer .
+
+kg-res:JobDescription_5ea39e30 a kgrain:JobDescription ;
+    rdfs:label "AutoCAD Design Engineer (Bayou City MEP & Fabrication Group)" ;
+    kgrain:forProfession kg-res:Profession_CADDesigner .
+
+kg-res:JobDescription_c009d231 a kgrain:JobDescription ;
+    rdfs:label "Civil & Site Development Engineer (Piedmont Infrastructure & Land Design)" ;
+    kgrain:forProfession kg-res:Profession_CivilEngineer .
+
+kg-res:JobDescription_f67ab008 a kgrain:JobDescription ;
+    rdfs:label "Backend Software Engineer (Microsoft)" ;
+    kgrain:forProfession kg-res:Profession_SoftwareDeveloper .
+
+kg-res:Profession_CADDesigner a kgrain:Profession ;
+    kgrain:belongsToField kg-res:Field_Engineering .
+
+kg-res:Profession_CivilEngineer a kgrain:Profession ;
+    kgrain:belongsToField kg-res:Field_Engineering .
+
+kg-res:Profession_DataEngineer a kgrain:Profession ;
+    kgrain:belongsToField kg-res:Field_Computing .
+
+kg-res:Profession_DevOpsEngineer a kgrain:Profession ;
+    kgrain:belongsToField kg-res:Field_Computing .
+
+kg-res:RubricCriterion_Behavioral_action a kgrain:RubricCriterion ;
+    rdfs:comment "Did the candidate describe specific actions they personally took, not just the team?" ;
+    kgrain:hasCriterion kg-res:Criterion_action ;
+    kgrain:hasWeight 0.25 .
+
+kg-res:RubricCriterion_Behavioral_communication a kgrain:RubricCriterion ;
+    rdfs:comment "Was the story told in a structured, concise way that was easy to follow?" ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasWeight 0.25 .
+
+kg-res:RubricCriterion_Behavioral_result a kgrain:RubricCriterion ;
+    rdfs:comment "Did the candidate share a measurable or concrete outcome of their actions?" ;
+    kgrain:hasCriterion kg-res:Criterion_result ;
+    kgrain:hasWeight 0.25 .
+
+kg-res:RubricCriterion_Behavioral_situation a kgrain:RubricCriterion ;
+    rdfs:comment "Did the candidate clearly set the context/background for the story?" ;
+    kgrain:hasCriterion kg-res:Criterion_situation ;
+    kgrain:hasWeight 0.25 .
+
+kg-res:RubricCriterion_HR_authenticity a kgrain:RubricCriterion ;
+    rdfs:comment "Does the answer sound genuine and personal rather than rehearsed or generic?" ;
+    kgrain:hasCriterion kg-res:Criterion_authenticity ;
+    kgrain:hasWeight 0.25 .
+
+kg-res:RubricCriterion_HR_clarity a kgrain:RubricCriterion ;
+    rdfs:comment "Was the answer clear and reasonably concise, without rambling?" ;
+    kgrain:hasCriterion kg-res:Criterion_clarity ;
+    kgrain:hasWeight 0.25 .
+
+kg-res:RubricCriterion_HR_professionalism a kgrain:RubricCriterion ;
+    rdfs:comment "Did the candidate avoid oversharing, negativity about past employers, or red-flag statements?" ;
+    kgrain:hasCriterion kg-res:Criterion_professionalism ;
+    kgrain:hasWeight 0.25 .
+
+kg-res:RubricCriterion_HR_role_relevance a kgrain:RubricCriterion ;
+    rdfs:comment "Did the candidate connect their answer specifically to this role or company, rather than giving a generic answer?" ;
+    kgrain:hasCriterion kg-res:Criterion_role_relevance ;
+    kgrain:hasWeight 0.25 .
+
+kg-res:RubricCriterion_Technical_approach_reasoning a kgrain:RubricCriterion ;
+    rdfs:comment "Did the candidate verbally explain a logical method, algorithm, or strategy?" ;
+    kgrain:hasCriterion kg-res:Criterion_approach_reasoning ;
+    kgrain:hasWeight 0.2 .
+
+kg-res:RubricCriterion_Technical_communication a kgrain:RubricCriterion ;
+    rdfs:comment "Was the explanation clear, structured, and easy to follow when spoken aloud?" ;
+    kgrain:hasCriterion kg-res:Criterion_communication ;
+    kgrain:hasWeight 0.2 .
+
+kg-res:RubricCriterion_Technical_edge_case_awareness a kgrain:RubricCriterion ;
+    rdfs:comment "Did the candidate mention boundary conditions, failure modes, or exceptions verbally?" ;
+    kgrain:hasCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasWeight 0.2 .
+
+kg-res:RubricCriterion_Technical_problem_understanding a kgrain:RubricCriterion ;
+    rdfs:comment "Did the candidate correctly interpret what the question was asking before answering?" ;
+    kgrain:hasCriterion kg-res:Criterion_problem_understanding ;
+    kgrain:hasWeight 0.2 .
+
+kg-res:RubricCriterion_Technical_technical_correctness a kgrain:RubricCriterion ;
+    rdfs:comment "Is the content of the spoken answer factually and conceptually accurate, with no errors?" ;
+    kgrain:hasCriterion kg-res:Criterion_technical_correctness ;
+    kgrain:hasWeight 0.2 .
+
+kg-res:Skill_AnalyticalThinking a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_AsynchronousProgramming a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_CareerPlanning a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_Communication a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_LearningAgility a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_Monitoring a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_Ownership a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_Planning a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_Responsibility a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_Security a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_SystemDesign a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_TimeManagement a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Turn_11cc2383_2 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_85ef1a33 ;
+    kgrain:hasAnswer kg-res:Answer_20c3c038 ;
+    kgrain:hasNext kg-res:Turn_11cc2383_3 ;
+    kgrain:hasTurnNumber 2 ;
+    kgrain:subEventOf kg-res:Session_11cc2383 .
+
+kg-res:Turn_11cc2383_3 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_e4e30ffc ;
+    kgrain:hasAnswer kg-res:Answer_4be60963 ;
+    kgrain:hasNext kg-res:Turn_11cc2383_4 ;
+    kgrain:hasTurnNumber 3 ;
+    kgrain:subEventOf kg-res:Session_11cc2383 .
+
+kg-res:Turn_11cc2383_4 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_851e5cf7 ;
+    kgrain:hasAnswer kg-res:Answer_62e2862e ;
+    kgrain:hasNext kg-res:Turn_11cc2383_5 ;
+    kgrain:hasTurnNumber 4 ;
+    kgrain:subEventOf kg-res:Session_11cc2383 .
+
+kg-res:Turn_11cc2383_5 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_fc05f898 ;
+    kgrain:hasAnswer kg-res:Answer_2ae1f402 ;
+    kgrain:hasTurnNumber 5 ;
+    kgrain:subEventOf kg-res:Session_11cc2383 .
+
+kg-res:Turn_1880cf16_2 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_346e25a8 ;
+    kgrain:hasAnswer kg-res:Answer_5a237b18 ;
+    kgrain:hasNext kg-res:Turn_1880cf16_3 ;
+    kgrain:hasTurnNumber 2 ;
+    kgrain:subEventOf kg-res:Session_1880cf16 .
+
+kg-res:Turn_1880cf16_3 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_d265c978 ;
+    kgrain:hasAnswer kg-res:Answer_adb79573 ;
+    kgrain:hasNext kg-res:Turn_1880cf16_4 ;
+    kgrain:hasTurnNumber 3 ;
+    kgrain:subEventOf kg-res:Session_1880cf16 .
+
+kg-res:Turn_1880cf16_4 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_c3feedd1 ;
+    kgrain:hasAnswer kg-res:Answer_228acf71 ;
+    kgrain:hasNext kg-res:Turn_1880cf16_5 ;
+    kgrain:hasTurnNumber 4 ;
+    kgrain:subEventOf kg-res:Session_1880cf16 .
+
+kg-res:Turn_1880cf16_5 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_6aacb93e ;
+    kgrain:hasAnswer kg-res:Answer_98612584 ;
+    kgrain:hasTurnNumber 5 ;
+    kgrain:subEventOf kg-res:Session_1880cf16 .
+
+kg-res:Turn_2a808a8d_2 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_93d58d60 ;
+    kgrain:hasAnswer kg-res:Answer_5c8eb88b ;
+    kgrain:hasNext kg-res:Turn_2a808a8d_3 ;
+    kgrain:hasTurnNumber 2 ;
+    kgrain:subEventOf kg-res:Session_2a808a8d .
+
+kg-res:Turn_2a808a8d_3 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_547fa1fd ;
+    kgrain:hasAnswer kg-res:Answer_97ad0aeb ;
+    kgrain:hasNext kg-res:Turn_2a808a8d_4 ;
+    kgrain:hasTurnNumber 3 ;
+    kgrain:subEventOf kg-res:Session_2a808a8d .
+
+kg-res:Turn_2a808a8d_4 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_e732fe87 ;
+    kgrain:hasAnswer kg-res:Answer_98056e5b ;
+    kgrain:hasNext kg-res:Turn_2a808a8d_5 ;
+    kgrain:hasTurnNumber 4 ;
+    kgrain:subEventOf kg-res:Session_2a808a8d .
+
+kg-res:Turn_2a808a8d_5 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_690f82c7 ;
+    kgrain:hasAnswer kg-res:Answer_2e36f246 ;
+    kgrain:hasTurnNumber 5 ;
+    kgrain:subEventOf kg-res:Session_2a808a8d .
+
+kg-res:Turn_3f6aa998_2 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_160e9e3e ;
+    kgrain:hasAnswer kg-res:Answer_979fe7a9 ;
+    kgrain:hasNext kg-res:Turn_3f6aa998_3 ;
+    kgrain:hasTurnNumber 2 ;
+    kgrain:subEventOf kg-res:Session_3f6aa998 .
+
+kg-res:Turn_3f6aa998_3 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_3bf10191 ;
+    kgrain:hasAnswer kg-res:Answer_817105c4 ;
+    kgrain:hasNext kg-res:Turn_3f6aa998_4 ;
+    kgrain:hasTurnNumber 3 ;
+    kgrain:subEventOf kg-res:Session_3f6aa998 .
+
+kg-res:Turn_3f6aa998_4 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_e93f1279 ;
+    kgrain:hasAnswer kg-res:Answer_6b91189d ;
+    kgrain:hasNext kg-res:Turn_3f6aa998_5 ;
+    kgrain:hasTurnNumber 4 ;
+    kgrain:subEventOf kg-res:Session_3f6aa998 .
+
+kg-res:Turn_3f6aa998_5 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_8c6bee27 ;
+    kgrain:hasAnswer kg-res:Answer_5aee818e ;
+    kgrain:hasTurnNumber 5 ;
+    kgrain:subEventOf kg-res:Session_3f6aa998 .
+
+kg-res:Turn_6a1475df_2 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_4b056b4a ;
+    kgrain:hasAnswer kg-res:Answer_7813d58c ;
+    kgrain:hasNext kg-res:Turn_6a1475df_3 ;
+    kgrain:hasTurnNumber 2 ;
+    kgrain:subEventOf kg-res:Session_6a1475df .
+
+kg-res:Turn_6a1475df_3 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_1b0b5827 ;
+    kgrain:hasAnswer kg-res:Answer_d17191f5 ;
+    kgrain:hasNext kg-res:Turn_6a1475df_4 ;
+    kgrain:hasTurnNumber 3 ;
+    kgrain:subEventOf kg-res:Session_6a1475df .
+
+kg-res:Turn_6a1475df_4 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_bf903e66 ;
+    kgrain:hasAnswer kg-res:Answer_092be31a ;
+    kgrain:hasNext kg-res:Turn_6a1475df_5 ;
+    kgrain:hasTurnNumber 4 ;
+    kgrain:subEventOf kg-res:Session_6a1475df .
+
+kg-res:Turn_6a1475df_5 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_ada6f6d8 ;
+    kgrain:hasAnswer kg-res:Answer_d198164d ;
+    kgrain:hasTurnNumber 5 ;
+    kgrain:subEventOf kg-res:Session_6a1475df .
+
+kg-res:Turn_6a5ff9b0_2 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_b2beee89 ;
+    kgrain:hasAnswer kg-res:Answer_cd89fac6 ;
+    kgrain:hasNext kg-res:Turn_6a5ff9b0_3 ;
+    kgrain:hasTurnNumber 2 ;
+    kgrain:subEventOf kg-res:Session_6a5ff9b0 .
+
+kg-res:Turn_6a5ff9b0_3 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_d60a275d ;
+    kgrain:hasAnswer kg-res:Answer_b8a6d63f ;
+    kgrain:hasNext kg-res:Turn_6a5ff9b0_4 ;
+    kgrain:hasTurnNumber 3 ;
+    kgrain:subEventOf kg-res:Session_6a5ff9b0 .
+
+kg-res:Turn_6a5ff9b0_4 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_790959a0 ;
+    kgrain:hasAnswer kg-res:Answer_3af50b3c ;
+    kgrain:hasNext kg-res:Turn_6a5ff9b0_5 ;
+    kgrain:hasTurnNumber 4 ;
+    kgrain:subEventOf kg-res:Session_6a5ff9b0 .
+
+kg-res:Turn_6a5ff9b0_5 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_49482445 ;
+    kgrain:hasAnswer kg-res:Answer_e2d76307 ;
+    kgrain:hasTurnNumber 5 ;
+    kgrain:subEventOf kg-res:Session_6a5ff9b0 .
+
+kg-res:Turn_7b728d13_2 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_2859c1a3 ;
+    kgrain:hasAnswer kg-res:Answer_6d7cf898 ;
+    kgrain:hasNext kg-res:Turn_7b728d13_3 ;
+    kgrain:hasTurnNumber 2 ;
+    kgrain:subEventOf kg-res:Session_7b728d13 .
+
+kg-res:Turn_7b728d13_3 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_8d027d83 ;
+    kgrain:hasAnswer kg-res:Answer_9c8afaf5 ;
+    kgrain:hasNext kg-res:Turn_7b728d13_4 ;
+    kgrain:hasTurnNumber 3 ;
+    kgrain:subEventOf kg-res:Session_7b728d13 .
+
+kg-res:Turn_7b728d13_4 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_f241923b ;
+    kgrain:hasAnswer kg-res:Answer_804595c4 ;
+    kgrain:hasNext kg-res:Turn_7b728d13_5 ;
+    kgrain:hasTurnNumber 4 ;
+    kgrain:subEventOf kg-res:Session_7b728d13 .
+
+kg-res:Turn_7b728d13_5 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_c04dd640 ;
+    kgrain:hasAnswer kg-res:Answer_f189b4b7 ;
+    kgrain:hasTurnNumber 5 ;
+    kgrain:subEventOf kg-res:Session_7b728d13 .
+
+kg-res:Turn_ab24ff9f_2 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_17217603 ;
+    kgrain:hasAnswer kg-res:Answer_80ba25f2 ;
+    kgrain:hasNext kg-res:Turn_ab24ff9f_3 ;
+    kgrain:hasTurnNumber 2 ;
+    kgrain:subEventOf kg-res:Session_ab24ff9f .
+
+kg-res:Turn_ab24ff9f_3 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_1c99abb9 ;
+    kgrain:hasAnswer kg-res:Answer_f2f21a2e ;
+    kgrain:hasNext kg-res:Turn_ab24ff9f_4 ;
+    kgrain:hasTurnNumber 3 ;
+    kgrain:subEventOf kg-res:Session_ab24ff9f .
+
+kg-res:Turn_ab24ff9f_4 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_9781f0e7 ;
+    kgrain:hasAnswer kg-res:Answer_4a460560 ;
+    kgrain:hasNext kg-res:Turn_ab24ff9f_5 ;
+    kgrain:hasTurnNumber 4 ;
+    kgrain:subEventOf kg-res:Session_ab24ff9f .
+
+kg-res:Turn_ab24ff9f_5 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_e3a54555 ;
+    kgrain:hasAnswer kg-res:Answer_02b74154 ;
+    kgrain:hasTurnNumber 5 ;
+    kgrain:subEventOf kg-res:Session_ab24ff9f .
+
+kg-res:Turn_ed3e17a8_2 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_9e4adf45 ;
+    kgrain:hasAnswer kg-res:Answer_917eb8c9 ;
+    kgrain:hasNext kg-res:Turn_ed3e17a8_3 ;
+    kgrain:hasTurnNumber 2 ;
+    kgrain:subEventOf kg-res:Session_ed3e17a8 .
+
+kg-res:Turn_ed3e17a8_3 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_57f82b56 ;
+    kgrain:hasAnswer kg-res:Answer_8a2b64f5 ;
+    kgrain:hasNext kg-res:Turn_ed3e17a8_4 ;
+    kgrain:hasTurnNumber 3 ;
+    kgrain:subEventOf kg-res:Session_ed3e17a8 .
+
+kg-res:Turn_ed3e17a8_4 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_1f3f5d53 ;
+    kgrain:hasAnswer kg-res:Answer_89a960a6 ;
+    kgrain:hasTurnNumber 4 ;
+    kgrain:subEventOf kg-res:Session_ed3e17a8 .
+
+kg-res:Turn_f05834e1_2 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_e36711cd ;
+    kgrain:hasAnswer kg-res:Answer_9297f6a7 ;
+    kgrain:hasNext kg-res:Turn_f05834e1_3 ;
+    kgrain:hasTurnNumber 2 ;
+    kgrain:subEventOf kg-res:Session_f05834e1 .
+
+kg-res:Turn_f05834e1_3 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_3e25f369 ;
+    kgrain:hasAnswer kg-res:Answer_575127a4 ;
+    kgrain:hasNext kg-res:Turn_f05834e1_4 ;
+    kgrain:hasTurnNumber 3 ;
+    kgrain:subEventOf kg-res:Session_f05834e1 .
+
+kg-res:Turn_f05834e1_4 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_1effedb8 ;
+    kgrain:hasAnswer kg-res:Answer_26de3d02 ;
+    kgrain:hasNext kg-res:Turn_f05834e1_5 ;
+    kgrain:hasTurnNumber 4 ;
+    kgrain:subEventOf kg-res:Session_f05834e1 .
+
+kg-res:Turn_f05834e1_5 a kgrain:Turn ;
+    kgrain:asksQuestion kg-res:Question_4c4cd052 ;
+    kgrain:hasAnswer kg-res:Answer_e2a17a9f ;
+    kgrain:hasTurnNumber 5 ;
+    kgrain:subEventOf kg-res:Session_f05834e1 .
+
+kg-res:CV_e705b8a1 a kgrain:CV .
+
+kg-res:Field_Engineering a kgrain:Field .
+
+kg-res:JobDescription_230a01e3 a kgrain:JobDescription ;
+    rdfs:label "Full Stack Software Engineer (Amazon)" ;
+    kgrain:forProfession kg-res:Profession_SoftwareDeveloper .
+
+kg-res:Question_076b932c a kgrain:Question ;
+    rdfs:label "You reduced the p99 checkout API latency by introducing Redis caching and optimizing DynamoDB partition keys. Walk me through the steps you took to identify the bottleneck, design the caching layer, and ensure cache invalidation didn’t cause stale inventory data." ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_PerformanceOptimization ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_160e9e3e a kgrain:Question ;
+    rdfs:label "Describe a situation where you needed to roll out a new feature or update with zero‑downtime in a cloud‑native environment. How did you plan and execute the deployment, what safeguards (e.g., canary releases, automated rollback alerts) did you put in place, and what was the outcome?" ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Planning ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_17217603 a kgrain:Question ;
+    rdfs:label "You previously reduced time‑to‑first‑token by 38 % using semantic prompt caching in Redis and parallel vector retrieval. Explain the design of such a caching layer in detail: what constitutes a cache key, how you handle cache invalidation when the underlying model or prompt templates change, the trade‑offs between cache hit rate and consistency, and how connection‑pooling and Redis clustering affect scalability." ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasDifficultyScore 0.7 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_PerformanceOptimization ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_1b0b5827 a kgrain:Question ;
+    rdfs:label "Our engineering teams use a mix of AutoCAD Civil 3D, HydroCAD, and GIS tools. How do you foster effective collaboration and knowledge sharing across disciplines when team members have varying levels of expertise with these platforms?" ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_1c99abb9 a kgrain:Question ;
+    rdfs:label "Outline an automated evaluation and regression‑testing pipeline for a suite of 1,200 multi‑step interview prompts that exercise tool‑calling, function execution, and hallucination detection. Include how you would orchestrate prompt execution, capture structured outputs, detect deviations (e.g., schema violations, unexpected tool usage), and integrate the pipeline into a CI/CD workflow that gates model or prompt rollouts." ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasDifficultyScore 0.7 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_SoftwareTesting ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_1effedb8 a kgrain:Question ;
+    rdfs:label "Describe how you would improve an existing CI/CD pipeline that currently builds Docker images and deploys to ECS, incorporating GitHub Actions, automated testing, and a canary release strategy to reduce deployment risk." ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_DevOps ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_1f3f5d53 a kgrain:Question ;
+    rdfs:label "Discuss how you would containerize the entire mock interview platform—frontend (React), backend services (FastAPI or Node.js), speech‑to‑text worker, and PostgreSQL—using Docker. Include how you would configure inter‑service networking, manage secrets and environment variables, and set up a CI/CD pipeline to automate testing and deployment to AWS." ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_DevOps ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_2859c1a3 a kgrain:Question ;
+    rdfs:label "Tell me about a time you coordinated care among multiple interdisciplinary team members (e.g., physicians, therapists, case managers) under a tight deadline. How did you organize the communication, what challenges did you face, and what was the result?" ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_2b917b09 a kgrain:Question ;
+    rdfs:label "Describe the process you follow to create a dynamic block library in AutoCAD Mechanical, including how you handle attribute definitions, parameter constraints, and ensure the block complies with your company’s layer and naming standards." ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_CADDesign ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_346e25a8 a kgrain:Question ;
+    rdfs:label "Tell me about a time when a production issue occurred in one of your Amazon EKS clusters. What was the root cause, how did you respond to restore service, and what did you learn that helped prevent similar incidents?" ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_3bf10191 a kgrain:Question ;
+    rdfs:label "Give an example of an incident involving a regional failover or service disruption where you had to ensure no data loss for an event‑driven pipeline. What steps did you take to diagnose, mitigate, and verify the system’s reliability afterward?" ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_3e25f369 a kgrain:Question ;
+    rdfs:label "Design a PostgreSQL schema to support a multi‑warehouse catalog where a product can have different stock levels per warehouse, and orders may reserve inventory across warehouses. Discuss how you would enforce data integrity and handle concurrent reservation requests." ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_Databases ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_49482445 a kgrain:Question ;
+    rdfs:label "Explain your approach to monitoring a suite of microservices on AWS, including the use of CloudWatch metrics, alarms, and health‑check endpoints. How would you detect and respond to a sudden spike in request latency that could cause timeout errors in your order‑fulfillment workers?" ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_Monitoring ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_4b056b4a a kgrain:Question ;
+    rdfs:label "Describe a time when you had to reconcile conflicting stakeholder demands—such as community concerns, regulatory requirements, and budget constraints—while designing a stormwater management solution that adhered to AASHTO/DOT standards. What was your decision‑making process and the outcome?" ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_4c4cd052 a kgrain:Question ;
+    rdfs:label "For a customer‑facing React application written in TypeScript, outline a testing strategy that covers unit, integration, and accessibility testing using Jest (or similar) and how you would integrate those tests into the CI workflow." ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_SoftwareTesting ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_547fa1fd a kgrain:Question ;
+    rdfs:label "Explain how you would use Navisworks to identify and resolve a spatial clash between a ductwork system and a structural steel beam, and how you would communicate the resolution back to the design team using Autodesk Vault and Bluebeam." ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_CADDesign ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_57f82b56 a kgrain:Question ;
+    rdfs:label "Explain the key components and data flow needed to implement real‑time video interviews using WebRTC, while simultaneously capturing audio for Whisper transcription and sending the transcript to an OpenAI model for instant feedback. Highlight how you would manage latency, synchronization of video/audio streams, and any fallback mechanisms for network disruptions." ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_RealTimeCommunication ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_5e428d9c a kgrain:Question ;
+    rdfs:label "Design an end‑to‑end architecture for an AI‑powered mock interview platform that supports real‑time video (WebRTC), live speech‑to‑text transcription (Whisper), LLM‑driven interview question generation and feedback, and token‑level streaming of model responses to the UI. Describe the major components, how they interact, where you would place stateful services (e.g., Redis, PostgreSQL with pgvector), and the key techniques you would use to keep overall latency below 500 ms for 100 k concurrent users." ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasDifficultyScore 0.7 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_SystemDesign ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_690f82c7 a kgrain:Question ;
+    rdfs:label "You need to batch‑plot a set of 150 drawing sheets that each require different plot styles and title blocks based on discipline (mechanical, electrical, piping). How would you design an AutoLISP routine to handle this task efficiently, and what safeguards would you build into the script to prevent plotting errors?" ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_CADDesign ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_6a5307f9 a kgrain:Question ;
+    rdfs:label "You reduced the p99 checkout API latency by 42% in your last role. Can you walk me through the specific steps you took—such as caching strategies, DynamoDB partition key design, and any other optimizations—to achieve that improvement, and why each step helped lower latency?" ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_PerformanceOptimization ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_6aacb93e a kgrain:Question ;
+    rdfs:label "Share a situation where you had to enforce security best practices—such as least‑privilege IAM roles or automated SSL certificate renewals—while still meeting tight delivery deadlines. How did you balance security and speed, and what was the result?" ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Responsibility ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_790959a0 a kgrain:Question ;
+    rdfs:label "Describe how you would set up a CI/CD pipeline using GitHub Actions that builds Docker images, runs unit and integration tests (including Jest for the frontend), and deploys a Node.js microservice to AWS ECS. Highlight the stages, any secrets management, and how you’d roll back a failed deployment." ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_DevOps ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_79b8808f a kgrain:Question ;
+    rdfs:label "Describe a situation during your clinical rotations when you had to quickly learn and apply a new protocol or piece of technology to ensure patient safety. What was the context, what actions did you take, and what was the outcome?" ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_LearningAgility ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_851e5cf7 a kgrain:Question ;
+    rdfs:label "Suppose your team needs to provision a new analytics data warehouse for a reporting workload that requires high concurrency and occasional large ad‑hoc queries. How would you decide between Snowflake and Amazon Redshift, considering factors such as compute scaling, cost model, and data sharing capabilities?" ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_DataEngineering ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_85ef1a33 a kgrain:Question ;
+    rdfs:label "Describe the key design considerations you would apply when building a near‑real‑time Kafka‑to‑S3 ingestion pipeline that must preserve event order and provide exactly‑once semantics, especially in the context of downstream analytics." ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_DataEngineering ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_8c6bee27 a kgrain:Question ;
+    rdfs:label "Talk about a time you built or contributed to a distributed system that required consensus (e.g., using Raft) and had to handle split‑brain or network‑partition scenarios. What was your role, how did you test and recover from those failure modes, and what did you learn that you applied to later projects?" ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_8d027d83 a kgrain:Question ;
+    rdfs:label "Give an example of when you identified a potential error in documentation or medication administration. What steps did you take to address the issue, and how did your actions impact patient care?" ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Accountability ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_93d58d60 a kgrain:Question ;
+    rdfs:label "When reviewing a set of P&ID schematics for a new chemical processing plant, what key GD&T considerations do you apply to ensure that the piping components you model in AutoCAD Plant 3D will be fabricated without tolerance-related issues?" ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_CADDesign ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_9781f0e7 a kgrain:Question ;
+    rdfs:label "Describe how you would implement robust safety guardrails on high‑throughput inference endpoints, focusing on structured JSON schema enforcement and rate‑limiting middleware. Discuss how you would validate incoming payloads to prevent malicious tool invocation, how you would design deterministic tool execution under concurrency, and how you would expose metrics (e.g., via OpenTelemetry) to monitor violations in real time." ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasDifficultyScore 0.7 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_Security ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_9e4adf45 a kgrain:Question ;
+    rdfs:label "Outline a relational database schema in PostgreSQL for storing mock interview data, including users, interview sessions, questions, AI‑generated feedback, and performance metrics. Explain how you would normalize the tables, which indexes you would create for common query patterns, and how you would handle versioning of questions or feedback over time." ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_Databases ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_a9ec066c a kgrain:Question ;
+    rdfs:label "Tell me about a time you designed and delivered a multi‑tenant backend service that had to meet strict latency targets. What was the situation, what specific actions did you take to improve latency, and what measurable results did you achieve?" ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Ownership ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_ada6f6d8 a kgrain:Question ;
+    rdfs:label "Imagine you are tasked with designing a grading and stormwater system for a site with a high groundwater table, limited right‑of‑way, and projected increases in extreme rainfall due to climate change. Walk us through how you would structure the design workflow, integrate AutoCAD Civil 3D and HydroCAD models, and ensure compliance with the latest AASHTO/DOT standards while mitigating risk." ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_b2beee89 a kgrain:Question ;
+    rdfs:label "Design a RESTful endpoint for a real‑time inventory availability service that needs to support pagination, filtering by warehouse, and graceful handling of out‑of‑stock scenarios. Explain the key request/response elements, HTTP status codes, and how you would structure the endpoint to remain performant under high traffic." ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_RESTAPIs ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_b6bbf869 a kgrain:Question ;
+    rdfs:label "Given the requirement to expose REST endpoints for managing interview sessions, fetching analytics, and calling the OpenAI API, compare using FastAPI versus Node.js (Express) for the backend. Discuss factors such as concurrency model, developer productivity, library ecosystem for AI integration, and how each choice would affect deployment and scaling." ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_RESTAPIs ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_bcd38c50 a kgrain:Question ;
+    rdfs:label "Can you walk me through a specific situation where you needed to reduce deployment lead times for your microservices? Describe the actions you took, the tools you used, and the measurable outcome of your effort." ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_TimeManagement ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_bf903e66 a kgrain:Question ;
+    rdfs:label "If a roadway rehabilitation project you led passes final inspection but later exhibits drainage failures that cause pavement distress, what immediate actions would you take to address the issue, and how would you prevent similar problems in future designs?" ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_Accountability ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_c04dd640 a kgrain:Question ;
+    rdfs:label "Discuss a project or task during your nursing education or work as a patient care technician where you used data or evidence to improve a process or outcome. What data did you analyze, what changes did you implement, and what were the results?" ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_AnalyticalThinking ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_c3feedd1 a kgrain:Question ;
+    rdfs:label "Give an example of a project where you built observability dashboards with Prometheus and Grafana (or similar tools). What problem were you solving, what steps did you take to design the alerts, and how did it affect mean time to recovery (MTTR)?" ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Initiative ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_d265c978 a kgrain:Question ;
+    rdfs:label "Describe an instance where you discovered configuration drift between development, staging, and production environments. How did you use Terraform (or other IaC tools) to address the drift, and what impact did that have on your team's workflow?" ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_d60a275d a kgrain:Question ;
+    rdfs:label "When modeling an e‑commerce order and inventory system in PostgreSQL, what tables, primary/foreign keys, and indexing strategies would you choose to ensure data consistency and support high‑concurrency writes during flash‑sale events? Discuss any trade‑offs you’d consider." ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_Databases ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_d62c028d a kgrain:Question ;
+    rdfs:label "You reduced Snowflake transformation runtime by using incremental dbt materializations and clustering keys. Can you explain the trade‑offs involved in choosing an incremental model versus a full refresh, and how clustering keys affect query performance and storage costs?" ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_DataEngineering ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_e36711cd a kgrain:Question ;
+    rdfs:label "Imagine you need to build an asynchronous order‑fulfillment pipeline using AWS SQS and Lambda, similar to what you implemented at Cascade Retail. Explain how you would guarantee exactly‑once processing, handle failures, and scale the workers during peak traffic." ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_AsynchronousProgramming ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_e3a54555 a kgrain:Question ;
+    rdfs:label "You built a full‑duplex voice‑to‑voice conversational agent achieving sub‑600 ms turn latency using WebSockets and streaming audio chunks. Explain the end‑to‑end data flow required to achieve similar latency in a mock interview scenario that streams audio to Whisper for transcription, feeds the transcript to an LLM, and streams the LLM’s token response back to the client. Include handling of network jitter, chunk sizing, interrupt handling, and any back‑pressure mechanisms you would employ." ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasDifficultyScore 0.7 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_RealTimeCommunication ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_e4e30ffc a kgrain:Question ;
+    rdfs:label "You implemented automated data‑quality checks with Great Expectations and dbt tests. How would you structure the validation suite to catch schema drift, data freshness, and business‑logic violations, and what monitoring or alerting mechanisms would you put in place for production failures?" ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_DataEngineering ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_e732fe87 a kgrain:Question ;
+    rdfs:label "Walk me through the steps you take to automate Bill of Materials (BOM) extraction from a large assembly in Inventor and then publish it to Autodesk Vault, highlighting any challenges you’ve encountered with part number consistency or revision control." ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_CADDesign ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_e93f1279 a kgrain:Question ;
+    rdfs:label "Recall a project where you automated multi‑region infrastructure provisioning and CI/CD pipelines using tools like Terraform and Azure DevOps. What challenges did you face in scaling the environment, how did you address them, and what impact did the automation have on deployment speed or team productivity?" ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Initiative ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_eddaf56f a kgrain:Question ;
+    rdfs:label "Looking five years ahead, how do you envision your role evolving within municipal infrastructure projects, especially in integrating emerging sustainability practices into stormwater management and roadway rehabilitation?" ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_CareerPlanning ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_f241923b a kgrain:Question ;
+    rdfs:label "Share an experience where you needed to adapt your communication style to effectively educate a patient or family member with limited health literacy. What strategies did you use, and what was the outcome for the patient’s understanding and compliance?" ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Communication ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_fc05f898 a kgrain:Question ;
+    rdfs:label "In your Real‑Time Urban Mobility Lakehouse project you used Apache Iceberg for ACID‑compliant tables. What are the main advantages of Iceberg over traditional Hive tables or Delta Lake in a streaming‑plus‑batch environment, and how does it support schema evolution and partition management?" ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 6.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_DataEngineering ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Skill_Accountability a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_Initiative a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_RESTAPIs a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_RealTimeCommunication a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_SoftwareTesting a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:JobDescription_5a93cbc3 a kgrain:JobDescription ;
+    rdfs:label "AI Full Stack Developer (PitchNode)" ;
+    kgrain:forProfession kg-res:Profession_SoftwareDeveloper .
+
+kg-res:Profession_SoftwareDeveloper a kgrain:Profession ;
+    kgrain:belongsToField kg-res:Field_Computing .
+
+kg-res:Skill_Databases a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_DevOps a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_PerformanceOptimization a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Field_Computing a kgrain:Field .
+
+kg-res:Session_ed3e17a8 a kgrain:Session ;
+    kgrain:hasChosenDifficultyLevel kgrain:Medium ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasLengthInMinutes 30 ;
+    kgrain:hasSessionID "ed3e17a8-ef30-42d0-bc3c-d6b96a009122" ;
+    kgrain:hasStartTime "2026-11-28T02:40:22.876470+00:00"^^xsd:dateTime ;
+    kgrain:providesAgentRole kg-res:CandidateRole_ed3e17a8 ;
+    kgrain:usesCV kg-res:CV_67fcd7fd ;
+    kgrain:usesJobDescription kg-res:JobDescription_5a93cbc3 .
+
+kg-res:Skill_ProblemSolving a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_Teamwork a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Rubric_HR a kgrain:Rubric ;
+    kgrain:hasLowScoreThreshold 0.4 ;
+    kgrain:hasRubricCriterion kg-res:RubricCriterion_HR_authenticity,
+        kg-res:RubricCriterion_HR_clarity,
+        kg-res:RubricCriterion_HR_professionalism,
+        kg-res:RubricCriterion_HR_role_relevance .
+
+kg-res:Session_11cc2383 a kgrain:Session ;
+    kgrain:hasChosenDifficultyLevel kgrain:Medium ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasLengthInMinutes 30 ;
+    kgrain:hasSessionID "11cc2383-1998-4b42-94c7-89c83ad78d7a" ;
+    kgrain:hasStartTime "2026-11-30T15:59:32.086059+00:00"^^xsd:dateTime ;
+    kgrain:providesAgentRole kg-res:CandidateRole_11cc2383 ;
+    kgrain:usesCV kg-res:CV_bda9e3c2 ;
+    kgrain:usesJobDescription kg-res:JobDescription_52e3505f .
+
+kg-res:Session_1880cf16 a kgrain:Session ;
+    kgrain:hasChosenDifficultyLevel kgrain:Medium ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasLengthInMinutes 30 ;
+    kgrain:hasSessionID "1880cf16-cea5-4d46-9107-004452a1b41a" ;
+    kgrain:hasStartTime "2026-11-30T15:48:08.179091+00:00"^^xsd:dateTime ;
+    kgrain:providesAgentRole kg-res:CandidateRole_1880cf16 ;
+    kgrain:usesCV kg-res:CV_307d998d ;
+    kgrain:usesJobDescription kg-res:JobDescription_0e14fb15 .
+
+kg-res:Session_2a808a8d a kgrain:Session ;
+    kgrain:hasChosenDifficultyLevel kgrain:Medium ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasLengthInMinutes 30 ;
+    kgrain:hasSessionID "2a808a8d-d517-41c7-bb4d-50a998a3cab2" ;
+    kgrain:hasStartTime "2026-11-30T01:46:05.892232+00:00"^^xsd:dateTime ;
+    kgrain:providesAgentRole kg-res:CandidateRole_2a808a8d ;
+    kgrain:usesCV kg-res:CV_cee4446f ;
+    kgrain:usesJobDescription kg-res:JobDescription_5ea39e30 .
+
+kg-res:Session_3f6aa998 a kgrain:Session ;
+    kgrain:hasChosenDifficultyLevel kgrain:Medium ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasLengthInMinutes 30 ;
+    kgrain:hasSessionID "3f6aa998-233a-4f28-986e-5b6e5f7514ef" ;
+    kgrain:hasStartTime "2026-11-30T02:01:37.710242+00:00"^^xsd:dateTime ;
+    kgrain:providesAgentRole kg-res:CandidateRole_3f6aa998 ;
+    kgrain:usesCV kg-res:CV_bf622eb0 ;
+    kgrain:usesJobDescription kg-res:JobDescription_f67ab008 .
+
+kg-res:Session_6a1475df a kgrain:Session ;
+    kgrain:hasChosenDifficultyLevel kgrain:Hard ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasLengthInMinutes 30 ;
+    kgrain:hasSessionID "6a1475df-1ec5-4a48-975b-344d4b490aa1" ;
+    kgrain:hasStartTime "2026-11-30T02:16:47.491835+00:00"^^xsd:dateTime ;
+    kgrain:providesAgentRole kg-res:CandidateRole_6a1475df ;
+    kgrain:usesJobDescription kg-res:JobDescription_c009d231 .
+
+kg-res:Session_6a5ff9b0 a kgrain:Session ;
+    kgrain:hasChosenDifficultyLevel kgrain:Medium ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasLengthInMinutes 30 ;
+    kgrain:hasSessionID "6a5ff9b0-f76d-4758-96d0-f63691232ebb" ;
+    kgrain:hasStartTime "2026-11-30T16:39:05.661362+00:00"^^xsd:dateTime ;
+    kgrain:providesAgentRole kg-res:CandidateRole_6a5ff9b0 ;
+    kgrain:usesCV kg-res:CV_e705b8a1 ;
+    kgrain:usesJobDescription kg-res:JobDescription_230a01e3 .
+
+kg-res:Session_7b728d13 a kgrain:Session ;
+    kgrain:hasChosenDifficultyLevel kgrain:Medium ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasLengthInMinutes 30 ;
+    kgrain:hasSessionID "7b728d13-491d-4e5a-9f6a-d58371128cd9" ;
+    kgrain:hasStartTime "2026-11-28T03:03:44.837924+00:00"^^xsd:dateTime ;
+    kgrain:providesAgentRole kg-res:CandidateRole_7b728d13 ;
+    kgrain:usesCV kg-res:CV_4073b881 ;
+    kgrain:usesJobDescription kg-res:JobDescription_5a93cbc3 .
+
+kg-res:Session_ab24ff9f a kgrain:Session ;
+    kgrain:hasChosenDifficultyLevel kgrain:Hard ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasLengthInMinutes 30 ;
+    kgrain:hasSessionID "ab24ff9f-325b-4566-a1ea-79b5074bc649" ;
+    kgrain:hasStartTime "2026-11-30T16:12:44.972813+00:00"^^xsd:dateTime ;
+    kgrain:providesAgentRole kg-res:CandidateRole_ab24ff9f ;
+    kgrain:usesCV kg-res:CV_3c5638b8 ;
+    kgrain:usesJobDescription kg-res:JobDescription_5a93cbc3 .
+
+kg-res:Session_f05834e1 a kgrain:Session ;
+    kgrain:hasChosenDifficultyLevel kgrain:Medium ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasLengthInMinutes 30 ;
+    kgrain:hasSessionID "f05834e1-643a-4263-8c12-2b15612b73c5" ;
+    kgrain:hasStartTime "2026-11-30T16:29:00.794401+00:00"^^xsd:dateTime ;
+    kgrain:providesAgentRole kg-res:CandidateRole_f05834e1 ;
+    kgrain:usesCV kg-res:CV_e705b8a1 ;
+    kgrain:usesJobDescription kg-res:JobDescription_230a01e3 .
+
+kg-res:Skill_CADDesign a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_DataEngineering a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kgrain:HR kgrain:hasStrongThreshold 0.7 ;
+    kgrain:hasWeakThreshold 0.4 .
+
+kg-res:CandidateRole_ed3e17a8 a kgrain:CandidateRole .
+
+kg-res:Criterion_authenticity a kgrain:Criterion ;
+    rdfs:label "Authenticity" .
+
+kg-res:Criterion_clarity a kgrain:Criterion ;
+    rdfs:label "Clarity & Conciseness" .
+
+kg-res:Criterion_professionalism a kgrain:Criterion ;
+    rdfs:label "Professionalism" .
+
+kg-res:Criterion_role_relevance a kgrain:Criterion ;
+    rdfs:label "Relevance to Role/Company" .
+
+kg-res:CandidateRole_11cc2383 a kgrain:CandidateRole .
+
+kg-res:CandidateRole_1880cf16 a kgrain:CandidateRole .
+
+kg-res:CandidateRole_2a808a8d a kgrain:CandidateRole .
+
+kg-res:CandidateRole_3f6aa998 a kgrain:CandidateRole .
+
+kg-res:CandidateRole_6a1475df a kgrain:CandidateRole .
+
+kg-res:CandidateRole_6a5ff9b0 a kgrain:CandidateRole .
+
+kg-res:CandidateRole_7b728d13 a kgrain:CandidateRole .
+
+kg-res:CandidateRole_ab24ff9f a kgrain:CandidateRole .
+
+kg-res:CandidateRole_f05834e1 a kgrain:CandidateRole .
+
+kg-res:Rubric_Behavioral a kgrain:Rubric ;
+    kgrain:hasLowScoreThreshold 0.4 ;
+    kgrain:hasRubricCriterion kg-res:RubricCriterion_Behavioral_action,
+        kg-res:RubricCriterion_Behavioral_communication,
+        kg-res:RubricCriterion_Behavioral_result,
+        kg-res:RubricCriterion_Behavioral_situation .
+
+kg-res:Criterion_action a kgrain:Criterion ;
+    rdfs:label "Action (Task)" .
+
+kg-res:Criterion_result a kgrain:Criterion ;
+    rdfs:label "Result" .
+
+kg-res:Criterion_situation a kgrain:Criterion ;
+    rdfs:label "Situation" .
+
+kgrain:Behavioral kgrain:hasStrongThreshold 0.7 ;
+    kgrain:hasWeakThreshold 0.4 .
+
+kg-res:Rubric_Technical a kgrain:Rubric ;
+    kgrain:hasLowScoreThreshold 0.4 ;
+    kgrain:hasRubricCriterion kg-res:RubricCriterion_Technical_approach_reasoning,
+        kg-res:RubricCriterion_Technical_communication,
+        kg-res:RubricCriterion_Technical_edge_case_awareness,
+        kg-res:RubricCriterion_Technical_problem_understanding,
+        kg-res:RubricCriterion_Technical_technical_correctness .
+
+kg-res:Criterion_approach_reasoning a kgrain:Criterion ;
+    rdfs:label "Approach & Reasoning" .
+
+kg-res:Criterion_edge_case_awareness a kgrain:Criterion ;
+    rdfs:label "Edge Case Awareness" .
+
+kg-res:Criterion_problem_understanding a kgrain:Criterion ;
+    rdfs:label "Problem Understanding" .
+
+kg-res:Criterion_technical_correctness a kgrain:Criterion ;
+    rdfs:label "Technical Correctness" .
+
+kgrain:Technical kgrain:hasStrongThreshold 0.7 ;
+    kgrain:hasWeakThreshold 0.4 .
+
+kg-res:Criterion_communication a kgrain:Criterion ;
+    rdfs:label "Communication" .
+

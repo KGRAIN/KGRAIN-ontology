@@ -1,0 +1,149 @@
+@prefix esco: <http://data.europa.eu/esco/model#> .
+@prefix kg-res: <https://kgrain.github.io/resource/> .
+@prefix kgrain: <https://kgrain.github.io/ontology#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+kg-res:Skill_Accountability kgrain:alignedWith <http://data.europa.eu/esco/skill/f90d4810-8bac-4e5e-b870-3e35a4138ff7> .
+
+kg-res:Skill_AnalyticalThinking kgrain:alignedWith <http://data.europa.eu/esco/skill/4707da90-9cfc-46ca-8de0-38a0b7bfb137> .
+
+kg-res:Skill_CADDesign kgrain:alignedWith <http://data.europa.eu/esco/skill/b34e2ba1-9080-48c9-9b42-ee9192a4d3f1> .
+
+kg-res:Skill_CareerPlanning kgrain:alignedWith <http://data.europa.eu/esco/skill/a8d24a95-47b3-4f88-92e7-06600bcd3612> .
+
+kg-res:Skill_CivilEngineering kgrain:alignedWith <http://data.europa.eu/esco/skill/82887396-e5bf-4306-af51-3fe8d82790b2> .
+
+kg-res:Skill_Communication kgrain:alignedWith <http://data.europa.eu/esco/skill/7ff2c668-0e86-418a-a962-4958262ee337> .
+
+kg-res:Skill_DataEngineering kgrain:alignedWith <http://data.europa.eu/esco/skill/48db96bf-3314-45c6-bad8-fdb6e20e5639> .
+
+kg-res:Skill_Databases kgrain:alignedWith <http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f> .
+
+kg-res:Skill_DevOps kgrain:alignedWith <http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4> .
+
+kg-res:Skill_Initiative kgrain:alignedWith <http://data.europa.eu/esco/skill/001115fb-569f-4ee6-8381-c6807ef2527f> .
+
+kg-res:Skill_LearningAgility kgrain:alignedWith <http://data.europa.eu/esco/skill/9bf266a6-188b-4d17-a22f-2f266d76832b> .
+
+kg-res:Skill_Monitoring kgrain:alignedWith <http://data.europa.eu/esco/skill/9190d87f-9792-42e0-bb7f-64294a656bcd> .
+
+kg-res:Skill_Ownership kgrain:alignedWith <http://data.europa.eu/esco/skill/1fce1197-3a5b-45b7-8797-575cd3b57a01> .
+
+kg-res:Skill_PerformanceOptimization kgrain:alignedWith <http://data.europa.eu/esco/skill/ed39edd3-44d0-4a16-9796-bfb99f92baf3> .
+
+kg-res:Skill_Planning kgrain:alignedWith <http://data.europa.eu/esco/skill/e49f4158-9d4c-425d-bf32-dfe89b19840a> .
+
+kg-res:Skill_ProblemSolving kgrain:alignedWith <http://data.europa.eu/esco/skill/adc6dc11-3376-467b-96c5-9b0a21edc869> .
+
+kg-res:Skill_RESTAPIs kgrain:alignedWith <http://data.europa.eu/esco/skill/f84a433f-34f1-4083-b0a3-24802623509c> .
+
+kg-res:Skill_RealTimeCommunication kgrain:alignedWith <http://data.europa.eu/esco/skill/bf6c5ed4-84af-440f-abcc-7fa5ba19c738> .
+
+kg-res:Skill_Responsibility kgrain:alignedWith <http://data.europa.eu/esco/skill/199f7919-5114-41b6-b6a5-41e0e4896ec1> .
+
+kg-res:Skill_Security kgrain:alignedWith <http://data.europa.eu/esco/skill/14d1e367-3efe-4ec5-86ae-eca48710ee4e> .
+
+kg-res:Skill_SoftwareTesting kgrain:alignedWith <http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73> .
+
+kg-res:Skill_SystemDesign kgrain:alignedWith <http://data.europa.eu/esco/skill/fae27053-8924-4bfd-b565-c9fe502044c9> .
+
+kg-res:Skill_Teamwork kgrain:alignedWith <http://data.europa.eu/esco/skill/60c78287-22eb-4103-9c8c-28deaa460da0> .
+
+kg-res:Skill_TimeManagement kgrain:alignedWith <http://data.europa.eu/esco/skill/d9013e0e-e937-43d5-ab71-0e917ee882b8> .
+
+<http://data.europa.eu/esco/skill/001115fb-569f-4ee6-8381-c6807ef2527f> a esco:Skill ;
+    rdfs:label "show initiative"@en ;
+    rdfs:comment "Be proactive and take the first step in an action without waiting for what others say or do."@en .
+
+<http://data.europa.eu/esco/skill/14d1e367-3efe-4ec5-86ae-eca48710ee4e> a esco:Skill ;
+    rdfs:label "implement ICT security policies"@en ;
+    rdfs:comment "Implement statements, assertions or rules that specify the appropriate use and protection of the ICT assets and systems from an organisation. These ICT security policies cover topics such as data classification, password management, access control and incident response."@en .
+
+<http://data.europa.eu/esco/skill/199f7919-5114-41b6-b6a5-41e0e4896ec1> a esco:Skill ;
+    rdfs:label "assume responsibility"@en ;
+    rdfs:comment "Accept responsibility and accountability for one's own professional decisions and actions, or those delegated to others."@en .
+
+<http://data.europa.eu/esco/skill/1fce1197-3a5b-45b7-8797-575cd3b57a01> a esco:Skill ;
+    rdfs:label "show commitment"@en ;
+    rdfs:comment "Show willingness to take on tasks immediately, even if they are difficult or uncomfortable."@en .
+
+<http://data.europa.eu/esco/skill/4707da90-9cfc-46ca-8de0-38a0b7bfb137> a esco:Skill ;
+    rdfs:label "think analytically"@en ;
+    rdfs:comment "Produce thoughts using logic and reasoning in order to identify the strengths and weaknesses of alternative solutions, conclusions or approaches to problems."@en .
+
+<http://data.europa.eu/esco/skill/48db96bf-3314-45c6-bad8-fdb6e20e5639> a esco:Skill ;
+    rdfs:label "data engineering"@en ;
+    rdfs:comment "The process of developing and constructing systems for implementing data collection and analysis at large scale."@en .
+
+<http://data.europa.eu/esco/skill/60c78287-22eb-4103-9c8c-28deaa460da0> a esco:Skill ;
+    rdfs:label "work in teams"@en ;
+    rdfs:comment "Work confidently within a group with each doing their part in the service of the whole."@en .
+
+<http://data.europa.eu/esco/skill/6a322874-e32f-4cd8-9683-badce67a7f73> a esco:Skill ;
+    rdfs:label "develop automated software tests"@en ;
+    rdfs:comment "Create software test sets in an automated manner, ​using specialised languages or tools, that can be performed by testing tools in order to save resources, gain efficiency and effectiveness in test execution."@en .
+
+<http://data.europa.eu/esco/skill/7ff2c668-0e86-418a-a962-4958262ee337> a esco:Skill ;
+    rdfs:label "use communication techniques"@en ;
+    rdfs:comment "Apply techniques of communication which allow interlocutors to better understand each other and communicate accurately in the transmission of messages."@en .
+
+<http://data.europa.eu/esco/skill/82887396-e5bf-4306-af51-3fe8d82790b2> a esco:Skill ;
+    rdfs:label "civil engineering"@en ;
+    rdfs:comment "The engineering discipline that studies the design, construction and maintenance of naturally built works such as roads, buildings, and canals."@en .
+
+<http://data.europa.eu/esco/skill/9190d87f-9792-42e0-bb7f-64294a656bcd> a esco:Skill ;
+    rdfs:label "monitor system performance"@en ;
+    rdfs:comment "Measure system reliability and performance before, during and after component integration and during system operation and maintenance. Select and use performance monitoring tools and techniques, such as special software."@en .
+
+<http://data.europa.eu/esco/skill/9bf266a6-188b-4d17-a22f-2f266d76832b> a esco:Skill ;
+    rdfs:label "demonstrate willingness to learn"@en ;
+    rdfs:comment "Show a positive attitude towards new and challenging demands that can only be met via lifelong learning."@en .
+
+<http://data.europa.eu/esco/skill/a8d24a95-47b3-4f88-92e7-06600bcd3612> a esco:Skill ;
+    rdfs:label "manage personal professional development"@en ;
+    rdfs:comment "Take responsibility for lifelong learning and continuous professional development. Engage in learning to support and update professional competence. Identify priority areas for professional development based on reflection about own practice and through contact with peers and stakeholders. Pursue a cycle of self-improvement and develop credible career plans."@en .
+
+<http://data.europa.eu/esco/skill/ab1e97ed-2319-4293-a8b7-072d2648822f> a esco:Skill ;
+    rdfs:label "database management systems"@en ;
+    rdfs:comment "The tools for creating, updating and managing databases, such as Oracle, MySQL and Microsoft SQL Server."@en .
+
+<http://data.europa.eu/esco/skill/adc6dc11-3376-467b-96c5-9b0a21edc869> a esco:Skill ;
+    rdfs:label "solve problems"@en ;
+    rdfs:comment "Find solutions to practical, operational or conceptual problems in a wide range of contexts."@en .
+
+<http://data.europa.eu/esco/skill/b34e2ba1-9080-48c9-9b42-ee9192a4d3f1> a esco:Skill ;
+    rdfs:label "use CAD software"@en ;
+    rdfs:comment "Use computer-aided design (CAD) systems to assist in the creation, modification, analysis, or optimisation of a design."@en .
+
+<http://data.europa.eu/esco/skill/bf6c5ed4-84af-440f-abcc-7fa5ba19c738> a esco:Skill ;
+    rdfs:label "real-time computing"@en ;
+    rdfs:comment "The ICT hardware and software systems which are bound to respond to input within precisely tight constraints of time."@en .
+
+<http://data.europa.eu/esco/skill/d9013e0e-e937-43d5-ab71-0e917ee882b8> a esco:Skill ;
+    rdfs:label "manage time"@en ;
+    rdfs:comment "Plan the time sequence of events, programmes and activities, as well as the work of others."@en .
+
+<http://data.europa.eu/esco/skill/e49f4158-9d4c-425d-bf32-dfe89b19840a> a esco:Skill ;
+    rdfs:label "plan"@en ;
+    rdfs:comment "Manage one's time schedule and resources in order to finish tasks in a timely manner."@en .
+
+<http://data.europa.eu/esco/skill/ed39edd3-44d0-4a16-9796-bfb99f92baf3> a esco:Skill ;
+    rdfs:label "ICT performance analysis methods"@en ;
+    rdfs:comment "The methods used to analyse software, ICT system and network performance which provide guidance to root causes of issues within information systems. The methods can analyse resource bottlenecks, application times, wait latencies and benchmarking results."@en .
+
+<http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4> a esco:Skill ;
+    rdfs:label "DevOps"@en ;
+    rdfs:comment "The DevOps development approach is a methodology to design software systems and applications focused on the collaboration and between software programmers and other ICT professionals and automation."@en .
+
+<http://data.europa.eu/esco/skill/f84a433f-34f1-4083-b0a3-24802623509c> a esco:Skill ;
+    rdfs:label "web services"@en ;
+    rdfs:comment "XML-based information systems that allows for direct interactions between applications through Internet. It is a set of protocols for transferring data between applications and systems."@en .
+
+<http://data.europa.eu/esco/skill/f90d4810-8bac-4e5e-b870-3e35a4138ff7> a esco:Skill ;
+    rdfs:label "accept own accountability"@en ;
+    rdfs:comment "Accept accountability for one`s own professional activities and recognise the limits of one`s own scope of practice and competencies."@en .
+
+<http://data.europa.eu/esco/skill/fae27053-8924-4bfd-b565-c9fe502044c9> a esco:Skill ;
+    rdfs:label "system design"@en ;
+    rdfs:comment "The process of defining the architecture for different components and modules of a system, as well as the relevant data, for satisfying specific requirements."@en .
+
