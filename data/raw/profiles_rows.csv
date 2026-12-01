@@ -1,0 +1,11 @@
+id,email,full_name,role,verified,headline,expertise,created_at
+06dcbd26-96d1-47e5-9737-6cc38f0bb500,user2@pitchnode.dev,user2,user,false,,,2026-07-27 18:49:50.127338+00
+55ec740a-35e5-4f47-a5f9-1b6b13180ae6,user@pitchnode.dev,user,user,true,,,2026-07-22 19:36:48.883596+00
+623a252f-3bf9-49d7-ba8c-1b98ef161dc0,uma@gmail.com,uma,user,false,,,2026-07-29 23:37:11.977012+00
+666fa24b-13d3-42ef-8197-216e9980f0da,datastructurealgorithm25@gmail.com,Dhruv Kumar Chauhan,user,false,,,2026-09-01 17:23:37.916694+00
+693b4b23-a7de-4c08-8090-845f7224cd92,smaranbasnet5@gmail.com,Smaran,user,false,,,2026-09-30 13:58:32.909174+00
+78e2d626-f1ec-4e6a-9a88-fbaf92e62140,joshikamala12@gmail.com,Kamala Joshi,user,true,,,2026-07-26 04:40:02.182262+00
+9c135100-883c-49f7-abbe-f1e8fbef1260,Dhruv@gmail.com,Dhruv Kumar,user,false,,,2026-07-30 04:30:04.070595+00
+a6c279e4-d44b-45c5-b4a3-868490b2ce67,saugat@gmail.com,Saugat,user,false,,,2026-07-28 04:08:36.018491+00
+aeef7130-01e6-43c3-999f-843327865bd2,expert@pitchnode.dev,expert,expert,true,,,2026-07-22 23:34:19.045765+00
+ebeb7bd5-eeae-40d7-86d5-85645a40a8d7,admin@pitchnode.dev,Admin,admin,true,,,2026-07-22 00:15:06.66698+00
