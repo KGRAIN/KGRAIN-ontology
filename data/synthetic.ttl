@@ -1,0 +1,2692 @@
+@prefix kg-res: <https://kgrain.github.io/resource/> .
+@prefix kgrain: <https://kgrain.github.io/ontology#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+kgrain:Easy kgrain:hasBaseLevel 0.3 .
+
+kg-res:CV_307d998d kgrain:mentionsSkill kg-res:Skill_DevOps,
+        kg-res:Skill_LearningAgility .
+
+kg-res:CV_3c5638b8 kgrain:mentionsSkill kg-res:Skill_LearningAgility,
+        kg-res:Skill_RESTAPIs,
+        kg-res:Skill_SystemDesign .
+
+kg-res:CV_4073b881 kgrain:mentionsSkill kg-res:Skill_LearningAgility,
+        kg-res:Skill_RESTAPIs,
+        kg-res:Skill_SystemDesign .
+
+kg-res:CV_67fcd7fd kgrain:mentionsSkill kg-res:Skill_LearningAgility,
+        kg-res:Skill_RESTAPIs,
+        kg-res:Skill_SystemDesign .
+
+kg-res:CV_bda9e3c2 kgrain:mentionsSkill kg-res:Skill_DataEngineering,
+        kg-res:Skill_Databases,
+        kg-res:Skill_LearningAgility .
+
+kg-res:CV_bf622eb0 kgrain:mentionsSkill kg-res:Skill_LearningAgility,
+        kg-res:Skill_RESTAPIs,
+        kg-res:Skill_SystemDesign .
+
+kg-res:CV_cee4446f kgrain:mentionsSkill kg-res:Skill_CADDesign,
+        kg-res:Skill_LearningAgility .
+
+kg-res:CV_e705b8a1 kgrain:mentionsSkill kg-res:Skill_LearningAgility,
+        kg-res:Skill_RESTAPIs,
+        kg-res:Skill_SystemDesign .
+
+kg-res:JobDescription_0e14fb15 kgrain:hasSkillRequirement kg-res:SkillRequirement_0e14fb15_DevOps,
+        kg-res:SkillRequirement_0e14fb15_Monitoring,
+        kg-res:SkillRequirement_0e14fb15_PerformanceOptimization,
+        kg-res:SkillRequirement_0e14fb15_ProblemSolving,
+        kg-res:SkillRequirement_0e14fb15_Security,
+        kg-res:SkillRequirement_0e14fb15_Teamwork .
+
+kg-res:JobDescription_230a01e3 kgrain:hasSkillRequirement kg-res:SkillRequirement_230a01e3_AsynchronousProgramming,
+        kg-res:SkillRequirement_230a01e3_Communication,
+        kg-res:SkillRequirement_230a01e3_Databases,
+        kg-res:SkillRequirement_230a01e3_ProblemSolving,
+        kg-res:SkillRequirement_230a01e3_RESTAPIs,
+        kg-res:SkillRequirement_230a01e3_RealTimeCommunication,
+        kg-res:SkillRequirement_230a01e3_SoftwareTesting,
+        kg-res:SkillRequirement_230a01e3_SystemDesign,
+        kg-res:SkillRequirement_230a01e3_Teamwork .
+
+kg-res:JobDescription_52e3505f kgrain:hasSkillRequirement kg-res:SkillRequirement_52e3505f_Communication,
+        kg-res:SkillRequirement_52e3505f_DataEngineering,
+        kg-res:SkillRequirement_52e3505f_Databases,
+        kg-res:SkillRequirement_52e3505f_Monitoring,
+        kg-res:SkillRequirement_52e3505f_PerformanceOptimization,
+        kg-res:SkillRequirement_52e3505f_ProblemSolving,
+        kg-res:SkillRequirement_52e3505f_Teamwork .
+
+kg-res:JobDescription_5a93cbc3 kgrain:hasSkillRequirement kg-res:SkillRequirement_5a93cbc3_AsynchronousProgramming,
+        kg-res:SkillRequirement_5a93cbc3_Communication,
+        kg-res:SkillRequirement_5a93cbc3_Databases,
+        kg-res:SkillRequirement_5a93cbc3_ProblemSolving,
+        kg-res:SkillRequirement_5a93cbc3_RESTAPIs,
+        kg-res:SkillRequirement_5a93cbc3_RealTimeCommunication,
+        kg-res:SkillRequirement_5a93cbc3_SoftwareTesting,
+        kg-res:SkillRequirement_5a93cbc3_SystemDesign,
+        kg-res:SkillRequirement_5a93cbc3_Teamwork .
+
+kg-res:JobDescription_5ea39e30 kgrain:hasSkillRequirement kg-res:SkillRequirement_5ea39e30_CADDesign,
+        kg-res:SkillRequirement_5ea39e30_CivilEngineering,
+        kg-res:SkillRequirement_5ea39e30_Teamwork,
+        kg-res:SkillRequirement_5ea39e30_TimeManagement .
+
+kg-res:JobDescription_c009d231 kgrain:hasSkillRequirement kg-res:SkillRequirement_c009d231_CADDesign,
+        kg-res:SkillRequirement_c009d231_CivilEngineering,
+        kg-res:SkillRequirement_c009d231_Communication,
+        kg-res:SkillRequirement_c009d231_Planning,
+        kg-res:SkillRequirement_c009d231_Teamwork .
+
+kg-res:JobDescription_f67ab008 kgrain:hasSkillRequirement kg-res:SkillRequirement_f67ab008_AsynchronousProgramming,
+        kg-res:SkillRequirement_f67ab008_Communication,
+        kg-res:SkillRequirement_f67ab008_Databases,
+        kg-res:SkillRequirement_f67ab008_ProblemSolving,
+        kg-res:SkillRequirement_f67ab008_RESTAPIs,
+        kg-res:SkillRequirement_f67ab008_RealTimeCommunication,
+        kg-res:SkillRequirement_f67ab008_SoftwareTesting,
+        kg-res:SkillRequirement_f67ab008_SystemDesign,
+        kg-res:SkillRequirement_f67ab008_Teamwork .
+
+kg-res:QuestionBank_Behavioral kgrain:hasQuestion kg-res:Question_160e9e3e_FollowUp_action,
+        kg-res:Question_160e9e3e_FollowUp_communication,
+        kg-res:Question_160e9e3e_FollowUp_result,
+        kg-res:Question_160e9e3e_FollowUp_situation,
+        kg-res:Question_2859c1a3_FollowUp_action,
+        kg-res:Question_2859c1a3_FollowUp_communication,
+        kg-res:Question_2859c1a3_FollowUp_result,
+        kg-res:Question_2859c1a3_FollowUp_situation,
+        kg-res:Question_346e25a8_FollowUp_action,
+        kg-res:Question_346e25a8_FollowUp_communication,
+        kg-res:Question_346e25a8_FollowUp_result,
+        kg-res:Question_346e25a8_FollowUp_situation,
+        kg-res:Question_3bf10191_FollowUp_action,
+        kg-res:Question_3bf10191_FollowUp_communication,
+        kg-res:Question_3bf10191_FollowUp_result,
+        kg-res:Question_3bf10191_FollowUp_situation,
+        kg-res:Question_6aacb93e_FollowUp_action,
+        kg-res:Question_6aacb93e_FollowUp_communication,
+        kg-res:Question_6aacb93e_FollowUp_result,
+        kg-res:Question_6aacb93e_FollowUp_situation,
+        kg-res:Question_79b8808f_FollowUp_action,
+        kg-res:Question_79b8808f_FollowUp_communication,
+        kg-res:Question_79b8808f_FollowUp_result,
+        kg-res:Question_79b8808f_FollowUp_situation,
+        kg-res:Question_8c6bee27_FollowUp_action,
+        kg-res:Question_8c6bee27_FollowUp_communication,
+        kg-res:Question_8c6bee27_FollowUp_result,
+        kg-res:Question_8c6bee27_FollowUp_situation,
+        kg-res:Question_8d027d83_FollowUp_action,
+        kg-res:Question_8d027d83_FollowUp_communication,
+        kg-res:Question_8d027d83_FollowUp_result,
+        kg-res:Question_8d027d83_FollowUp_situation,
+        kg-res:Question_a9ec066c_FollowUp_action,
+        kg-res:Question_a9ec066c_FollowUp_communication,
+        kg-res:Question_a9ec066c_FollowUp_result,
+        kg-res:Question_a9ec066c_FollowUp_situation,
+        kg-res:Question_bcd38c50_FollowUp_action,
+        kg-res:Question_bcd38c50_FollowUp_communication,
+        kg-res:Question_bcd38c50_FollowUp_result,
+        kg-res:Question_bcd38c50_FollowUp_situation,
+        kg-res:Question_c04dd640_FollowUp_action,
+        kg-res:Question_c04dd640_FollowUp_communication,
+        kg-res:Question_c04dd640_FollowUp_result,
+        kg-res:Question_c04dd640_FollowUp_situation,
+        kg-res:Question_c3feedd1_FollowUp_action,
+        kg-res:Question_c3feedd1_FollowUp_communication,
+        kg-res:Question_c3feedd1_FollowUp_result,
+        kg-res:Question_c3feedd1_FollowUp_situation,
+        kg-res:Question_d265c978_FollowUp_action,
+        kg-res:Question_d265c978_FollowUp_communication,
+        kg-res:Question_d265c978_FollowUp_result,
+        kg-res:Question_d265c978_FollowUp_situation,
+        kg-res:Question_e93f1279_FollowUp_action,
+        kg-res:Question_e93f1279_FollowUp_communication,
+        kg-res:Question_e93f1279_FollowUp_result,
+        kg-res:Question_e93f1279_FollowUp_situation,
+        kg-res:Question_f241923b_FollowUp_action,
+        kg-res:Question_f241923b_FollowUp_communication,
+        kg-res:Question_f241923b_FollowUp_result,
+        kg-res:Question_f241923b_FollowUp_situation .
+
+kg-res:QuestionBank_HR kgrain:hasQuestion kg-res:Question_1b0b5827_FollowUp_authenticity,
+        kg-res:Question_1b0b5827_FollowUp_clarity,
+        kg-res:Question_1b0b5827_FollowUp_professionalism,
+        kg-res:Question_1b0b5827_FollowUp_role_relevance,
+        kg-res:Question_4b056b4a_FollowUp_authenticity,
+        kg-res:Question_4b056b4a_FollowUp_clarity,
+        kg-res:Question_4b056b4a_FollowUp_professionalism,
+        kg-res:Question_4b056b4a_FollowUp_role_relevance,
+        kg-res:Question_ada6f6d8_FollowUp_authenticity,
+        kg-res:Question_ada6f6d8_FollowUp_clarity,
+        kg-res:Question_ada6f6d8_FollowUp_professionalism,
+        kg-res:Question_ada6f6d8_FollowUp_role_relevance,
+        kg-res:Question_bf903e66_FollowUp_authenticity,
+        kg-res:Question_bf903e66_FollowUp_clarity,
+        kg-res:Question_bf903e66_FollowUp_professionalism,
+        kg-res:Question_bf903e66_FollowUp_role_relevance,
+        kg-res:Question_eddaf56f_FollowUp_authenticity,
+        kg-res:Question_eddaf56f_FollowUp_clarity,
+        kg-res:Question_eddaf56f_FollowUp_professionalism,
+        kg-res:Question_eddaf56f_FollowUp_role_relevance .
+
+kg-res:QuestionBank_Technical kgrain:hasQuestion kg-res:Question_076b932c_FollowUp_edge_case_awareness,
+        kg-res:Question_17217603_FollowUp_edge_case_awareness,
+        kg-res:Question_1c99abb9_FollowUp_edge_case_awareness,
+        kg-res:Question_1effedb8_FollowUp_edge_case_awareness,
+        kg-res:Question_1f3f5d53_FollowUp_edge_case_awareness,
+        kg-res:Question_2b917b09_FollowUp_edge_case_awareness,
+        kg-res:Question_3e25f369_FollowUp_edge_case_awareness,
+        kg-res:Question_49482445_FollowUp_edge_case_awareness,
+        kg-res:Question_4c4cd052_FollowUp_edge_case_awareness,
+        kg-res:Question_547fa1fd_FollowUp_edge_case_awareness,
+        kg-res:Question_57f82b56_FollowUp_edge_case_awareness,
+        kg-res:Question_5e428d9c_FollowUp_edge_case_awareness,
+        kg-res:Question_690f82c7_FollowUp_edge_case_awareness,
+        kg-res:Question_6a5307f9_FollowUp_edge_case_awareness,
+        kg-res:Question_790959a0_FollowUp_edge_case_awareness,
+        kg-res:Question_851e5cf7_FollowUp_edge_case_awareness,
+        kg-res:Question_85ef1a33_FollowUp_edge_case_awareness,
+        kg-res:Question_93d58d60_FollowUp_edge_case_awareness,
+        kg-res:Question_9781f0e7_FollowUp_edge_case_awareness,
+        kg-res:Question_9e4adf45_FollowUp_edge_case_awareness,
+        kg-res:Question_b2beee89_FollowUp_edge_case_awareness,
+        kg-res:Question_b6bbf869_FollowUp_edge_case_awareness,
+        kg-res:Question_d60a275d_FollowUp_edge_case_awareness,
+        kg-res:Question_d62c028d_FollowUp_edge_case_awareness,
+        kg-res:Question_e36711cd_FollowUp_edge_case_awareness,
+        kg-res:Question_e3a54555_FollowUp_edge_case_awareness,
+        kg-res:Question_e4e30ffc_FollowUp_edge_case_awareness,
+        kg-res:Question_e732fe87_FollowUp_edge_case_awareness,
+        kg-res:Question_fc05f898_FollowUp_edge_case_awareness .
+
+kg-res:Question_076b932c kgrain:hasFollowUp kg-res:Question_076b932c_FollowUp_edge_case_awareness .
+
+kg-res:Question_160e9e3e kgrain:hasFollowUp kg-res:Question_160e9e3e_FollowUp_action,
+        kg-res:Question_160e9e3e_FollowUp_communication,
+        kg-res:Question_160e9e3e_FollowUp_result,
+        kg-res:Question_160e9e3e_FollowUp_situation .
+
+kg-res:Question_17217603 kgrain:hasFollowUp kg-res:Question_17217603_FollowUp_edge_case_awareness .
+
+kg-res:Question_1b0b5827 kgrain:hasFollowUp kg-res:Question_1b0b5827_FollowUp_authenticity,
+        kg-res:Question_1b0b5827_FollowUp_clarity,
+        kg-res:Question_1b0b5827_FollowUp_professionalism,
+        kg-res:Question_1b0b5827_FollowUp_role_relevance .
+
+kg-res:Question_1c99abb9 kgrain:hasFollowUp kg-res:Question_1c99abb9_FollowUp_edge_case_awareness .
+
+kg-res:Question_1effedb8 kgrain:hasFollowUp kg-res:Question_1effedb8_FollowUp_edge_case_awareness .
+
+kg-res:Question_1f3f5d53 kgrain:hasFollowUp kg-res:Question_1f3f5d53_FollowUp_edge_case_awareness .
+
+kg-res:Question_2859c1a3 kgrain:hasFollowUp kg-res:Question_2859c1a3_FollowUp_action,
+        kg-res:Question_2859c1a3_FollowUp_communication,
+        kg-res:Question_2859c1a3_FollowUp_result,
+        kg-res:Question_2859c1a3_FollowUp_situation .
+
+kg-res:Question_2b917b09 kgrain:hasFollowUp kg-res:Question_2b917b09_FollowUp_edge_case_awareness .
+
+kg-res:Question_346e25a8 kgrain:hasFollowUp kg-res:Question_346e25a8_FollowUp_action,
+        kg-res:Question_346e25a8_FollowUp_communication,
+        kg-res:Question_346e25a8_FollowUp_result,
+        kg-res:Question_346e25a8_FollowUp_situation .
+
+kg-res:Question_3bf10191 kgrain:hasFollowUp kg-res:Question_3bf10191_FollowUp_action,
+        kg-res:Question_3bf10191_FollowUp_communication,
+        kg-res:Question_3bf10191_FollowUp_result,
+        kg-res:Question_3bf10191_FollowUp_situation .
+
+kg-res:Question_3e25f369 kgrain:hasFollowUp kg-res:Question_3e25f369_FollowUp_edge_case_awareness .
+
+kg-res:Question_49482445 kgrain:hasFollowUp kg-res:Question_49482445_FollowUp_edge_case_awareness .
+
+kg-res:Question_4b056b4a kgrain:hasFollowUp kg-res:Question_4b056b4a_FollowUp_authenticity,
+        kg-res:Question_4b056b4a_FollowUp_clarity,
+        kg-res:Question_4b056b4a_FollowUp_professionalism,
+        kg-res:Question_4b056b4a_FollowUp_role_relevance .
+
+kg-res:Question_4c4cd052 kgrain:hasFollowUp kg-res:Question_4c4cd052_FollowUp_edge_case_awareness .
+
+kg-res:Question_547fa1fd kgrain:hasFollowUp kg-res:Question_547fa1fd_FollowUp_edge_case_awareness .
+
+kg-res:Question_57f82b56 kgrain:hasFollowUp kg-res:Question_57f82b56_FollowUp_edge_case_awareness .
+
+kg-res:Question_5e428d9c kgrain:hasFollowUp kg-res:Question_5e428d9c_FollowUp_edge_case_awareness .
+
+kg-res:Question_690f82c7 kgrain:hasFollowUp kg-res:Question_690f82c7_FollowUp_edge_case_awareness .
+
+kg-res:Question_6a5307f9 kgrain:hasFollowUp kg-res:Question_6a5307f9_FollowUp_edge_case_awareness .
+
+kg-res:Question_6aacb93e kgrain:hasFollowUp kg-res:Question_6aacb93e_FollowUp_action,
+        kg-res:Question_6aacb93e_FollowUp_communication,
+        kg-res:Question_6aacb93e_FollowUp_result,
+        kg-res:Question_6aacb93e_FollowUp_situation .
+
+kg-res:Question_790959a0 kgrain:hasFollowUp kg-res:Question_790959a0_FollowUp_edge_case_awareness .
+
+kg-res:Question_79b8808f kgrain:hasFollowUp kg-res:Question_79b8808f_FollowUp_action,
+        kg-res:Question_79b8808f_FollowUp_communication,
+        kg-res:Question_79b8808f_FollowUp_result,
+        kg-res:Question_79b8808f_FollowUp_situation .
+
+kg-res:Question_851e5cf7 kgrain:hasFollowUp kg-res:Question_851e5cf7_FollowUp_edge_case_awareness .
+
+kg-res:Question_85ef1a33 kgrain:hasFollowUp kg-res:Question_85ef1a33_FollowUp_edge_case_awareness .
+
+kg-res:Question_8c6bee27 kgrain:hasFollowUp kg-res:Question_8c6bee27_FollowUp_action,
+        kg-res:Question_8c6bee27_FollowUp_communication,
+        kg-res:Question_8c6bee27_FollowUp_result,
+        kg-res:Question_8c6bee27_FollowUp_situation .
+
+kg-res:Question_8d027d83 kgrain:hasFollowUp kg-res:Question_8d027d83_FollowUp_action,
+        kg-res:Question_8d027d83_FollowUp_communication,
+        kg-res:Question_8d027d83_FollowUp_result,
+        kg-res:Question_8d027d83_FollowUp_situation .
+
+kg-res:Question_93d58d60 kgrain:hasFollowUp kg-res:Question_93d58d60_FollowUp_edge_case_awareness .
+
+kg-res:Question_9781f0e7 kgrain:hasFollowUp kg-res:Question_9781f0e7_FollowUp_edge_case_awareness .
+
+kg-res:Question_9e4adf45 kgrain:hasFollowUp kg-res:Question_9e4adf45_FollowUp_edge_case_awareness .
+
+kg-res:Question_a9ec066c kgrain:hasFollowUp kg-res:Question_a9ec066c_FollowUp_action,
+        kg-res:Question_a9ec066c_FollowUp_communication,
+        kg-res:Question_a9ec066c_FollowUp_result,
+        kg-res:Question_a9ec066c_FollowUp_situation .
+
+kg-res:Question_ada6f6d8 kgrain:hasFollowUp kg-res:Question_ada6f6d8_FollowUp_authenticity,
+        kg-res:Question_ada6f6d8_FollowUp_clarity,
+        kg-res:Question_ada6f6d8_FollowUp_professionalism,
+        kg-res:Question_ada6f6d8_FollowUp_role_relevance .
+
+kg-res:Question_b2beee89 kgrain:hasFollowUp kg-res:Question_b2beee89_FollowUp_edge_case_awareness .
+
+kg-res:Question_b6bbf869 kgrain:hasFollowUp kg-res:Question_b6bbf869_FollowUp_edge_case_awareness .
+
+kg-res:Question_bcd38c50 kgrain:hasFollowUp kg-res:Question_bcd38c50_FollowUp_action,
+        kg-res:Question_bcd38c50_FollowUp_communication,
+        kg-res:Question_bcd38c50_FollowUp_result,
+        kg-res:Question_bcd38c50_FollowUp_situation .
+
+kg-res:Question_bf903e66 kgrain:hasFollowUp kg-res:Question_bf903e66_FollowUp_authenticity,
+        kg-res:Question_bf903e66_FollowUp_clarity,
+        kg-res:Question_bf903e66_FollowUp_professionalism,
+        kg-res:Question_bf903e66_FollowUp_role_relevance .
+
+kg-res:Question_c04dd640 kgrain:hasFollowUp kg-res:Question_c04dd640_FollowUp_action,
+        kg-res:Question_c04dd640_FollowUp_communication,
+        kg-res:Question_c04dd640_FollowUp_result,
+        kg-res:Question_c04dd640_FollowUp_situation .
+
+kg-res:Question_c3feedd1 kgrain:hasFollowUp kg-res:Question_c3feedd1_FollowUp_action,
+        kg-res:Question_c3feedd1_FollowUp_communication,
+        kg-res:Question_c3feedd1_FollowUp_result,
+        kg-res:Question_c3feedd1_FollowUp_situation .
+
+kg-res:Question_d265c978 kgrain:hasFollowUp kg-res:Question_d265c978_FollowUp_action,
+        kg-res:Question_d265c978_FollowUp_communication,
+        kg-res:Question_d265c978_FollowUp_result,
+        kg-res:Question_d265c978_FollowUp_situation .
+
+kg-res:Question_d60a275d kgrain:hasFollowUp kg-res:Question_d60a275d_FollowUp_edge_case_awareness .
+
+kg-res:Question_d62c028d kgrain:hasFollowUp kg-res:Question_d62c028d_FollowUp_edge_case_awareness .
+
+kg-res:Question_e36711cd kgrain:hasFollowUp kg-res:Question_e36711cd_FollowUp_edge_case_awareness .
+
+kg-res:Question_e3a54555 kgrain:hasFollowUp kg-res:Question_e3a54555_FollowUp_edge_case_awareness .
+
+kg-res:Question_e4e30ffc kgrain:hasFollowUp kg-res:Question_e4e30ffc_FollowUp_edge_case_awareness .
+
+kg-res:Question_e732fe87 kgrain:hasFollowUp kg-res:Question_e732fe87_FollowUp_edge_case_awareness .
+
+kg-res:Question_e93f1279 kgrain:hasFollowUp kg-res:Question_e93f1279_FollowUp_action,
+        kg-res:Question_e93f1279_FollowUp_communication,
+        kg-res:Question_e93f1279_FollowUp_result,
+        kg-res:Question_e93f1279_FollowUp_situation .
+
+kg-res:Question_eddaf56f kgrain:hasFollowUp kg-res:Question_eddaf56f_FollowUp_authenticity,
+        kg-res:Question_eddaf56f_FollowUp_clarity,
+        kg-res:Question_eddaf56f_FollowUp_professionalism,
+        kg-res:Question_eddaf56f_FollowUp_role_relevance .
+
+kg-res:Question_f241923b kgrain:hasFollowUp kg-res:Question_f241923b_FollowUp_action,
+        kg-res:Question_f241923b_FollowUp_communication,
+        kg-res:Question_f241923b_FollowUp_result,
+        kg-res:Question_f241923b_FollowUp_situation .
+
+kg-res:Question_fc05f898 kgrain:hasFollowUp kg-res:Question_fc05f898_FollowUp_edge_case_awareness .
+
+kg-res:Session_11cc2383 kgrain:hasSkillEstimate kg-res:SkillEstimate_11cc2383_DataEngineering_0,
+        kg-res:SkillEstimate_11cc2383_DataEngineering_1,
+        kg-res:SkillEstimate_11cc2383_DataEngineering_2,
+        kg-res:SkillEstimate_11cc2383_DataEngineering_3,
+        kg-res:SkillEstimate_11cc2383_DataEngineering_4,
+        kg-res:SkillEstimate_11cc2383_DataEngineering_5 ;
+    kgrain:hasStopReason kgrain:TimeUp ;
+    kgrain:usesScaleSettings kg-res:ScaleSettings_Default .
+
+kg-res:Session_1880cf16 kgrain:hasStopReason kgrain:TimeUp ;
+    kgrain:usesScaleSettings kg-res:ScaleSettings_Default .
+
+kg-res:Session_2a808a8d kgrain:hasSkillEstimate kg-res:SkillEstimate_2a808a8d_CADDesign_0,
+        kg-res:SkillEstimate_2a808a8d_CADDesign_1,
+        kg-res:SkillEstimate_2a808a8d_CADDesign_2,
+        kg-res:SkillEstimate_2a808a8d_CADDesign_3,
+        kg-res:SkillEstimate_2a808a8d_CADDesign_4,
+        kg-res:SkillEstimate_2a808a8d_CADDesign_5 ;
+    kgrain:hasStopReason kgrain:TimeUp ;
+    kgrain:usesScaleSettings kg-res:ScaleSettings_Default .
+
+kg-res:Session_3f6aa998 kgrain:hasStopReason kgrain:TimeUp ;
+    kgrain:usesScaleSettings kg-res:ScaleSettings_Default .
+
+kg-res:Session_6a1475df kgrain:hasStopReason kgrain:TimeUp ;
+    kgrain:usesScaleSettings kg-res:ScaleSettings_Default .
+
+kg-res:Session_6a5ff9b0 kgrain:hasSkillEstimate kg-res:SkillEstimate_6a5ff9b0_Databases_0,
+        kg-res:SkillEstimate_6a5ff9b0_Databases_3,
+        kg-res:SkillEstimate_6a5ff9b0_DevOps_0,
+        kg-res:SkillEstimate_6a5ff9b0_DevOps_4,
+        kg-res:SkillEstimate_6a5ff9b0_Monitoring_0,
+        kg-res:SkillEstimate_6a5ff9b0_Monitoring_5,
+        kg-res:SkillEstimate_6a5ff9b0_PerformanceOptimization_0,
+        kg-res:SkillEstimate_6a5ff9b0_PerformanceOptimization_1,
+        kg-res:SkillEstimate_6a5ff9b0_RESTAPIs_0,
+        kg-res:SkillEstimate_6a5ff9b0_RESTAPIs_2 ;
+    kgrain:hasStopReason kgrain:TimeUp ;
+    kgrain:usesScaleSettings kg-res:ScaleSettings_Default .
+
+kg-res:Session_7b728d13 kgrain:hasStopReason kgrain:TimeUp ;
+    kgrain:usesScaleSettings kg-res:ScaleSettings_Default .
+
+kg-res:Session_ab24ff9f kgrain:hasSkillEstimate kg-res:SkillEstimate_ab24ff9f_PerformanceOptimization_0,
+        kg-res:SkillEstimate_ab24ff9f_PerformanceOptimization_2,
+        kg-res:SkillEstimate_ab24ff9f_RealTimeCommunication_0,
+        kg-res:SkillEstimate_ab24ff9f_RealTimeCommunication_5,
+        kg-res:SkillEstimate_ab24ff9f_Security_0,
+        kg-res:SkillEstimate_ab24ff9f_Security_4,
+        kg-res:SkillEstimate_ab24ff9f_SoftwareTesting_0,
+        kg-res:SkillEstimate_ab24ff9f_SoftwareTesting_3,
+        kg-res:SkillEstimate_ab24ff9f_SystemDesign_0,
+        kg-res:SkillEstimate_ab24ff9f_SystemDesign_1 ;
+    kgrain:hasStopReason kgrain:TimeUp ;
+    kgrain:usesScaleSettings kg-res:ScaleSettings_Default .
+
+kg-res:Session_ed3e17a8 kgrain:hasSkillEstimate kg-res:SkillEstimate_ed3e17a8_Databases_0,
+        kg-res:SkillEstimate_ed3e17a8_Databases_2,
+        kg-res:SkillEstimate_ed3e17a8_DevOps_0,
+        kg-res:SkillEstimate_ed3e17a8_DevOps_4,
+        kg-res:SkillEstimate_ed3e17a8_RESTAPIs_0,
+        kg-res:SkillEstimate_ed3e17a8_RESTAPIs_1,
+        kg-res:SkillEstimate_ed3e17a8_RealTimeCommunication_0,
+        kg-res:SkillEstimate_ed3e17a8_RealTimeCommunication_3 ;
+    kgrain:usesScaleSettings kg-res:ScaleSettings_Default .
+
+kg-res:Session_f05834e1 kgrain:hasSkillEstimate kg-res:SkillEstimate_f05834e1_AsynchronousProgramming_0,
+        kg-res:SkillEstimate_f05834e1_AsynchronousProgramming_2,
+        kg-res:SkillEstimate_f05834e1_Databases_0,
+        kg-res:SkillEstimate_f05834e1_Databases_3,
+        kg-res:SkillEstimate_f05834e1_DevOps_0,
+        kg-res:SkillEstimate_f05834e1_DevOps_4,
+        kg-res:SkillEstimate_f05834e1_PerformanceOptimization_0,
+        kg-res:SkillEstimate_f05834e1_PerformanceOptimization_1,
+        kg-res:SkillEstimate_f05834e1_SoftwareTesting_0,
+        kg-res:SkillEstimate_f05834e1_SoftwareTesting_5 ;
+    kgrain:hasStopReason kgrain:TimeUp ;
+    kgrain:usesScaleSettings kg-res:ScaleSettings_Default .
+
+kg-res:Turn_11cc2383_1 kgrain:hasSelectionDecision kg-res:SelectionDecision_11cc2383_1 .
+
+kg-res:Turn_11cc2383_2 kgrain:hasSelectionDecision kg-res:SelectionDecision_11cc2383_2 .
+
+kg-res:Turn_11cc2383_3 kgrain:hasSelectionDecision kg-res:SelectionDecision_11cc2383_3 .
+
+kg-res:Turn_11cc2383_4 kgrain:hasSelectionDecision kg-res:SelectionDecision_11cc2383_4 .
+
+kg-res:Turn_11cc2383_5 kgrain:hasSelectionDecision kg-res:SelectionDecision_11cc2383_5 .
+
+kg-res:Turn_1880cf16_1 kgrain:hasSelectionDecision kg-res:SelectionDecision_1880cf16_1 .
+
+kg-res:Turn_1880cf16_2 kgrain:hasSelectionDecision kg-res:SelectionDecision_1880cf16_2 .
+
+kg-res:Turn_1880cf16_3 kgrain:hasSelectionDecision kg-res:SelectionDecision_1880cf16_3 .
+
+kg-res:Turn_1880cf16_4 kgrain:hasSelectionDecision kg-res:SelectionDecision_1880cf16_4 .
+
+kg-res:Turn_1880cf16_5 kgrain:hasSelectionDecision kg-res:SelectionDecision_1880cf16_5 .
+
+kg-res:Turn_2a808a8d_1 kgrain:hasSelectionDecision kg-res:SelectionDecision_2a808a8d_1 .
+
+kg-res:Turn_2a808a8d_2 kgrain:hasSelectionDecision kg-res:SelectionDecision_2a808a8d_2 .
+
+kg-res:Turn_2a808a8d_3 kgrain:hasSelectionDecision kg-res:SelectionDecision_2a808a8d_3 .
+
+kg-res:Turn_2a808a8d_4 kgrain:hasSelectionDecision kg-res:SelectionDecision_2a808a8d_4 .
+
+kg-res:Turn_2a808a8d_5 kgrain:hasSelectionDecision kg-res:SelectionDecision_2a808a8d_5 .
+
+kg-res:Turn_3f6aa998_1 kgrain:hasSelectionDecision kg-res:SelectionDecision_3f6aa998_1 .
+
+kg-res:Turn_3f6aa998_2 kgrain:hasSelectionDecision kg-res:SelectionDecision_3f6aa998_2 .
+
+kg-res:Turn_3f6aa998_3 kgrain:hasSelectionDecision kg-res:SelectionDecision_3f6aa998_3 .
+
+kg-res:Turn_3f6aa998_4 kgrain:hasSelectionDecision kg-res:SelectionDecision_3f6aa998_4 .
+
+kg-res:Turn_3f6aa998_5 kgrain:hasSelectionDecision kg-res:SelectionDecision_3f6aa998_5 .
+
+kg-res:Turn_6a1475df_1 kgrain:hasSelectionDecision kg-res:SelectionDecision_6a1475df_1 .
+
+kg-res:Turn_6a1475df_2 kgrain:hasSelectionDecision kg-res:SelectionDecision_6a1475df_2 .
+
+kg-res:Turn_6a1475df_3 kgrain:hasSelectionDecision kg-res:SelectionDecision_6a1475df_3 .
+
+kg-res:Turn_6a1475df_4 kgrain:hasSelectionDecision kg-res:SelectionDecision_6a1475df_4 .
+
+kg-res:Turn_6a1475df_5 kgrain:hasSelectionDecision kg-res:SelectionDecision_6a1475df_5 .
+
+kg-res:Turn_6a5ff9b0_1 kgrain:hasSelectionDecision kg-res:SelectionDecision_6a5ff9b0_1 .
+
+kg-res:Turn_6a5ff9b0_2 kgrain:hasSelectionDecision kg-res:SelectionDecision_6a5ff9b0_2 .
+
+kg-res:Turn_6a5ff9b0_3 kgrain:hasSelectionDecision kg-res:SelectionDecision_6a5ff9b0_3 .
+
+kg-res:Turn_6a5ff9b0_4 kgrain:hasSelectionDecision kg-res:SelectionDecision_6a5ff9b0_4 .
+
+kg-res:Turn_6a5ff9b0_5 kgrain:hasSelectionDecision kg-res:SelectionDecision_6a5ff9b0_5 .
+
+kg-res:Turn_7b728d13_1 kgrain:hasSelectionDecision kg-res:SelectionDecision_7b728d13_1 .
+
+kg-res:Turn_7b728d13_2 kgrain:hasSelectionDecision kg-res:SelectionDecision_7b728d13_2 .
+
+kg-res:Turn_7b728d13_3 kgrain:hasSelectionDecision kg-res:SelectionDecision_7b728d13_3 .
+
+kg-res:Turn_7b728d13_4 kgrain:hasSelectionDecision kg-res:SelectionDecision_7b728d13_4 .
+
+kg-res:Turn_7b728d13_5 kgrain:hasSelectionDecision kg-res:SelectionDecision_7b728d13_5 .
+
+kg-res:Turn_ab24ff9f_1 kgrain:hasSelectionDecision kg-res:SelectionDecision_ab24ff9f_1 .
+
+kg-res:Turn_ab24ff9f_2 kgrain:hasSelectionDecision kg-res:SelectionDecision_ab24ff9f_2 .
+
+kg-res:Turn_ab24ff9f_3 kgrain:hasSelectionDecision kg-res:SelectionDecision_ab24ff9f_3 .
+
+kg-res:Turn_ab24ff9f_4 kgrain:hasSelectionDecision kg-res:SelectionDecision_ab24ff9f_4 .
+
+kg-res:Turn_ab24ff9f_5 kgrain:hasSelectionDecision kg-res:SelectionDecision_ab24ff9f_5 .
+
+kg-res:Turn_ed3e17a8_1 kgrain:hasSelectionDecision kg-res:SelectionDecision_ed3e17a8_1 .
+
+kg-res:Turn_ed3e17a8_2 kgrain:hasSelectionDecision kg-res:SelectionDecision_ed3e17a8_2 .
+
+kg-res:Turn_ed3e17a8_3 kgrain:hasSelectionDecision kg-res:SelectionDecision_ed3e17a8_3 .
+
+kg-res:Turn_ed3e17a8_4 kgrain:hasSelectionDecision kg-res:SelectionDecision_ed3e17a8_4 .
+
+kg-res:Turn_f05834e1_1 kgrain:hasSelectionDecision kg-res:SelectionDecision_f05834e1_1 .
+
+kg-res:Turn_f05834e1_2 kgrain:hasSelectionDecision kg-res:SelectionDecision_f05834e1_2 .
+
+kg-res:Turn_f05834e1_3 kgrain:hasSelectionDecision kg-res:SelectionDecision_f05834e1_3 .
+
+kg-res:Turn_f05834e1_4 kgrain:hasSelectionDecision kg-res:SelectionDecision_f05834e1_4 .
+
+kg-res:Turn_f05834e1_5 kgrain:hasSelectionDecision kg-res:SelectionDecision_f05834e1_5 .
+
+kgrain:EasierQuestion kgrain:triggeredByBand kgrain:Weak .
+
+kgrain:FollowUp kgrain:triggeredByBand kgrain:Strong .
+
+kgrain:HarderQuestion kgrain:triggeredByBand kgrain:Strong .
+
+kgrain:PrerequisiteCheck kgrain:triggeredByBand kgrain:Weak .
+
+kg-res:Answer_02b74154 kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_2ae1f402 kgrain:hasCorrectnessLabel kgrain:Incorrect .
+
+kg-res:Answer_2e36f246 kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_89a960a6 kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_e2a17a9f kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_e2d76307 kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:RulePosition_Behavioral_1 a kgrain:FirstRulePosition,
+        kgrain:RulePosition ;
+    kgrain:hasNext kg-res:RulePosition_Behavioral_2 ;
+    kgrain:hasPosition 1 ;
+    kgrain:usesRule kgrain:Opening .
+
+kg-res:RulePosition_HR_1 a kgrain:FirstRulePosition,
+        kgrain:RulePosition ;
+    kgrain:hasNext kg-res:RulePosition_HR_2 ;
+    kgrain:hasPosition 1 ;
+    kgrain:usesRule kgrain:Opening .
+
+kg-res:RulePosition_Technical_1 a kgrain:FirstRulePosition,
+        kgrain:RulePosition ;
+    kgrain:hasNext kg-res:RulePosition_Technical_2 ;
+    kgrain:hasPosition 1 ;
+    kgrain:usesRule kgrain:Opening .
+
+kg-res:SelectionDecision_11cc2383_1 a kgrain:SelectionDecision ;
+    kgrain:hasSkippedRule kgrain:Opening ;
+    kgrain:used kg-res:SkillEstimate_11cc2383_DataEngineering_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_11cc2383_2 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_815c6d80 ;
+    kgrain:used kg-res:SkillEstimate_11cc2383_DataEngineering_1 ;
+    kgrain:usesRule kgrain:Revisit .
+
+kg-res:SelectionDecision_11cc2383_3 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_20c3c038 ;
+    kgrain:used kg-res:SkillEstimate_11cc2383_DataEngineering_2 ;
+    kgrain:usesRule kgrain:Revisit .
+
+kg-res:SelectionDecision_11cc2383_4 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_4be60963 ;
+    kgrain:used kg-res:SkillEstimate_11cc2383_DataEngineering_3 ;
+    kgrain:usesRule kgrain:Revisit .
+
+kg-res:SelectionDecision_11cc2383_5 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_62e2862e ;
+    kgrain:used kg-res:SkillEstimate_11cc2383_DataEngineering_4 ;
+    kgrain:usesRule kgrain:Revisit .
+
+kg-res:SelectionDecision_1880cf16_1 a kgrain:SelectionDecision ;
+    kgrain:hasSkippedRule kgrain:Opening ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_1880cf16_2 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_1f0428c1 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_1880cf16_3 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_5a237b18 ;
+    kgrain:usesRule kgrain:Revisit .
+
+kg-res:SelectionDecision_1880cf16_4 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_adb79573 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_1880cf16_5 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_228acf71 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_2a808a8d_1 a kgrain:SelectionDecision ;
+    kgrain:hasSkippedRule kgrain:Opening ;
+    kgrain:used kg-res:SkillEstimate_2a808a8d_CADDesign_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_2a808a8d_2 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_b9ad6468 ;
+    kgrain:used kg-res:SkillEstimate_2a808a8d_CADDesign_1 ;
+    kgrain:usesRule kgrain:Revisit .
+
+kg-res:SelectionDecision_2a808a8d_3 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_5c8eb88b ;
+    kgrain:used kg-res:SkillEstimate_2a808a8d_CADDesign_2 ;
+    kgrain:usesRule kgrain:Revisit .
+
+kg-res:SelectionDecision_2a808a8d_4 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_97ad0aeb ;
+    kgrain:used kg-res:SkillEstimate_2a808a8d_CADDesign_3 ;
+    kgrain:usesRule kgrain:Revisit .
+
+kg-res:SelectionDecision_2a808a8d_5 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_98056e5b ;
+    kgrain:used kg-res:SkillEstimate_2a808a8d_CADDesign_4 ;
+    kgrain:usesRule kgrain:Revisit .
+
+kg-res:SelectionDecision_3f6aa998_1 a kgrain:SelectionDecision ;
+    kgrain:hasSkippedRule kgrain:Opening ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_3f6aa998_2 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_620a5986 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_3f6aa998_3 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_979fe7a9 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_3f6aa998_4 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_817105c4 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_3f6aa998_5 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_6b91189d ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_6a1475df_1 a kgrain:SelectionDecision ;
+    kgrain:hasSkippedRule kgrain:Opening ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_6a1475df_2 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_88faadff ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_6a1475df_3 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_7813d58c ;
+    kgrain:usesRule kgrain:Revisit .
+
+kg-res:SelectionDecision_6a1475df_4 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_d17191f5 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_6a1475df_5 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_092be31a ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_6a5ff9b0_1 a kgrain:SelectionDecision ;
+    kgrain:hasSkippedRule kgrain:Opening ;
+    kgrain:used kg-res:SkillEstimate_6a5ff9b0_PerformanceOptimization_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_6a5ff9b0_2 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_87fc7628 ;
+    kgrain:used kg-res:SkillEstimate_6a5ff9b0_RESTAPIs_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_6a5ff9b0_3 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_cd89fac6 ;
+    kgrain:used kg-res:SkillEstimate_6a5ff9b0_Databases_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_6a5ff9b0_4 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_b8a6d63f ;
+    kgrain:used kg-res:SkillEstimate_6a5ff9b0_DevOps_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_6a5ff9b0_5 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_3af50b3c ;
+    kgrain:used kg-res:SkillEstimate_6a5ff9b0_Monitoring_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_7b728d13_1 a kgrain:SelectionDecision ;
+    kgrain:hasSkippedRule kgrain:Opening ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_7b728d13_2 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_b6c19048 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_7b728d13_3 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_6d7cf898 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_7b728d13_4 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_9c8afaf5 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_7b728d13_5 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_804595c4 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_ab24ff9f_1 a kgrain:SelectionDecision ;
+    kgrain:hasSkippedRule kgrain:Opening ;
+    kgrain:used kg-res:SkillEstimate_ab24ff9f_SystemDesign_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_ab24ff9f_2 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_4fd861e9 ;
+    kgrain:used kg-res:SkillEstimate_ab24ff9f_PerformanceOptimization_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_ab24ff9f_3 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_80ba25f2 ;
+    kgrain:used kg-res:SkillEstimate_ab24ff9f_SoftwareTesting_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_ab24ff9f_4 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_f2f21a2e ;
+    kgrain:used kg-res:SkillEstimate_ab24ff9f_Security_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_ab24ff9f_5 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_4a460560 ;
+    kgrain:used kg-res:SkillEstimate_ab24ff9f_RealTimeCommunication_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_ed3e17a8_1 a kgrain:SelectionDecision ;
+    kgrain:hasSkippedRule kgrain:Opening ;
+    kgrain:used kg-res:SkillEstimate_ed3e17a8_RESTAPIs_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_ed3e17a8_2 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_ae5e92d8 ;
+    kgrain:used kg-res:SkillEstimate_ed3e17a8_Databases_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_ed3e17a8_3 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_917eb8c9 ;
+    kgrain:used kg-res:SkillEstimate_ed3e17a8_RealTimeCommunication_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_ed3e17a8_4 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_8a2b64f5 ;
+    kgrain:used kg-res:SkillEstimate_ed3e17a8_DevOps_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_f05834e1_1 a kgrain:SelectionDecision ;
+    kgrain:hasSkippedRule kgrain:Opening ;
+    kgrain:used kg-res:SkillEstimate_f05834e1_PerformanceOptimization_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_f05834e1_2 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_05f069cd ;
+    kgrain:used kg-res:SkillEstimate_f05834e1_AsynchronousProgramming_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_f05834e1_3 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_9297f6a7 ;
+    kgrain:used kg-res:SkillEstimate_f05834e1_Databases_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_f05834e1_4 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_575127a4 ;
+    kgrain:used kg-res:SkillEstimate_f05834e1_DevOps_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SelectionDecision_f05834e1_5 a kgrain:SelectionDecision ;
+    kgrain:triggeredByAnswer kg-res:Answer_26de3d02 ;
+    kgrain:used kg-res:SkillEstimate_f05834e1_SoftwareTesting_0 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:SkillEstimate_11cc2383_DataEngineering_5 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_DataEngineering ;
+    kgrain:hasStandardError 0.098 ;
+    kgrain:hasValue 0.41 ;
+    kgrain:replaces kg-res:SkillEstimate_11cc2383_DataEngineering_4 ;
+    kgrain:wasDerivedFrom kg-res:Answer_2ae1f402 .
+
+kg-res:SkillEstimate_2a808a8d_CADDesign_5 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_CADDesign ;
+    kgrain:hasStandardError 0.098 ;
+    kgrain:hasValue 0.502 ;
+    kgrain:replaces kg-res:SkillEstimate_2a808a8d_CADDesign_4 ;
+    kgrain:wasDerivedFrom kg-res:Answer_2e36f246 .
+
+kg-res:SkillEstimate_6a5ff9b0_Databases_3 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_Databases ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.692 ;
+    kgrain:replaces kg-res:SkillEstimate_6a5ff9b0_Databases_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_b8a6d63f .
+
+kg-res:SkillEstimate_6a5ff9b0_DevOps_4 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_DevOps ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.655 ;
+    kgrain:replaces kg-res:SkillEstimate_6a5ff9b0_DevOps_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_3af50b3c .
+
+kg-res:SkillEstimate_6a5ff9b0_Monitoring_5 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_Monitoring ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.6 ;
+    kgrain:replaces kg-res:SkillEstimate_6a5ff9b0_Monitoring_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_e2d76307 .
+
+kg-res:SkillEstimate_6a5ff9b0_PerformanceOptimization_1 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_PerformanceOptimization ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.63 ;
+    kgrain:replaces kg-res:SkillEstimate_6a5ff9b0_PerformanceOptimization_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_87fc7628 .
+
+kg-res:SkillEstimate_6a5ff9b0_RESTAPIs_2 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_RESTAPIs ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.705 ;
+    kgrain:replaces kg-res:SkillEstimate_6a5ff9b0_RESTAPIs_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_cd89fac6 .
+
+kg-res:SkillEstimate_ab24ff9f_PerformanceOptimization_2 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_PerformanceOptimization ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.755 ;
+    kgrain:replaces kg-res:SkillEstimate_ab24ff9f_PerformanceOptimization_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_80ba25f2 .
+
+kg-res:SkillEstimate_ab24ff9f_RealTimeCommunication_5 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_RealTimeCommunication ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.765 ;
+    kgrain:replaces kg-res:SkillEstimate_ab24ff9f_RealTimeCommunication_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_02b74154 .
+
+kg-res:SkillEstimate_ab24ff9f_Security_4 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_Security ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.745 ;
+    kgrain:replaces kg-res:SkillEstimate_ab24ff9f_Security_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_4a460560 .
+
+kg-res:SkillEstimate_ab24ff9f_SoftwareTesting_3 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_SoftwareTesting ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.718 ;
+    kgrain:replaces kg-res:SkillEstimate_ab24ff9f_SoftwareTesting_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_f2f21a2e .
+
+kg-res:SkillEstimate_ab24ff9f_SystemDesign_1 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_SystemDesign ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.75 ;
+    kgrain:replaces kg-res:SkillEstimate_ab24ff9f_SystemDesign_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_4fd861e9 .
+
+kg-res:SkillEstimate_ed3e17a8_Databases_2 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_Databases ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.615 ;
+    kgrain:replaces kg-res:SkillEstimate_ed3e17a8_Databases_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_917eb8c9 .
+
+kg-res:SkillEstimate_ed3e17a8_DevOps_4 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_DevOps ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.603 ;
+    kgrain:replaces kg-res:SkillEstimate_ed3e17a8_DevOps_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_89a960a6 .
+
+kg-res:SkillEstimate_ed3e17a8_RESTAPIs_1 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_RESTAPIs ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.675 ;
+    kgrain:replaces kg-res:SkillEstimate_ed3e17a8_RESTAPIs_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_ae5e92d8 .
+
+kg-res:SkillEstimate_ed3e17a8_RealTimeCommunication_3 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_RealTimeCommunication ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.305 ;
+    kgrain:replaces kg-res:SkillEstimate_ed3e17a8_RealTimeCommunication_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_8a2b64f5 .
+
+kg-res:SkillEstimate_f05834e1_AsynchronousProgramming_2 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_AsynchronousProgramming ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.665 ;
+    kgrain:replaces kg-res:SkillEstimate_f05834e1_AsynchronousProgramming_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_9297f6a7 .
+
+kg-res:SkillEstimate_f05834e1_Databases_3 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_Databases ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.645 ;
+    kgrain:replaces kg-res:SkillEstimate_f05834e1_Databases_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_575127a4 .
+
+kg-res:SkillEstimate_f05834e1_DevOps_4 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_DevOps ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.47 ;
+    kgrain:replaces kg-res:SkillEstimate_f05834e1_DevOps_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_26de3d02 .
+
+kg-res:SkillEstimate_f05834e1_PerformanceOptimization_1 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_PerformanceOptimization ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.645 ;
+    kgrain:replaces kg-res:SkillEstimate_f05834e1_PerformanceOptimization_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_05f069cd .
+
+kg-res:SkillEstimate_f05834e1_SoftwareTesting_5 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_SoftwareTesting ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.655 ;
+    kgrain:replaces kg-res:SkillEstimate_f05834e1_SoftwareTesting_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_e2a17a9f .
+
+kg-res:SkillRequirement_0e14fb15_DevOps a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 5 ;
+    kgrain:requiresSkill kg-res:Skill_DevOps .
+
+kg-res:SkillRequirement_0e14fb15_Monitoring a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 4 ;
+    kgrain:requiresSkill kg-res:Skill_Monitoring .
+
+kg-res:SkillRequirement_0e14fb15_PerformanceOptimization a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_PerformanceOptimization .
+
+kg-res:SkillRequirement_0e14fb15_ProblemSolving a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 4 ;
+    kgrain:requiresSkill kg-res:Skill_ProblemSolving .
+
+kg-res:SkillRequirement_0e14fb15_Security a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 4 ;
+    kgrain:requiresSkill kg-res:Skill_Security .
+
+kg-res:SkillRequirement_0e14fb15_Teamwork a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_Teamwork .
+
+kg-res:SkillRequirement_230a01e3_AsynchronousProgramming a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 4 ;
+    kgrain:requiresSkill kg-res:Skill_AsynchronousProgramming .
+
+kg-res:SkillRequirement_230a01e3_Communication a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_Communication .
+
+kg-res:SkillRequirement_230a01e3_Databases a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 4 ;
+    kgrain:requiresSkill kg-res:Skill_Databases .
+
+kg-res:SkillRequirement_230a01e3_ProblemSolving a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 4 ;
+    kgrain:requiresSkill kg-res:Skill_ProblemSolving .
+
+kg-res:SkillRequirement_230a01e3_RESTAPIs a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 5 ;
+    kgrain:requiresSkill kg-res:Skill_RESTAPIs .
+
+kg-res:SkillRequirement_230a01e3_RealTimeCommunication a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_RealTimeCommunication .
+
+kg-res:SkillRequirement_230a01e3_SoftwareTesting a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_SoftwareTesting .
+
+kg-res:SkillRequirement_230a01e3_SystemDesign a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 5 ;
+    kgrain:requiresSkill kg-res:Skill_SystemDesign .
+
+kg-res:SkillRequirement_230a01e3_Teamwork a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_Teamwork .
+
+kg-res:SkillRequirement_52e3505f_Communication a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_Communication .
+
+kg-res:SkillRequirement_52e3505f_DataEngineering a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 5 ;
+    kgrain:requiresSkill kg-res:Skill_DataEngineering .
+
+kg-res:SkillRequirement_52e3505f_Databases a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 5 ;
+    kgrain:requiresSkill kg-res:Skill_Databases .
+
+kg-res:SkillRequirement_52e3505f_Monitoring a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_Monitoring .
+
+kg-res:SkillRequirement_52e3505f_PerformanceOptimization a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_PerformanceOptimization .
+
+kg-res:SkillRequirement_52e3505f_ProblemSolving a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 4 ;
+    kgrain:requiresSkill kg-res:Skill_ProblemSolving .
+
+kg-res:SkillRequirement_52e3505f_Teamwork a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_Teamwork .
+
+kg-res:SkillRequirement_5a93cbc3_AsynchronousProgramming a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 4 ;
+    kgrain:requiresSkill kg-res:Skill_AsynchronousProgramming .
+
+kg-res:SkillRequirement_5a93cbc3_Communication a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_Communication .
+
+kg-res:SkillRequirement_5a93cbc3_Databases a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 4 ;
+    kgrain:requiresSkill kg-res:Skill_Databases .
+
+kg-res:SkillRequirement_5a93cbc3_ProblemSolving a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 4 ;
+    kgrain:requiresSkill kg-res:Skill_ProblemSolving .
+
+kg-res:SkillRequirement_5a93cbc3_RESTAPIs a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 5 ;
+    kgrain:requiresSkill kg-res:Skill_RESTAPIs .
+
+kg-res:SkillRequirement_5a93cbc3_RealTimeCommunication a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_RealTimeCommunication .
+
+kg-res:SkillRequirement_5a93cbc3_SoftwareTesting a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_SoftwareTesting .
+
+kg-res:SkillRequirement_5a93cbc3_SystemDesign a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 5 ;
+    kgrain:requiresSkill kg-res:Skill_SystemDesign .
+
+kg-res:SkillRequirement_5a93cbc3_Teamwork a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_Teamwork .
+
+kg-res:SkillRequirement_5ea39e30_CADDesign a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 5 ;
+    kgrain:requiresSkill kg-res:Skill_CADDesign .
+
+kg-res:SkillRequirement_5ea39e30_CivilEngineering a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_CivilEngineering .
+
+kg-res:SkillRequirement_5ea39e30_Teamwork a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_Teamwork .
+
+kg-res:SkillRequirement_5ea39e30_TimeManagement a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_TimeManagement .
+
+kg-res:SkillRequirement_c009d231_CADDesign a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 4 ;
+    kgrain:requiresSkill kg-res:Skill_CADDesign .
+
+kg-res:SkillRequirement_c009d231_CivilEngineering a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 5 ;
+    kgrain:requiresSkill kg-res:Skill_CivilEngineering .
+
+kg-res:SkillRequirement_c009d231_Communication a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_Communication .
+
+kg-res:SkillRequirement_c009d231_Planning a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 4 ;
+    kgrain:requiresSkill kg-res:Skill_Planning .
+
+kg-res:SkillRequirement_c009d231_Teamwork a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_Teamwork .
+
+kg-res:SkillRequirement_f67ab008_AsynchronousProgramming a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 4 ;
+    kgrain:requiresSkill kg-res:Skill_AsynchronousProgramming .
+
+kg-res:SkillRequirement_f67ab008_Communication a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_Communication .
+
+kg-res:SkillRequirement_f67ab008_Databases a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 4 ;
+    kgrain:requiresSkill kg-res:Skill_Databases .
+
+kg-res:SkillRequirement_f67ab008_ProblemSolving a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 4 ;
+    kgrain:requiresSkill kg-res:Skill_ProblemSolving .
+
+kg-res:SkillRequirement_f67ab008_RESTAPIs a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 5 ;
+    kgrain:requiresSkill kg-res:Skill_RESTAPIs .
+
+kg-res:SkillRequirement_f67ab008_RealTimeCommunication a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_RealTimeCommunication .
+
+kg-res:SkillRequirement_f67ab008_SoftwareTesting a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_SoftwareTesting .
+
+kg-res:SkillRequirement_f67ab008_SystemDesign a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 5 ;
+    kgrain:requiresSkill kg-res:Skill_SystemDesign .
+
+kg-res:SkillRequirement_f67ab008_Teamwork a kgrain:SkillRequirement ;
+    kgrain:hasImportanceRating 3 ;
+    kgrain:requiresSkill kg-res:Skill_Teamwork .
+
+kg-res:Answer_05f069cd kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_20c3c038 kgrain:hasCorrectnessLabel kgrain:Incorrect .
+
+kg-res:Answer_26de3d02 kgrain:hasCorrectnessLabel kgrain:PartlyCorrect .
+
+kg-res:Answer_3af50b3c kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_4a460560 kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_4be60963 kgrain:hasCorrectnessLabel kgrain:PartlyCorrect .
+
+kg-res:Answer_4fd861e9 kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_575127a4 kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_5c8eb88b kgrain:hasCorrectnessLabel kgrain:PartlyCorrect .
+
+kg-res:Answer_62e2862e kgrain:hasCorrectnessLabel kgrain:Incorrect .
+
+kg-res:Answer_80ba25f2 kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_815c6d80 kgrain:hasCorrectnessLabel kgrain:Incorrect .
+
+kg-res:Answer_87fc7628 kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_8a2b64f5 kgrain:hasCorrectnessLabel kgrain:Incorrect .
+
+kg-res:Answer_917eb8c9 kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_9297f6a7 kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_97ad0aeb kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_98056e5b kgrain:hasCorrectnessLabel kgrain:Incorrect .
+
+kg-res:Answer_ae5e92d8 kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_b8a6d63f kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_b9ad6468 kgrain:hasCorrectnessLabel kgrain:Incorrect .
+
+kg-res:Answer_cd89fac6 kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Answer_f2f21a2e kgrain:hasCorrectnessLabel kgrain:Correct .
+
+kg-res:Field_Engineering a kgrain:Field .
+
+kg-res:Question_076b932c_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_PerformanceOptimization ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_160e9e3e_FollowUp_action a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the action (task) part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_action ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Planning ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_160e9e3e_FollowUp_communication a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the communication part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_communication ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Planning ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_160e9e3e_FollowUp_result a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the result part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_result ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Planning ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_160e9e3e_FollowUp_situation a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the situation part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_situation ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Planning ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_17217603_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasDifficultyScore 0.7 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_PerformanceOptimization ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_1b0b5827_FollowUp_authenticity a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the authenticity part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_authenticity ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_1b0b5827_FollowUp_clarity a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the clarity & conciseness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_clarity ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_1b0b5827_FollowUp_professionalism a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the professionalism part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_professionalism ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_1b0b5827_FollowUp_role_relevance a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the relevance to role/company part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_role_relevance ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_1c99abb9_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasDifficultyScore 0.7 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_SoftwareTesting ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_1effedb8_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_DevOps ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_1f3f5d53_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_DevOps ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_2859c1a3_FollowUp_action a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the action (task) part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_action ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_2859c1a3_FollowUp_communication a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the communication part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_communication ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_2859c1a3_FollowUp_result a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the result part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_result ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_2859c1a3_FollowUp_situation a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the situation part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_situation ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_2b917b09_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_CADDesign ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_346e25a8_FollowUp_action a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the action (task) part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_action ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_346e25a8_FollowUp_communication a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the communication part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_communication ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_346e25a8_FollowUp_result a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the result part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_result ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_346e25a8_FollowUp_situation a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the situation part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_situation ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_3bf10191_FollowUp_action a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the action (task) part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_action ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_3bf10191_FollowUp_communication a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the communication part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_communication ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_3bf10191_FollowUp_result a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the result part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_result ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_3bf10191_FollowUp_situation a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the situation part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_situation ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_3e25f369_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_Databases ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_49482445_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_Monitoring ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_4b056b4a_FollowUp_authenticity a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the authenticity part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_authenticity ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_4b056b4a_FollowUp_clarity a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the clarity & conciseness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_clarity ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_4b056b4a_FollowUp_professionalism a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the professionalism part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_professionalism ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_4b056b4a_FollowUp_role_relevance a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the relevance to role/company part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_role_relevance ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_4c4cd052_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_SoftwareTesting ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_547fa1fd_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_CADDesign ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_57f82b56_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_RealTimeCommunication ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_5e428d9c_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasDifficultyScore 0.7 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_SystemDesign ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_690f82c7_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_CADDesign ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_6a5307f9_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_PerformanceOptimization ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_6aacb93e_FollowUp_action a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the action (task) part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_action ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Responsibility ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_6aacb93e_FollowUp_communication a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the communication part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_communication ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Responsibility ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_6aacb93e_FollowUp_result a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the result part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_result ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Responsibility ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_6aacb93e_FollowUp_situation a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the situation part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_situation ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Responsibility ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_790959a0_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_DevOps ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_79b8808f_FollowUp_action a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the action (task) part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_action ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_LearningAgility ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_79b8808f_FollowUp_communication a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the communication part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_communication ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_LearningAgility ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_79b8808f_FollowUp_result a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the result part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_result ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_LearningAgility ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_79b8808f_FollowUp_situation a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the situation part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_situation ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_LearningAgility ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_851e5cf7_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_DataEngineering ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_85ef1a33_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_DataEngineering ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_8c6bee27_FollowUp_action a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the action (task) part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_action ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_8c6bee27_FollowUp_communication a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the communication part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_communication ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_8c6bee27_FollowUp_result a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the result part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_result ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_8c6bee27_FollowUp_situation a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the situation part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_situation ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Teamwork ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_8d027d83_FollowUp_action a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the action (task) part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_action ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Accountability ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_8d027d83_FollowUp_communication a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the communication part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_communication ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Accountability ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_8d027d83_FollowUp_result a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the result part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_result ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Accountability ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_8d027d83_FollowUp_situation a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the situation part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_situation ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Accountability ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_93d58d60_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_CADDesign ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_9781f0e7_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasDifficultyScore 0.7 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_Security ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_9e4adf45_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_Databases ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_a9ec066c_FollowUp_action a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the action (task) part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_action ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Ownership ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_a9ec066c_FollowUp_communication a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the communication part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_communication ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Ownership ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_a9ec066c_FollowUp_result a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the result part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_result ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Ownership ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_a9ec066c_FollowUp_situation a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the situation part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_situation ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Ownership ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_ada6f6d8_FollowUp_authenticity a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the authenticity part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_authenticity ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_ada6f6d8_FollowUp_clarity a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the clarity & conciseness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_clarity ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_ada6f6d8_FollowUp_professionalism a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the professionalism part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_professionalism ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_ada6f6d8_FollowUp_role_relevance a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the relevance to role/company part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_role_relevance ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_b2beee89_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_RESTAPIs ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_b6bbf869_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_RESTAPIs ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_bcd38c50_FollowUp_action a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the action (task) part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_action ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_TimeManagement ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_bcd38c50_FollowUp_communication a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the communication part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_communication ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_TimeManagement ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_bcd38c50_FollowUp_result a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the result part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_result ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_TimeManagement ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_bcd38c50_FollowUp_situation a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the situation part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_situation ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_TimeManagement ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_bf903e66_FollowUp_authenticity a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the authenticity part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_authenticity ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_Accountability ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_bf903e66_FollowUp_clarity a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the clarity & conciseness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_clarity ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_Accountability ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_bf903e66_FollowUp_professionalism a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the professionalism part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_professionalism ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_Accountability ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_bf903e66_FollowUp_role_relevance a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the relevance to role/company part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_role_relevance ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_Accountability ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_c04dd640_FollowUp_action a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the action (task) part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_action ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_AnalyticalThinking ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_c04dd640_FollowUp_communication a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the communication part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_communication ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_AnalyticalThinking ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_c04dd640_FollowUp_result a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the result part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_result ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_AnalyticalThinking ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_c04dd640_FollowUp_situation a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the situation part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_situation ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_AnalyticalThinking ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_c3feedd1_FollowUp_action a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the action (task) part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_action ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Initiative ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_c3feedd1_FollowUp_communication a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the communication part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_communication ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Initiative ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_c3feedd1_FollowUp_result a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the result part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_result ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Initiative ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_c3feedd1_FollowUp_situation a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the situation part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_situation ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Initiative ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_d265c978_FollowUp_action a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the action (task) part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_action ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_d265c978_FollowUp_communication a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the communication part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_communication ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_d265c978_FollowUp_result a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the result part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_result ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_d265c978_FollowUp_situation a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the situation part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_situation ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_ProblemSolving ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_d60a275d_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_Databases ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_d62c028d_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_DataEngineering ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_e36711cd_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 2 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_AsynchronousProgramming ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_e3a54555_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasDifficultyScore 0.7 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_RealTimeCommunication ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_e4e30ffc_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 3 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_DataEngineering ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_e732fe87_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_CADDesign ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:Question_e93f1279_FollowUp_action a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the action (task) part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_action ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Initiative ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_e93f1279_FollowUp_communication a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the communication part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_communication ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Initiative ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_e93f1279_FollowUp_result a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the result part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_result ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Initiative ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_e93f1279_FollowUp_situation a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the situation part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_situation ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Initiative ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_eddaf56f_FollowUp_authenticity a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the authenticity part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_authenticity ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_CareerPlanning ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_eddaf56f_FollowUp_clarity a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the clarity & conciseness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_clarity ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_CareerPlanning ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_eddaf56f_FollowUp_professionalism a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the professionalism part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_professionalism ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_CareerPlanning ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_eddaf56f_FollowUp_role_relevance a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the relevance to role/company part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_role_relevance ;
+    kgrain:hasBankPosition 1 ;
+    kgrain:hasDifficultyLevel kgrain:Hard ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:HR ;
+    kgrain:hasMainSkill kg-res:Skill_CareerPlanning ;
+    kgrain:usesRubric kg-res:Rubric_HR .
+
+kg-res:Question_f241923b_FollowUp_action a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the action (task) part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_action ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Communication ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_f241923b_FollowUp_communication a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the communication part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_communication ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Communication ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_f241923b_FollowUp_result a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the result part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_result ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Communication ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_f241923b_FollowUp_situation a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the situation part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_situation ;
+    kgrain:hasBankPosition 4 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Behavioral ;
+    kgrain:hasMainSkill kg-res:Skill_Communication ;
+    kgrain:usesRubric kg-res:Rubric_Behavioral .
+
+kg-res:Question_fc05f898_FollowUp_edge_case_awareness a kgrain:Question ;
+    rdfs:label "Follow-up: can you say more about the edge case awareness part of your answer?" ;
+    kgrain:asksAboutCriterion kg-res:Criterion_edge_case_awareness ;
+    kgrain:hasBankPosition 5 ;
+    kgrain:hasDifficultyLevel kgrain:Medium ;
+    kgrain:hasDifficultyScore 0.5 ;
+    kgrain:hasExpectedMinutes 3.0 ;
+    kgrain:hasInterviewType kgrain:Technical ;
+    kgrain:hasMainSkill kg-res:Skill_DataEngineering ;
+    kgrain:usesRubric kg-res:Rubric_Technical .
+
+kg-res:RulePosition_Behavioral_2 a kgrain:RulePosition ;
+    kgrain:hasNext kg-res:RulePosition_Behavioral_3 ;
+    kgrain:hasPosition 2 ;
+    kgrain:usesRule kgrain:CriterionFollowUp .
+
+kg-res:RulePosition_Behavioral_3 a kgrain:RulePosition ;
+    kgrain:hasNext kg-res:RulePosition_Behavioral_4 ;
+    kgrain:hasPosition 3 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:RulePosition_Behavioral_4 a kgrain:LastRulePosition,
+        kgrain:RulePosition ;
+    kgrain:hasPosition 4 ;
+    kgrain:usesRule kgrain:Revisit .
+
+kg-res:RulePosition_HR_2 a kgrain:RulePosition ;
+    kgrain:hasNext kg-res:RulePosition_HR_3 ;
+    kgrain:hasPosition 2 ;
+    kgrain:usesRule kgrain:CriterionFollowUp .
+
+kg-res:RulePosition_HR_3 a kgrain:RulePosition ;
+    kgrain:hasNext kg-res:RulePosition_HR_4 ;
+    kgrain:hasPosition 3 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:RulePosition_HR_4 a kgrain:LastRulePosition,
+        kgrain:RulePosition ;
+    kgrain:hasPosition 4 ;
+    kgrain:usesRule kgrain:Revisit .
+
+kg-res:RulePosition_Technical_2 a kgrain:RulePosition ;
+    kgrain:hasNext kg-res:RulePosition_Technical_3 ;
+    kgrain:hasPosition 2 ;
+    kgrain:usesRule kgrain:EasierQuestion .
+
+kg-res:RulePosition_Technical_3 a kgrain:RulePosition ;
+    kgrain:hasNext kg-res:RulePosition_Technical_4 ;
+    kgrain:hasPosition 3 ;
+    kgrain:usesRule kgrain:PrerequisiteCheck .
+
+kg-res:RulePosition_Technical_4 a kgrain:RulePosition ;
+    kgrain:hasNext kg-res:RulePosition_Technical_5 ;
+    kgrain:hasPosition 4 ;
+    kgrain:usesRule kgrain:FollowUp .
+
+kg-res:RulePosition_Technical_5 a kgrain:RulePosition ;
+    kgrain:hasNext kg-res:RulePosition_Technical_6 ;
+    kgrain:hasPosition 5 ;
+    kgrain:usesRule kgrain:HarderQuestion .
+
+kg-res:RulePosition_Technical_6 a kgrain:RulePosition ;
+    kgrain:hasNext kg-res:RulePosition_Technical_7 ;
+    kgrain:hasPosition 6 ;
+    kgrain:usesRule kgrain:NewSkill .
+
+kg-res:RulePosition_Technical_7 a kgrain:LastRulePosition,
+        kgrain:RulePosition ;
+    kgrain:hasPosition 7 ;
+    kgrain:usesRule kgrain:Revisit .
+
+kg-res:Skill_CivilEngineering a kgrain:Skill ;
+    kgrain:belongsToField kg-res:Field_Engineering ;
+    kgrain:hasPrerequisite kg-res:Skill_CADDesign ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:SkillEstimate_11cc2383_DataEngineering_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_DataEngineering ;
+    kgrain:hasAppliedBaseLevel 0.5 ;
+    kgrain:hasAppliedCVRaise 0.1 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.6 .
+
+kg-res:SkillEstimate_11cc2383_DataEngineering_1 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_DataEngineering ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.505 ;
+    kgrain:replaces kg-res:SkillEstimate_11cc2383_DataEngineering_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_815c6d80 .
+
+kg-res:SkillEstimate_11cc2383_DataEngineering_2 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_DataEngineering ;
+    kgrain:hasStandardError 0.192 ;
+    kgrain:hasValue 0.443 ;
+    kgrain:replaces kg-res:SkillEstimate_11cc2383_DataEngineering_1 ;
+    kgrain:wasDerivedFrom kg-res:Answer_20c3c038 .
+
+kg-res:SkillEstimate_11cc2383_DataEngineering_3 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_DataEngineering ;
+    kgrain:hasStandardError 0.154 ;
+    kgrain:hasValue 0.461 ;
+    kgrain:replaces kg-res:SkillEstimate_11cc2383_DataEngineering_2 ;
+    kgrain:wasDerivedFrom kg-res:Answer_4be60963 .
+
+kg-res:SkillEstimate_11cc2383_DataEngineering_4 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_DataEngineering ;
+    kgrain:hasStandardError 0.123 ;
+    kgrain:hasValue 0.441 ;
+    kgrain:replaces kg-res:SkillEstimate_11cc2383_DataEngineering_3 ;
+    kgrain:wasDerivedFrom kg-res:Answer_62e2862e .
+
+kg-res:SkillEstimate_2a808a8d_CADDesign_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_CADDesign ;
+    kgrain:hasAppliedBaseLevel 0.5 ;
+    kgrain:hasAppliedCVRaise 0.1 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.6 .
+
+kg-res:SkillEstimate_2a808a8d_CADDesign_1 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_CADDesign ;
+    kgrain:hasStandardError 0.24 ;
+    kgrain:hasValue 0.325 ;
+    kgrain:replaces kg-res:SkillEstimate_2a808a8d_CADDesign_0 ;
+    kgrain:wasDerivedFrom kg-res:Answer_b9ad6468 .
+
+kg-res:SkillEstimate_2a808a8d_CADDesign_2 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_CADDesign ;
+    kgrain:hasStandardError 0.192 ;
+    kgrain:hasValue 0.473 ;
+    kgrain:replaces kg-res:SkillEstimate_2a808a8d_CADDesign_1 ;
+    kgrain:wasDerivedFrom kg-res:Answer_5c8eb88b .
+
+kg-res:SkillEstimate_2a808a8d_CADDesign_3 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_CADDesign ;
+    kgrain:hasStandardError 0.154 ;
+    kgrain:hasValue 0.616 ;
+    kgrain:replaces kg-res:SkillEstimate_2a808a8d_CADDesign_2 ;
+    kgrain:wasDerivedFrom kg-res:Answer_97ad0aeb .
+
+kg-res:SkillEstimate_2a808a8d_CADDesign_4 a kgrain:SkillEstimate ;
+    kgrain:forSkill kg-res:Skill_CADDesign ;
+    kgrain:hasStandardError 0.123 ;
+    kgrain:hasValue 0.343 ;
+    kgrain:replaces kg-res:SkillEstimate_2a808a8d_CADDesign_3 ;
+    kgrain:wasDerivedFrom kg-res:Answer_98056e5b .
+
+kg-res:SkillEstimate_6a5ff9b0_Databases_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_Databases ;
+    kgrain:hasAppliedBaseLevel 0.5 ;
+    kgrain:hasAppliedCVRaise 0.0 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.5 .
+
+kg-res:SkillEstimate_6a5ff9b0_DevOps_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_DevOps ;
+    kgrain:hasAppliedBaseLevel 0.5 ;
+    kgrain:hasAppliedCVRaise 0.0 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.5 .
+
+kg-res:SkillEstimate_6a5ff9b0_Monitoring_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_Monitoring ;
+    kgrain:hasAppliedBaseLevel 0.5 ;
+    kgrain:hasAppliedCVRaise 0.0 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.5 .
+
+kg-res:SkillEstimate_6a5ff9b0_PerformanceOptimization_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_PerformanceOptimization ;
+    kgrain:hasAppliedBaseLevel 0.5 ;
+    kgrain:hasAppliedCVRaise 0.0 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.5 .
+
+kg-res:SkillEstimate_6a5ff9b0_RESTAPIs_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_RESTAPIs ;
+    kgrain:hasAppliedBaseLevel 0.5 ;
+    kgrain:hasAppliedCVRaise 0.1 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.6 .
+
+kg-res:SkillEstimate_ab24ff9f_PerformanceOptimization_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_PerformanceOptimization ;
+    kgrain:hasAppliedBaseLevel 0.7 ;
+    kgrain:hasAppliedCVRaise 0.0 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.7 .
+
+kg-res:SkillEstimate_ab24ff9f_RealTimeCommunication_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_RealTimeCommunication ;
+    kgrain:hasAppliedBaseLevel 0.7 ;
+    kgrain:hasAppliedCVRaise 0.0 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.7 .
+
+kg-res:SkillEstimate_ab24ff9f_Security_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_Security ;
+    kgrain:hasAppliedBaseLevel 0.7 ;
+    kgrain:hasAppliedCVRaise 0.0 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.7 .
+
+kg-res:SkillEstimate_ab24ff9f_SoftwareTesting_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_SoftwareTesting ;
+    kgrain:hasAppliedBaseLevel 0.7 ;
+    kgrain:hasAppliedCVRaise 0.0 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.7 .
+
+kg-res:SkillEstimate_ab24ff9f_SystemDesign_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_SystemDesign ;
+    kgrain:hasAppliedBaseLevel 0.7 ;
+    kgrain:hasAppliedCVRaise 0.1 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.8 .
+
+kg-res:SkillEstimate_ed3e17a8_Databases_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_Databases ;
+    kgrain:hasAppliedBaseLevel 0.5 ;
+    kgrain:hasAppliedCVRaise 0.0 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.5 .
+
+kg-res:SkillEstimate_ed3e17a8_DevOps_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_DevOps ;
+    kgrain:hasAppliedBaseLevel 0.5 ;
+    kgrain:hasAppliedCVRaise 0.0 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.5 .
+
+kg-res:SkillEstimate_ed3e17a8_RESTAPIs_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_RESTAPIs ;
+    kgrain:hasAppliedBaseLevel 0.5 ;
+    kgrain:hasAppliedCVRaise 0.1 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.6 .
+
+kg-res:SkillEstimate_ed3e17a8_RealTimeCommunication_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_RealTimeCommunication ;
+    kgrain:hasAppliedBaseLevel 0.5 ;
+    kgrain:hasAppliedCVRaise 0.0 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.5 .
+
+kg-res:SkillEstimate_f05834e1_AsynchronousProgramming_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_AsynchronousProgramming ;
+    kgrain:hasAppliedBaseLevel 0.5 ;
+    kgrain:hasAppliedCVRaise 0.0 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.5 .
+
+kg-res:SkillEstimate_f05834e1_Databases_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_Databases ;
+    kgrain:hasAppliedBaseLevel 0.5 ;
+    kgrain:hasAppliedCVRaise 0.0 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.5 .
+
+kg-res:SkillEstimate_f05834e1_DevOps_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_DevOps ;
+    kgrain:hasAppliedBaseLevel 0.5 ;
+    kgrain:hasAppliedCVRaise 0.0 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.5 .
+
+kg-res:SkillEstimate_f05834e1_PerformanceOptimization_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_PerformanceOptimization ;
+    kgrain:hasAppliedBaseLevel 0.5 ;
+    kgrain:hasAppliedCVRaise 0.0 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.5 .
+
+kg-res:SkillEstimate_f05834e1_SoftwareTesting_0 a kgrain:StartingEstimate ;
+    kgrain:forSkill kg-res:Skill_SoftwareTesting ;
+    kgrain:hasAppliedBaseLevel 0.5 ;
+    kgrain:hasAppliedCVRaise 0.0 ;
+    kgrain:hasStandardError 0.3 ;
+    kgrain:hasValue 0.5 .
+
+kg-res:Skill_AnalyticalThinking a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_Planning a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_Security a kgrain:Skill ;
+    kgrain:belongsToField kg-res:Field_Computing ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_TimeManagement a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_Monitoring a kgrain:Skill ;
+    kgrain:belongsToField kg-res:Field_Computing ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_Accountability a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_AsynchronousProgramming a kgrain:Skill ;
+    kgrain:belongsToField kg-res:Field_Computing ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_RealTimeCommunication a kgrain:Skill ;
+    kgrain:belongsToField kg-res:Field_Computing ;
+    kgrain:hasPrerequisite kg-res:Skill_AsynchronousProgramming ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:ScaleSettings_Default a kgrain:ScaleSettings ;
+    kgrain:hasCVRaise 0.1 ;
+    kgrain:hasLowerCutPoint 0.0 ;
+    kgrain:hasUpperCutPoint 1.0 .
+
+kg-res:Skill_Communication a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_SoftwareTesting a kgrain:Skill ;
+    kgrain:belongsToField kg-res:Field_Computing ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Field_Computing a kgrain:Field .
+
+kg-res:Skill_DevOps a kgrain:Skill ;
+    kgrain:belongsToField kg-res:Field_Computing ;
+    kgrain:hasPrerequisite kg-res:Skill_SoftwareTesting ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_SystemDesign a kgrain:Skill ;
+    kgrain:belongsToField kg-res:Field_Computing ;
+    kgrain:hasPrerequisite kg-res:Skill_Databases,
+        kg-res:Skill_RESTAPIs ;
+    kgrain:hasSkillType kgrain:FieldSpecific ;
+    kgrain:hasSubskill kg-res:Skill_PerformanceOptimization,
+        kg-res:Skill_Security .
+
+kg-res:Skill_LearningAgility a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_PerformanceOptimization a kgrain:Skill ;
+    kgrain:belongsToField kg-res:Field_Computing ;
+    kgrain:hasPrerequisite kg-res:Skill_Monitoring ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_DataEngineering a kgrain:Skill ;
+    kgrain:belongsToField kg-res:Field_Computing ;
+    kgrain:hasPrerequisite kg-res:Skill_Databases ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_CADDesign a kgrain:Skill ;
+    kgrain:belongsToField kg-res:Field_Engineering ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_RESTAPIs a kgrain:Skill ;
+    kgrain:belongsToField kg-res:Field_Computing ;
+    kgrain:hasPrerequisite kg-res:Skill_AsynchronousProgramming ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kg-res:Skill_Databases a kgrain:Skill ;
+    kgrain:belongsToField kg-res:Field_Computing ;
+    kgrain:hasSkillType kgrain:FieldSpecific .
+
+kgrain:HR kgrain:hasRulePosition kg-res:RulePosition_HR_1,
+        kg-res:RulePosition_HR_2,
+        kg-res:RulePosition_HR_3,
+        kg-res:RulePosition_HR_4 .
+
+kg-res:Skill_ProblemSolving a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General .
+
+kg-res:Skill_Teamwork a kgrain:Skill ;
+    kgrain:hasSkillType kgrain:General ;
+    kgrain:hasSubskill kg-res:Skill_Communication .
+
+kgrain:Hard kgrain:hasBaseLevel 0.7 .
+
+kgrain:Technical kgrain:hasRulePosition kg-res:RulePosition_Technical_1,
+        kg-res:RulePosition_Technical_2,
+        kg-res:RulePosition_Technical_3,
+        kg-res:RulePosition_Technical_4,
+        kg-res:RulePosition_Technical_5,
+        kg-res:RulePosition_Technical_6,
+        kg-res:RulePosition_Technical_7 .
+
+kgrain:Behavioral kgrain:hasRulePosition kg-res:RulePosition_Behavioral_1,
+        kg-res:RulePosition_Behavioral_2,
+        kg-res:RulePosition_Behavioral_3,
+        kg-res:RulePosition_Behavioral_4 .
+
+kgrain:Medium kgrain:hasBaseLevel 0.5 .
+
