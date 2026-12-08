@@ -63,21 +63,31 @@ SELECT ?jobDescription ?title ?cv WHERE {
 | kg-res:JobDescription_5a93cbc3 | AI Full Stack Developer (PitchNode) | kg-res:CV_3c5638b8 |
 
 ## CQ 4: Skills a session's JD asks for
-**Competency Question:** "Which skills does the job description in `Session` ask for, and how important is each one?"
+**Competency Question:** "Which skills does the job description in `Session_ed3e17a8` ask for, and how important is each one?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
-}
+SELECT ?skill ?rating WHERE {
+  kg-res:Session_ed3e17a8 kgrain:usesJobDescription ?jd .
+  ?jd kgrain:hasSkillRequirement ?req .
+  ?req kgrain:requiresSkill ?skill ; kgrain:hasImportanceRating ?rating .
+} ORDER BY DESC(?rating) ?skill
 ```
 
 **Results:**
-| Header |
-| :----: |
-| Result |
+| skill | rating |
+| :----: | :----: |
+| kg-res:Skill_RESTAPIs | 5 |
+| kg-res:Skill_SystemDesign | 5 |
+| kg-res:Skill_AsynchronousProgramming | 4 |
+| kg-res:Skill_Databases | 4 |
+| kg-res:Skill_ProblemSolving | 4 |
+| kg-res:Skill_Communication | 3 |
+| kg-res:Skill_RealTimeCommunication | 3 |
+| kg-res:Skill_SoftwareTesting | 3 |
+| kg-res:Skill_Teamwork | 3 |
 
  
 ## CQ 5: Types with estimates
@@ -87,16 +97,15 @@ SELECT * WHERE {
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT DISTINCT ?type WHERE {
+  ?session kgrain:hasInterviewType ?type ; kgrain:hasSkillEstimate ?estimate .
 }
 ```
 
 **Results:**
-| Header |
+| type |
 | :----: |
-| Result |
-
+| kgrain:Technical |
  
 ## CQ 6: Base level of a difficulty
 **Competency Question:** "What base level does difficulty level `Medium` set?"
@@ -105,15 +114,15 @@ SELECT * WHERE {
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?baseLevel WHERE {
+  kgrain:Medium kgrain:hasBaseLevel ?baseLevel .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| baseLevel |
 | :----: |
-| Result |
+| 0.5 |
 
 
 ## CQ 7: Profession of a JD
@@ -152,21 +161,28 @@ SELECT ?field WHERE {
 | kg-res:Field_Computing |
 
 ## CQ 9: Most important skills of a JD
-**Competency Question:** "Which skills does `JobDescription` rate as most important, and what are their ratings?"
+**Competency Question:** "Which skills does `JobDescription_5a93cbc3` rate as most important, and what are their ratings?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?skill ?rating WHERE {
+  kg-res:JobDescription_5a93cbc3 kgrain:hasSkillRequirement ?req .
+  ?req kgrain:requiresSkill ?skill ; kgrain:hasImportanceRating ?rating .
+  FILTER NOT EXISTS {
+    kg-res:JobDescription_5a93cbc3 kgrain:hasSkillRequirement ?other .
+    ?other kgrain:hasImportanceRating ?higher .
+    FILTER(?higher > ?rating)
+  }
 }
 ```
-
+ 
 **Results:**
-| Header |
-| :----: |
-| Result |
+| skill | rating |
+| :----: | :----: |
+| kg-res:Skill_RESTAPIs | 5 |
+| kg-res:Skill_SystemDesign | 5 |
 
  
 ## CQ 10: Importance of a skill
@@ -176,15 +192,16 @@ SELECT * WHERE {
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?rating WHERE {
+  kg-res:JobDescription_5a93cbc3 kgrain:hasSkillRequirement ?req .
+  ?req kgrain:requiresSkill kg-res:Skill_Databases ; kgrain:hasImportanceRating ?rating .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| rating |
 | :----: |
-| Result |
+| 4 |
 
  
 ## CQ 11: Required skills in the CV
@@ -194,104 +211,119 @@ SELECT * WHERE {
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?skill WHERE {
+  kg-res:Session_ed3e17a8 kgrain:usesJobDescription ?jd ; kgrain:usesCV ?cv .
+  ?jd kgrain:hasSkillRequirement/kgrain:requiresSkill ?skill .
+  ?cv kgrain:mentionsSkill ?skill .
 }
 ```
-
-**Results:**
-| Header |
-| :----: |
-| Result |
-
  
-## CQ 11a: Skills a CV mentions
-**Competency Question:** "Which skills does `CV` mention?"
+**Results:**
+| skill |
+| :----: |
+| kg-res:Skill_RESTAPIs |
+| kg-res:Skill_SystemDesign |
+ 
+## CQ 11: Skills a CV mentions
+**Competency Question:** "Which skills does `CV_67fcd7fd` mention?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?skill WHERE {
+  kg-res:CV_67fcd7fd kgrain:mentionsSkill ?skill .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| skill |
 | :----: |
-| Result |
+| kg-res:Skill_LearningAgility |
+| kg-res:Skill_RESTAPIs |
+| kg-res:Skill_SystemDesign |
 
  
 ## CQ 12: Required skills with no question
-**Competency Question:** "Which skills required by the job description in `Session` have no question of the chosen interview type in the question bank?"
+**Competency Question:** "Which skills required by the job description in `Session_ed3e17a8` have no question of the chosen interview type in the question bank?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?skill WHERE {
+  kg-res:Session_ed3e17a8 kgrain:usesJobDescription ?jd ; kgrain:hasInterviewType ?type .
+  ?jd kgrain:hasSkillRequirement/kgrain:requiresSkill ?skill .
+  FILTER NOT EXISTS {
+    ?bank kgrain:hasQuestion ?q .
+    ?q kgrain:hasInterviewType ?type ; kgrain:testsSkill|kgrain:hasMainSkill ?skill .
+  }
 }
 ```
-
+ 
 **Results:**
-| Header |
+| skill |
 | :----: |
-| Result |
+| kg-res:Skill_Communication |
+| kg-res:Skill_ProblemSolving |
+| kg-res:Skill_Teamwork |
 
  
 ## CQ 13: Direct prerequisites
-**Competency Question:** "Which skills must be learned directly before `Skill`?"
+**Competency Question:** "Which skills must be learned directly before `Skill_SystemDesign`?"
  
 **Bridged Datasets:** Synthetic
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?prerequisite WHERE {
+  kg-res:Skill_SystemDesign kgrain:hasPrerequisite ?prerequisite .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| prerequisite |
 | :----: |
-| Result |
+| kg-res:Skill_Databases |
+| kg-res:Skill_RESTAPIs |
 
  
 ## CQ 14: All prerequisites
-**Competency Question:** "Which skills must be learned before `Skill`, directly or indirectly?"
+**Competency Question:** "Which skills must be learned before `Skill_SystemDesign`, directly or indirectly?"
  
 **Bridged Datasets:** Synthetic
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT DISTINCT ?prerequisite WHERE {
+  kg-res:Skill_SystemDesign kgrain:hasPrerequisite+ ?prerequisite .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| prerequisite |
 | :----: |
-| Result |
+| kg-res:Skill_Databases |
+| kg-res:Skill_RESTAPIs |
+| kg-res:Skill_AsynchronousProgramming |
 
 ## CQ 15: Skills that need a skill
-**Competency Question:** "Which skills have `Skill` as a direct prerequisite?"
+**Competency Question:** "Which skills have `Skill_Databases` as a direct prerequisite?"
  
 **Bridged Datasets:** Synthetic
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?skill WHERE {
+  ?skill kgrain:hasPrerequisite kg-res:Skill_Databases .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| skill |
 | :----: |
-| Result |
+| kg-res:Skill_SystemDesign |
+| kg-res:Skill_DataEngineering |
 
  
 ## CQ 16: Direct subskills
@@ -301,15 +333,16 @@ SELECT * WHERE {
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?subskill WHERE {
+  kg-res:Skill_SystemDesign kgrain:hasSubskill ?subskill .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| subskill |
 | :----: |
-| Result |
+| kg-res:Skill_PerformanceOptimization |
+| kg-res:Skill_Security |
 
  
 
@@ -332,22 +365,22 @@ SELECT ?skillType ?escoLabel WHERE {
 | kgrain:FieldSpecific | database management systems |
 
 ## CQ 18: Field of a skill
-**Competency Question:** "Which field does the field-specific skill `Skill` belong to?"
+**Competency Question:** "Which field does the field-specific skill `Skill_CADDesign` belong to?"
  
 **Bridged Datasets:** Synthetic
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?field WHERE {
+  kg-res:Skill_CADDesign kgrain:hasSkillType kgrain:FieldSpecific ;
+                         kgrain:belongsToField ?field .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| field |
 | :----: |
-| Result |
-
+| kg-res:Field_Engineering |
  
 
 ## CQ 19: Skills a question tests
@@ -509,39 +542,40 @@ SELECT ?question ?score WHERE {
 | kg-res:Question_e3a54555 | 0.7 |
 
 ## CQ 27: Follow-ups of a question
-**Competency Question:** "Which follow-up questions belong to `Question`?"
+**Competency Question:** "Which follow-up questions belong to `Question_1f3f5d53`?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?followUp ?prompt WHERE {
+  kg-res:Question_1f3f5d53 kgrain:hasFollowUp ?followUp .
+  ?followUp rdfs:label ?prompt .
 }
 ```
-
+ 
 **Results:**
-| Header |
-| :----: |
-| Result |
+| followUp | prompt |
+| :----: | :----: |
+| kg-res:Question_1f3f5d53_FollowUp_edge_case_awareness | Follow-up: can you say more about the edge case awareness part of your answer? |
 
  
 ## CQ 28: Criterion of a follow-up
-**Competency Question:** "Which rubric criterion does `Follow Up Question` ask about?"
+**Competency Question:** "Which rubric criterion does `Question_1f3f5d53_FollowUp_edge_case_awareness` ask about?"
  
 **Bridged Datasets:** Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?criterion WHERE {
+  kg-res:Question_1f3f5d53_FollowUp_edge_case_awareness kgrain:asksAboutCriterion ?criterion .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| criterion |
 | :----: |
-| Result |
+| kg-res:Criterion_edge_case_awareness |
 
 
 ## CQ 29: Heaviest criteria in a rubric
@@ -666,21 +700,22 @@ SELECT ?answer ?score WHERE {
 | kg-res:Answer_80ba25f2 | 0.81 |
 
 ## CQ 35: Correctness at turn n
-**Competency Question:** "Was the answer at turn 3 of `Session` marked correct, partly correct or incorrect?"
+**Competency Question:** "Was the answer at turn 3 of `Session_ed3e17a8` marked correct, partly correct or incorrect?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?label WHERE {
+  ?turn kgrain:subEventOf kg-res:Session_ed3e17a8 ; kgrain:hasTurnNumber 3 ; kgrain:hasAnswer ?answer .
+  ?answer kgrain:hasCorrectnessLabel ?label .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| label |
 | :----: |
-| Result |
+| kgrain:Incorrect |
 
 
 ## CQ 36: Lowest criterion at turn n
@@ -728,57 +763,73 @@ SELECT ?score WHERE {
 | 0.85 |
 
 ## CQ 38: Required skills not covered yet
-**Competency Question:** "Which testable required skills has `Session` not covered yet, from highest to lowest importance rating?"
+**Competency Question:** "Which testable required skills has `Session_ed3e17a8` not covered yet, from highest to lowest importance rating?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
-}
+SELECT ?skill ?rating WHERE {
+  kg-res:Session_ed3e17a8 kgrain:usesJobDescription ?jd ; kgrain:hasInterviewType ?type .
+  ?jd kgrain:hasSkillRequirement ?req .
+  ?req kgrain:requiresSkill ?skill ; kgrain:hasImportanceRating ?rating .
+  FILTER EXISTS { ?q kgrain:hasInterviewType ?type ; kgrain:testsSkill|kgrain:hasMainSkill ?skill . }
+  FILTER NOT EXISTS { ?turn kgrain:subEventOf kg-res:Session_ed3e17a8 ; kgrain:asksQuestion/(kgrain:testsSkill|kgrain:hasMainSkill) ?skill . }
+} ORDER BY DESC(?rating)
 ```
-
+ 
 **Results:**
-| Header |
-| :----: |
-| Result |
+| skill | rating |
+| :----: | :----: |
+| kg-res:Skill_SystemDesign | 5 |
+| kg-res:Skill_AsynchronousProgramming | 4 |
+| kg-res:Skill_SoftwareTesting | 3 |
 
  
 ## CQ 39: Minutes passed
-**Competency Question:** "How many minutes have passed in `Session` so far?"
+**Competency Question:** "How many minutes have passed in `Session_ed3e17a8` so far?"
  
 **Bridged Datasets:** PitchNode
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT (SUM(?minutes) AS ?minutesPassed) WHERE {
+  ?turn kgrain:subEventOf kg-res:Session_ed3e17a8 ; kgrain:asksQuestion ?q .
+  ?q kgrain:hasExpectedMinutes ?minutes .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| minutesPassed |
 | :----: |
-| Result |
+| 24.0 |
 
  
 ## CQ 40: Minutes left
-**Competency Question:** "How many minutes are left in `Session`?"
+**Competency Question:** "How many minutes are left in `Session_ed3e17a8`?"
  
 **Bridged Datasets:** PitchNode
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?left WHERE {
+  {
+    SELECT ?left WHERE {
+      { SELECT (SUM(?askedMinutes) AS ?passed) WHERE {
+          ?askedTurn kgrain:subEventOf kg-res:Session_ed3e17a8 ; kgrain:asksQuestion ?askedQ .
+          ?askedQ kgrain:hasExpectedMinutes ?askedMinutes .
+      } }
+      kg-res:Session_ed3e17a8 kgrain:hasLengthInMinutes ?length .
+      BIND(IF(?length - ?passed > 0, ?length - ?passed, 0) AS ?left)
+    }
+  }
 }
 ```
-
+ 
 **Results:**
-| Header |
+| left |
 | :----: |
-| Result |
+| 6.0 |
 
  
 
@@ -827,17 +878,25 @@ SELECT ?weak ?strong WHERE {
  
 **Bridged Datasets:** Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?rule ?position WHERE {
+  kgrain:Technical kgrain:hasRulePosition ?rp .
+  ?rp kgrain:usesRule ?rule ; kgrain:hasPosition ?position .
+  ?rule kgrain:triggeredByBand kgrain:Weak .
+  FILTER NOT EXISTS {
+    kgrain:Technical kgrain:hasRulePosition ?earlier .
+    ?earlier kgrain:usesRule ?other ; kgrain:hasPosition ?p .
+    ?other kgrain:triggeredByBand kgrain:Weak .
+    FILTER(?p < ?position)
+  }
 }
 ```
-
+ 
 **Results:**
-| Header |
-| :----: |
-| Result |
+| rule | position |
+| :----: | :----: |
+| kgrain:EasierQuestion | 2 |
 
  
 ## CQ 44: Rule after a low criterion score
@@ -847,10 +906,17 @@ SELECT * WHERE {
  
  **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?rule ?position WHERE {
+  kgrain:Behavioral kgrain:hasRulePosition ?rp .
+  ?rp kgrain:usesRule ?rule ; kgrain:hasPosition ?position .
+  FILTER(?rule = kgrain:CriterionFollowUp)
 }
 ```
+ 
+**Results:**
+| rule | position |
+| :----: | :----: |
+| kgrain:CriterionFollowUp | 2 |
 
 **Results:**
 | Header |
@@ -865,27 +931,102 @@ SELECT * WHERE {
  
  **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
-}
+SELECT ?position ?rule WHERE {
+  kgrain:Technical kgrain:hasRulePosition ?rp .
+  ?rp kgrain:usesRule ?rule ; kgrain:hasPosition ?position .
+} ORDER BY ?position
 ```
-
+ 
 **Results:**
-| Header |
-| :----: |
-| Result |
+| position | rule |
+| :----: | :----: |
+| 1 | kgrain:Opening |
+| 2 | kgrain:EasierQuestion |
+| 3 | kgrain:PrerequisiteCheck |
+| 4 | kgrain:FollowUp |
+| 5 | kgrain:HarderQuestion |
+| 6 | kgrain:NewSkill |
+| 7 | kgrain:Revisit |
 
  
 ## CQ 46: Next question
-**Competency Question:** "If `Session` is not over, which question comes next, and which rule picked it?"
+**Competency Question:** "If `Session_ed3e17a8` is not over, which question comes next, and which rule picked it?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
  **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?question ?rule ?position WHERE {
+
+  BIND(kg-res:Session_ed3e17a8 AS ?session)
+  ?session kgrain:hasInterviewType ?type ;
+           kgrain:hasLengthInMinutes ?length .
+  ?lastTurn kgrain:subEventOf ?session ;
+            kgrain:asksQuestion ?lastQ ;
+            kgrain:hasAnswer ?lastAnswer .
+  FILTER NOT EXISTS { ?lastTurn kgrain:hasNext ?anyTurn . }
+
+
+  { SELECT (SUM(?m) AS ?used) WHERE {
+      ?t kgrain:subEventOf kg-res:Session_ed3e17a8 ; kgrain:asksQuestion ?q .
+      ?q kgrain:hasExpectedMinutes ?m .
+  } }
+
+
+  {
+    BIND(kgrain:EasierQuestion AS ?rule)
+    ?lastAnswer kgrain:hasBand kgrain:Weak .
+    ?lastQ kgrain:hasMainSkill ?skill ; kgrain:hasDifficultyScore ?lastScore .
+    ?question kgrain:hasMainSkill ?skill ; kgrain:hasDifficultyScore ?score .
+    FILTER(?score < ?lastScore)
+  } UNION {
+    BIND(kgrain:PrerequisiteCheck AS ?rule)
+    ?lastAnswer kgrain:hasBand kgrain:Weak .
+    ?lastQ kgrain:hasMainSkill/kgrain:hasPrerequisite ?skill .
+    ?question kgrain:hasMainSkill ?skill .
+    FILTER NOT EXISTS { ?t1 kgrain:subEventOf ?session ; kgrain:asksQuestion/kgrain:hasMainSkill ?skill . }
+  } UNION {
+    BIND(kgrain:FollowUp AS ?rule)
+    ?lastAnswer kgrain:hasBand kgrain:Strong .
+    ?lastQ kgrain:hasFollowUp ?question .
+  } UNION {
+    BIND(kgrain:HarderQuestion AS ?rule)
+    ?lastAnswer kgrain:hasBand kgrain:Strong .
+    ?lastQ kgrain:hasMainSkill ?skill ; kgrain:hasDifficultyScore ?lastScore .
+    ?question kgrain:hasMainSkill ?skill ; kgrain:hasDifficultyScore ?score .
+    FILTER(?score > ?lastScore)
+  } UNION {
+    BIND(kgrain:CriterionFollowUp AS ?rule)
+    ?lastAnswer kgrain:hasCriterionScore ?cs .
+    ?cs kgrain:hasCriterion ?criterion ; kgrain:hasScore ?critScore .
+    ?lastQ kgrain:usesRubric/kgrain:hasLowScoreThreshold ?low ;
+           kgrain:hasFollowUp ?question .
+    ?question kgrain:asksAboutCriterion ?criterion .
+    FILTER(?critScore < ?low)
+  } UNION {
+    BIND(kgrain:NewSkill AS ?rule)
+    ?session kgrain:usesJobDescription/kgrain:hasSkillRequirement/kgrain:requiresSkill ?skill .
+    ?question kgrain:hasMainSkill ?skill .
+    FILTER NOT EXISTS { ?t2 kgrain:subEventOf ?session ; kgrain:asksQuestion/kgrain:hasMainSkill ?skill . }
+  } UNION {
+    BIND(kgrain:Revisit AS ?rule)
+    ?session kgrain:usesJobDescription/kgrain:hasSkillRequirement/kgrain:requiresSkill ?skill .
+    ?question kgrain:hasMainSkill ?skill .
+  }
+
+
+  ?question kgrain:hasInterviewType ?type ;
+            kgrain:hasExpectedMinutes ?minutes .
+  FILTER NOT EXISTS { ?t3 kgrain:subEventOf ?session ; kgrain:asksQuestion ?question . }
+  FILTER(?minutes <= ?length - ?used)
+
+
+  ?type kgrain:hasRulePosition ?rp .
+  ?rp kgrain:usesRule ?rule ;
+      kgrain:hasPosition ?position .
 }
+ORDER BY ?position ?question
+LIMIT 1
 ```
 
 **Results:**
@@ -1061,107 +1202,122 @@ SELECT * WHERE {
  
 **Bridged Datasets:** PitchNode, Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?startingLevel ?baseLevel ?cvRaise WHERE {
+  kg-res:Session_ed3e17a8 kgrain:hasSkillEstimate ?estimate .
+  ?estimate a kgrain:StartingEstimate ; kgrain:forSkill kg-res:Skill_RESTAPIs ;
+            kgrain:hasValue ?startingLevel ; kgrain:hasAppliedBaseLevel ?baseLevel ; kgrain:hasAppliedCVRaise ?cvRaise .
 }
 ```
-
+ 
 **Results:**
-| Header |
-| :----: |
-| Result |
+| startingLevel | baseLevel | cvRaise |
+| :----: | :----: | :----: |
+| 0.6 | 0.5 | 0.1 |
 
  
 ## CQ 57: CV raise
-**Competency Question:** "How much is added to the base level for a skill mentioned in the CV? (`Session`)"
+**Competency Question:** "How much is added to the base level for a skill mentioned in the CV? (in `Session_ed3e17a8`)"
  
 **Bridged Datasets:** Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?cvRaise WHERE {
+  kg-res:Session_ed3e17a8 kgrain:usesScaleSettings ?settings .
+  ?settings kgrain:hasCVRaise ?cvRaise .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| cvRaise |
 | :----: |
-| Result |
-
+| 0.1 |
  
 ## CQ 58: Current estimate
-**Competency Question:** "What is the current estimated skill level for `Skill` in `Session`?"
+**Competency Question:** "What is the current estimated skill level for `Skill_RESTAPIs` in `Session_ed3e17a8`?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?estimate ?level WHERE {
+  kg-res:Session_ed3e17a8 kgrain:hasSkillEstimate ?estimate .
+  ?estimate kgrain:forSkill kg-res:Skill_RESTAPIs .
+  FILTER NOT EXISTS { kg-res:Session_ed3e17a8 kgrain:hasSkillEstimate ?newer . ?newer kgrain:replaces ?estimate . }
+  ?estimate kgrain:hasValue ?level .
 }
 ```
-
+ 
 **Results:**
-| Header |
-| :----: |
-| Result |
+| estimate | level |
+| :----: | :----: |
+| kg-res:SkillEstimate_ed3e17a8_RESTAPIs_1 | 0.675 |
 
  
 ## CQ 59: Estimate before the latest update
-**Competency Question:** "What was the estimated skill level for `Skill` in `Session` before its latest update?"
+**Competency Question:** "What was the estimated skill level for `Skill_RESTAPIs` in `Session_ed3e17a8` before its latest update?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?previous ?level WHERE {
+  kg-res:Session_ed3e17a8 kgrain:hasSkillEstimate ?current .
+  ?current kgrain:forSkill kg-res:Skill_RESTAPIs .
+  FILTER NOT EXISTS { kg-res:Session_ed3e17a8 kgrain:hasSkillEstimate ?newer . ?newer kgrain:replaces ?current . }
+  ?current kgrain:replaces ?previous .
+  ?previous kgrain:hasValue ?level .
 }
 ```
-
+ 
 **Results:**
-| Header |
-| :----: |
-| Result |
+| previous | level |
+| :----: | :----: |
+| kg-res:SkillEstimate_ed3e17a8_RESTAPIs_0 | 0.6 |
 
  
 ## CQ 60: Answer behind the latest update
-**Competency Question:** "Which answer caused the latest update to the estimate for `Skill` in `Session?"
+**Competency Question:** "Which answer caused the latest update to the estimate for `Skill_RESTAPIs` in `Session_ed3e17a8`?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?answer WHERE {
+  kg-res:Session_ed3e17a8 kgrain:hasSkillEstimate ?current .
+  ?current kgrain:forSkill kg-res:Skill_RESTAPIs .
+  FILTER NOT EXISTS { kg-res:Session_ed3e17a8 kgrain:hasSkillEstimate ?newer . ?newer kgrain:replaces ?current . }
+  ?current kgrain:wasDerivedFrom ?answer .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| answer |
 | :----: |
-| Result |
+| kg-res:Answer_ae5e92d8 |
 
  
 ## CQ 61: Standard error
-**Competency Question:** "What is the standard error of the current estimate for `Skill` in `Session`?"
+**Competency Question:** "What is the standard error of the current estimate for `Skill_RESTAPIs` in `Session_ed3e17a8`?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?standardError WHERE {
+  kg-res:Session_ed3e17a8 kgrain:hasSkillEstimate ?current .
+  ?current kgrain:forSkill kg-res:Skill_RESTAPIs .
+  FILTER NOT EXISTS { kg-res:Session_ed3e17a8 kgrain:hasSkillEstimate ?newer . ?newer kgrain:replaces ?current . }
+  ?current kgrain:hasStandardError ?standardError .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| standardError |
 | :----: |
-| Result |
+| 0.24 |
 
  
 ## CQ 62: Question matching the estimate
@@ -1183,93 +1339,106 @@ SELECT * WHERE {
 
  
 ## CQ 63: Skills above their start
-**Competency Question:** "Which assessed skills in `Session` now have an estimate above their starting level?"
+**Competency Question:** "Which assessed skills in `Session_ed3e17a8` now have an estimate above their starting level?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?skill ?startingLevel ?currentLevel WHERE {
+  kg-res:Session_ed3e17a8 kgrain:hasSkillEstimate ?start .
+  ?start a kgrain:StartingEstimate ; kgrain:forSkill ?skill ; kgrain:hasValue ?startingLevel .
+  kg-res:Session_ed3e17a8 kgrain:hasSkillEstimate ?current .
+  ?current kgrain:forSkill ?skill .
+  FILTER NOT EXISTS { kg-res:Session_ed3e17a8 kgrain:hasSkillEstimate ?newer . ?newer kgrain:replaces ?current . }
+  ?current kgrain:hasValue ?currentLevel .
+  FILTER(?currentLevel > ?startingLevel)
 }
 ```
-
+ 
 **Results:**
-| Header |
-| :----: |
-| Result |
-
+| skill | startingLevel | currentLevel |
+| :----: | :----: | :----: |
+| kg-res:Skill_Databases | 0.5 | 0.615 |
+| kg-res:Skill_DevOps | 0.5 | 0.603 |
+| kg-res:Skill_RESTAPIs | 0.6 | 0.675 |
  
 ## CQ 64: Skills updated by an answer
-**Competency Question:** "Which skills had their estimates updated by the answer at turn 2 of `Session`?"
+**Competency Question:** "Which skills had their estimates updated by the answer at turn 2 of `Session_ed3e17a8`?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?skill ?newLevel WHERE {
+  ?turn kgrain:subEventOf kg-res:Session_ed3e17a8 ; kgrain:hasTurnNumber 2 ; kgrain:hasAnswer ?answer .
+  ?estimate kgrain:wasDerivedFrom ?answer ; kgrain:forSkill ?skill ; kgrain:hasValue ?newLevel .
 }
 ```
-
+ 
 **Results:**
-| Header |
-| :----: |
-| Result |
+| skill | newLevel |
+| :----: | :----: |
+| kg-res:Skill_Databases | 0.615 |
 
  
 ## CQ 65: Why a question was asked
-**Competency Question:** "Which rule picked the question at turn 3 of `Session`, and what made that rule apply?"
+**Competency Question:** "Which rule picked the question at turn 3 of `Session_ed3e17a8`, and what made that rule apply?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?rule ?previousAnswer ?previousBand WHERE {
+  ?turn kgrain:subEventOf kg-res:Session_ed3e17a8 ; kgrain:hasTurnNumber 3 ; kgrain:hasSelectionDecision ?decision .
+  ?decision kgrain:usesRule ?rule .
+  OPTIONAL { ?decision kgrain:triggeredByAnswer ?previousAnswer . ?previousAnswer kgrain:hasBand ?previousBand . }
 }
 ```
-
+ 
 **Results:**
-| Header |
-| :----: |
-| Result |
+| rule | previousAnswer | previousBand |
+| :----: | :----: | :----: |
+| kgrain:NewSkill | kg-res:Answer_917eb8c9 | kgrain:Strong |
 
  
 ## CQ 66: Rules skipped
-**Competency Question:** "Which rules ranked above the one that picked the question at turn 1 of `Session` applied but had no available question?"
+**Competency Question:** "Which rules ranked above the one that picked the question at turn 1 of `Session_ed3e17a8` applied but had no available question?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?skippedRule WHERE {
+  ?turn kgrain:subEventOf kg-res:Session_ed3e17a8 ; kgrain:hasTurnNumber 1 ; kgrain:hasSelectionDecision ?decision .
+  ?decision kgrain:hasSkippedRule ?skippedRule .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| skippedRule |
 | :----: |
-| Result |
+| kgrain:Opening |
 
  
 ## CQ 67: Estimates when a question was picked
-**Competency Question:** "When the question at turn 3 of `Session` was picked, what was the estimated level of each skill it tests?"
+**Competency Question:** "When the question at turn 3 of `Session_ed3e17a8` was picked, what was the estimated level of each skill it tests?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?skill ?level WHERE {
+  ?turn kgrain:subEventOf kg-res:Session_ed3e17a8 ; kgrain:hasTurnNumber 3 ; kgrain:hasSelectionDecision ?decision .
+  ?decision kgrain:used ?estimate .
+  ?estimate kgrain:forSkill ?skill ; kgrain:hasValue ?level .
 }
 ```
-
+ 
 **Results:**
-| Header |
-| :----: |
-| Result |
+| skill | level |
+| :----: | :----: |
+| kg-res:Skill_RealTimeCommunication | 0.5 |
 
  
 ## CQ 68: Weakest covered required skills
@@ -1327,39 +1496,46 @@ SELECT ?criterion ?average ?answers WHERE {
 | kg-res:Criterion_edge_case_awareness | 0.69 | 5 |
 
 ## CQ 70: Skills required in several fields
-**Competency Question:** "Which skills are required in more than one field?"
+**Competency Question:** "When the question at turn 3 of `Session_ed3e17a8` was picked, what was the estimated level of each skill it tests?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?skill ?level WHERE {
+  ?turn kgrain:subEventOf kg-res:Session_ed3e17a8 ; kgrain:hasTurnNumber 3 ; kgrain:hasSelectionDecision ?decision .
+  ?decision kgrain:used ?estimate .
+  ?estimate kgrain:forSkill ?skill ; kgrain:hasValue ?level .
 }
 ```
-
+ 
 **Results:**
-| Header |
-| :----: |
-| Result |
+| skill | level |
+| :----: | :----: |
+| kg-res:Skill_RealTimeCommunication | 0.5 |
 
  
 ## CQ 71: Professions needing a skill
-**Competency Question:** "Which professions have at least one job description that requires `Skill?"
+**Competency Question:** "Which professions have at least one job description that requires `Skill_Teamwork`?"
  
 **Bridged Datasets:** PitchNode, Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT DISTINCT ?profession WHERE {
+  ?jd kgrain:hasSkillRequirement/kgrain:requiresSkill kg-res:Skill_Teamwork ;
+      kgrain:forProfession ?profession .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| profession |
 | :----: |
-| Result |
+| kg-res:Profession_DevOpsEngineer |
+| kg-res:Profession_SoftwareDeveloper |
+| kg-res:Profession_DataEngineer |
+| kg-res:Profession_CADDesigner |
+| kg-res:Profession_CivilEngineer |
 
  
 ## CQ 72: Rubrics across fields
@@ -1367,17 +1543,18 @@ SELECT * WHERE {
  
 **Bridged Datasets:** PitchNode, Synthetic
  
- **SPARQL Query:**
+**SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
-}
+SELECT ?rubric (COUNT(DISTINCT ?field) AS ?fields) WHERE {
+  ?question kgrain:usesRubric ?rubric ; kgrain:testsSkill|kgrain:hasMainSkill ?skill .
+  ?skill kgrain:belongsToField ?field .
+} GROUP BY ?rubric HAVING (COUNT(DISTINCT ?field) > 1)
 ```
-
+ 
 **Results:**
-| Header |
-| :----: |
-| Result |
+| rubric | fields |
+| :----: | :----: |
+| kg-res:Rubric_Technical | 2 ||
 
 
 ## CQ 73: Only general skills
@@ -1458,15 +1635,16 @@ SELECT (COUNT(?rc) AS ?criteria) (SUM(?w) AS ?totalWeight) ((COUNT(?rc) > 0 && A
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT ?answer ?label ?band WHERE {
+  ?answer kgrain:hasCorrectnessLabel ?label ; kgrain:hasBand ?band .
+  FILTER( (?label = kgrain:Correct && ?band = kgrain:Weak) || (?label = kgrain:Incorrect && ?band = kgrain:Strong) )
 }
 ```
-
+ 
 **Results:**
-| Header |
-| :----: |
-| Result |
+| answer | label | band |
+| :----: | :----: | :----: |
+| (no results) |  |  |
 
 
 ## CQ 77: Turn numbering
@@ -1504,12 +1682,12 @@ SELECT ?turns ?first ?last ?distinct ?badLinks ((?first = 1 && ?last = ?turns &&
  
 **SPARQL Query:**
 ```
-SELECT * WHERE {
-	?s ?p ?o .
+SELECT DISTINCT ?skill WHERE {
+  ?skill kgrain:hasPrerequisite+ ?skill .
 }
 ```
-
+ 
 **Results:**
-| Header |
+| skill |
 | :----: |
-| Result |
+| (no results) |

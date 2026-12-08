@@ -20,8 +20,12 @@ It is not limited to a particular career field or application. The same ontology
 | [competency-questions](competency-questions/competency-questions.md) | The questions our knowledge graph should be able to answer, with how the next question is picked and the key terms |
 | [key-notions](key-notions/key-notions.md) | 	The key notions behind the competency questions, with the patterns they use |
 | [schema-diagram](schema-diagram/schema-diagram.md) | One schema diagram per module and the integrated schema, drawn in yEd |
+| [ontology](ontology/axioms.md) | `Schema.ttl` & `Schema.owl`, plus axioms.md|
+| [code](code)| Three rdflibscripts that build the knowledge graph|
+| [data](data)| The generated graph:  `pitchnode.ttl`, `esco.ttl`, `synthetic.ttl`|
+|[validation](validation/validation.md)|SPARQL query for Competency Questions, with the result from Fuseki|
 
-The axioms, the ontology file and example data will be added as the project goes on.
+
 
 ---
 Course project for CS 7810: Introduction to Knowledge Engineering, Wright State University.
