@@ -1,0 +1,14 @@
+id,interview_type,dimension_key,dimension_label,description,order
+40684c9b-7453-475a-aa68-e7b065ab2701,behavioral,situation,Situation,Did the candidate clearly set the context/background for the story?,1
+c3439703-ac0e-412c-8abc-09a6f36399e3,behavioral,action,Action (Task),"Did the candidate describe specific actions they personally took, not just the team?",2
+bb02d59c-bcde-4e60-b5d4-17eeb60f1dfc,behavioral,result,Result,Did the candidate share a measurable or concrete outcome of their actions?,3
+161588d2-4417-4daa-8820-97329e4aa69a,behavioral,communication,Communication,"Was the story told in a structured, concise way that was easy to follow?",4
+99356f62-a48d-4ce2-8ece-afcc1fb8191e,hr,role_relevance,Relevance to Role/Company,"Did the candidate connect their answer specifically to this role or company, rather than giving a generic answer?",1
+5cb4d04a-5419-47c6-a0c7-427e41a31c0c,hr,authenticity,Authenticity,Does the answer sound genuine and personal rather than rehearsed or generic?,2
+f66df667-ab11-41ad-804f-9bb20e363a87,hr,professionalism,Professionalism,"Did the candidate avoid oversharing, negativity about past employers, or red-flag statements?",3
+6c71b35f-ebe5-4090-89dd-9dffa7a67ea7,hr,clarity,Clarity & Conciseness,"Was the answer clear and reasonably concise, without rambling?",4
+1248bb7a-7d56-4919-b9d2-de15b08fe551,technical,problem_understanding,Problem Understanding,Did the candidate correctly interpret what the question was asking before answering?,1
+bc1efdbe-0600-4170-85f1-bd11090dffa4,technical,approach_reasoning,Approach & Reasoning,"Did the candidate verbally explain a logical method, algorithm, or strategy?",2
+a1fe9b2a-7956-4ff0-8f9a-d7c4286b8cc1,technical,technical_correctness,Technical Correctness,"Is the content of the spoken answer factually and conceptually accurate, with no errors?",3
+dd6c6975-fdc6-4499-842e-af7d5ed89abe,technical,edge_case_awareness,Edge Case Awareness,"Did the candidate mention boundary conditions, failure modes, or exceptions verbally?",4
+5cfd9263-093b-47b4-922f-7262dfb2cc9c,technical,communication,Communication,"Was the explanation clear, structured, and easy to follow when spoken aloud?",5
